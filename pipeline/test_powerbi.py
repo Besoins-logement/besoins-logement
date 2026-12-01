@@ -79,6 +79,14 @@ def test_territoires_et_parents():
     assert not t.duplicated(['niveau', 'nom']).any()
     assert par.loc['ZE-0205', 'nom'] != par.loc['ZE-0404', 'nom']
     assert par.loc['DEP-75', 'nom'] == 'Paris'
+    # départements de chaque EPCI : la Métropole du Grand Paris compte notamment pour Paris, les Hauts-de-Seine et la Seine-Saint-Denis,
+    # qui n'ont aucun EPCI dont ils sont le département principal ; tout département est touché par au moins un EPCI
+    epci = t[t.niveau == 'EPCI']
+    assert epci.departements.notna().all() and t[t.niveau != 'EPCI'].departements.isna().all()
+    assert par.loc['EPCI-200054781', 'departements'] == '|DEP-75|DEP-91|DEP-92|DEP-93|DEP-94|DEP-95|'   # Paray-Vieille-Poste, Argenteuil
+    assert par.loc['EPCI-243300316', 'departements'] == '|DEP-33|'
+    assert all(epci.departements.str.contains('|' + d + '|', regex=False).any()
+               for d in t[t.niveau == 'Département'].id)
     for nom in ['indicateurs', 'besoins_periode', 'series', 'repartitions']:
         assert lire(nom).id.isin(set(t.id)).all(), nom
 

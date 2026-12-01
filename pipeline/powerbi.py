@@ -381,6 +381,10 @@ def table_territoires():
     out['niveau_parent'] = [niv.get(p) if p else None for p in out.id_parent]
     out['nb_communes'] = [nb[n].get(c) for n, c in zip(out.niveau, out.code)]
     out['nb_communes'] = out.nb_communes.astype('Int64')
+    # départements où un EPCI a des communes, entre barres (« |DEP-75|DEP-91|DEP-92|DEP-93|DEP-94|DEP-95| » pour la Métropole du Grand
+    # Paris) : Paris, les Hauts-de-Seine et la Seine-Saint-Denis n'ont aucun EPCI dont ils sont le département principal
+    deps = com.dropna(subset=['epci', 'dep']).groupby('epci').dep.agg(lambda s: '|' + '|'.join('DEP-' + d for d in sorted(set(s))) + '|')
+    out['departements'] = [deps.get(c) if n == 'EPCI' else None for n, c in zip(out.niveau, out.code)]
     if out.id.duplicated().any():
         raise ErreurPowerBI('identifiants de territoire en double : ' + ', '.join(out.id[out.id.duplicated()].head(10)))
     if out.id_parent.notna().sum() != (out.niveau != 'France').sum() or not out.id_parent.dropna().isin(set(out.id)).all():
