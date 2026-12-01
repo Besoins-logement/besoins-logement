@@ -70,6 +70,15 @@ INDICATEURS = [
     ('menages_age_55_64', 'lage_age_55_64_2023', 'menages', '2023', 'Ménages, personne de référence de 55 à 64 ans'),
     ('menages_age_65_79', 'lage_age_65_79_2023', 'menages', '2023', 'Ménages, personne de référence de 65 à 79 ans'),
     ('menages_age_80_plus', 'lage_age_80p_2023', 'menages', '2023', 'Ménages, personne de référence de 80 ans ou plus'),
+    # Catégorie socioprofessionnelle de la personne de référence (restitution v4, page Pour qui)
+    ('menages_pcs_agriculteurs', 'menc_pcs_agri_2023', 'menages', '2023', 'Ménages, personne de référence agriculteur'),
+    ('menages_pcs_artisans', 'menc_pcs_artcom_2023', 'menages', '2023', 'Ménages, personne de référence artisan, commerçant ou chef d\'entreprise'),
+    ('menages_pcs_cadres', 'menc_pcs_cadres_2023', 'menages', '2023', 'Ménages, personne de référence cadre'),
+    ('menages_pcs_prof_intermediaires', 'menc_pcs_profint_2023', 'menages', '2023', 'Ménages, personne de référence de profession intermédiaire'),
+    ('menages_pcs_employes', 'menc_pcs_employes_2023', 'menages', '2023', 'Ménages, personne de référence employé'),
+    ('menages_pcs_ouvriers', 'menc_pcs_ouvriers_2023', 'menages', '2023', 'Ménages, personne de référence ouvrier'),
+    ('menages_pcs_retraites', 'menc_pcs_retraites_2023', 'menages', '2023', 'Ménages, personne de référence retraitée'),
+    ('menages_pcs_sans_activite', 'menc_pcs_inactifs_2023', 'menages', '2023', 'Ménages, personne de référence sans activité professionnelle'),
     # Profils de ménages
     ('profil_jeune_seul', 'prof_jeune_seul_2023', 'profils', '2023', 'Jeunes actifs seuls'),
     ('profil_couple_sans_enfant', 'prof_couple_sans_enf_2023', 'profils', '2023', 'Couples primo-accédants sans enfant'),
@@ -108,6 +117,14 @@ INDICATEURS = [
     ('rp_sousocc_tres_accentuee', 'logc_sousocc_tres_accentuee_2023', 'logement', '2023', 'Sous-occupation très accentuée'),
     ('vacants_longue_duree', 'lovac_vacants_2ans_2025', 'logement', '2025', 'Logements vacants depuis plus de 2 ans (parc privé)'),
     ('logements_sociaux', 'rpls_logements_2025', 'logement', '2025', 'Logements sociaux'),
+    # Parc social et loi SRU (restitution v4, page En synthèse)
+    ('logements_sociaux_mis_en_service', 'rpls_mises_service_2025', 'logement', '2024', 'Logements sociaux mis en service'),
+    ('logements_sociaux_etudiants', 'rpls_etudiants_2025', 'logement', '2025', 'Logements sociaux étudiants'),
+    ('logements_sociaux_1_piece', 'rpls_t1_2025', 'logement', '2025', 'Logements sociaux d\'une pièce'),
+    ('logements_sociaux_2_pieces', 'rpls_t2_2025', 'logement', '2025', 'Logements sociaux de 2 pièces'),
+    ('communes_sru_soumises', 'sru_soumise_2026', 'logement', '2026', 'Communes soumises à la loi SRU'),
+    ('communes_sru_deficitaires', 'sru_deficitaire_2025', 'logement', '2025', 'Communes déficitaires en logements sociaux (SRU)'),
+    ('communes_sru_carencees', 'sru_carencee_2023_2025', 'logement', '2023-2025', 'Communes carencées (SRU)'),
     # Construction neuve
     ('autorises_3ans', 'sit_autorises_3ans', 'construction', '2023-2025', 'Logements autorisés'),
     ('autorises_maisons_3ans', 'sit_autorises_maisons_3ans', 'construction', '2023-2025', 'Maisons autorisées'),
@@ -205,6 +222,10 @@ REPARTITIONS = {
     'age_reference': ('menages', '2023', 'Âge de la personne de référence', [
         ('Moins de 25 ans', 'lage_age_15_24_2023'), ('25 à 39 ans', 'lage_age_25_39_2023'), ('40 à 54 ans', 'lage_age_40_54_2023'),
         ('55 à 64 ans', 'lage_age_55_64_2023'), ('65 à 79 ans', 'lage_age_65_79_2023'), ('80 ans ou plus', 'lage_age_80p_2023')]),
+    'csp': ('menages', '2023', 'Catégorie socioprofessionnelle de la personne de référence', [
+        ('Agriculteurs', 'menc_pcs_agri_2023'), ('Artisans, commerçants', 'menc_pcs_artcom_2023'), ('Cadres', 'menc_pcs_cadres_2023'),
+        ('Professions intermédiaires', 'menc_pcs_profint_2023'), ('Employés', 'menc_pcs_employes_2023'),
+        ('Ouvriers', 'menc_pcs_ouvriers_2023'), ('Retraités', 'menc_pcs_retraites_2023'), ('Sans activité', 'menc_pcs_inactifs_2023')]),
     'menages_taille': ('menages', '2023', 'Ménages par nombre de personnes', [
         ('1', 'menc_1p_2023'), ('2', 'mnoc_2pers_2023'), ('3', 'mnoc_3pers_2023'), ('4', 'mnoc_4pers_2023'),
         ('5 ou +', 'mnoc_5pers_2023 + mnoc_6pers_p_2023')]),

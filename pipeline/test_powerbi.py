@@ -112,6 +112,34 @@ def test_modalites_triables():
     assert round(m[2012]) == 668201 and round(m[2023]) == 801446
 
 
+def test_indicateurs_v4():
+    """Indicateurs ajoutés pour la restitution v4 (décembre 2026) : noms stables, colonnes source, valeurs de la maquette."""
+    ind = lire('correspondance')
+    ind = ind[ind.fichier == 'indicateurs'].set_index('nom_stable').colonne_source
+    attendu = {'logements_sociaux_mis_en_service': 'rpls_mises_service_2025', 'logements_sociaux_etudiants': 'rpls_etudiants_2025',
+               'logements_sociaux_1_piece': 'rpls_t1_2025', 'logements_sociaux_2_pieces': 'rpls_t2_2025',
+               'communes_sru_soumises': 'sru_soumise_2026', 'communes_sru_deficitaires': 'sru_deficitaire_2025',
+               'communes_sru_carencees': 'sru_carencee_2023_2025', 'menages_pcs_cadres': 'menc_pcs_cadres_2023',
+               'menages_pcs_retraites': 'menc_pcs_retraites_2023'}
+    for nom, col in attendu.items():
+        assert ind[nom] == col, nom
+    i = lire('indicateurs').set_index('id')
+    g = i.loc['DEP-33']
+    assert round(g.logements_sociaux_mis_en_service, -1) == 2990 and round(g.logements_sociaux_etudiants, -2) == 5600
+    assert round((g.logements_sociaux_1_piece + g.logements_sociaux_2_pieces) / g.logements_sociaux * 100) == 29
+    bm = i[(i.index.str.startswith('EPCI-')) & (lire('territoires').set_index('id').nom.reindex(i.index) == 'Bordeaux Métropole')].iloc[0]
+    assert bm.communes_sru_soumises == 25 and bm.communes_sru_deficitaires == 14
+    r = lire('repartitions')
+    c = r[(r.id == 'DEP-33') & (r.repartition == 'csp')].set_index('modalite').valeur
+    parts = (c / c.sum() * 100).round()
+    assert len(c) == 8 and parts['Retraités'] == 28 and parts['Cadres'] == 15 and parts['Professions intermédiaires'] == 17
+    # indicateurs de la v4 renseignés au niveau EPCI (Bordeaux Métropole)
+    for nom in ['autorises_maisons_3ans', 'autorises_3ans', 'foyers_rfr_20k_30k', 'foyers_rfr_detailles', 'prix_m2_appartement',
+                'communes_a', 'profil_etudiant', 'menages_2_personnes', 'menages_1_personne', 'catnat_total',
+                'communes_trait_de_cote', 'dpe_total']:
+        assert pd.notna(bm[nom]), nom
+
+
 def test_valeurs_absentes_restent_vides():
     i = lire('indicateurs').set_index('id')
     assert pd.isna(i.loc['DEP-67', 'prix_m2_maison'])          # DVF absent en Alsace-Moselle
