@@ -6,7 +6,7 @@ par powerbi.py), puis régénère COLLECTE.md.
 Une source en échec est relancée une fois. Garde-fous : le programme s'arrête en erreur (code 1), et le robot ne
 publie alors rien, si une source reste en échec, si des indicateurs déjà publiés disparaissent de la base (signe
 qu'une source a changé de structure ou de millésime : à vérifier avant publication), si powerbi.py ne trouve pas une
-colonne de sa table de correspondance, ou si un des quatre contours de docs/geo manque (ils sont produits à la main par
+colonne de sa table de correspondance, ou si un des cinq contours de docs/geo manque (ils sont produits à la main par
 contours.py, une fois par an). Pour accepter des suppressions
 voulues : les lister dans pipeline/catalogue/suppressions_acceptees.csv (indicateur, date, raison), ce que le robot lit
 aussi ; sur un poste, la variable d'environnement ACCEPTER_SUPPRESSIONS=1 les accepte toutes.
@@ -22,7 +22,7 @@ import geo, assembler, collecte, powerbi
 
 PUB = geo.RACINE / 'docs' / 'data'
 GEO = geo.RACINE / 'docs' / 'geo'
-CONTOURS = ['regions', 'departements', 'zones_emploi', 'epci']   # docs/geo/<nom>.topojson, faits par contours.py
+CONTOURS = ['regions', 'departements', 'zones_emploi', 'epci', 'communes']   # docs/geo/<nom>.topojson, faits par contours.py
 PAUSE_AVANT_RELANCE = 60          # secondes entre l'échec d'une source et son second essai
 
 

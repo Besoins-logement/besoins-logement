@@ -2,8 +2,9 @@
 """Contours simplifiés pour les cartes (rapport Power BI et site) : docs/geo/.
 
 Lancé à la main, à chaque changement de géographie (une fois par an, après la mise à jour du COG dans geo.py), pas par le
-robot mensuel (le robot vérifie seulement que les quatre TopoJSON existent) :
-    python pipeline/contours.py
+robot mensuel (le robot vérifie seulement que les cinq TopoJSON existent) :
+    python pipeline/contours.py            (tous les contours)
+    python pipeline/contours.py communes   (seulement docs/geo/communes.topojson)
 
 Source : communes au 1er janvier 2026 de l'IGN (ADMIN EXPRESS COG), dans la version simplifiée à 50 m publiée par Etalab
 (« Contours administratifs », Licence ouverte 2.0) : un GeoJSON compressé, sans archive 7z à décompresser.
@@ -18,6 +19,7 @@ le placement est calculé en projection de Mercator : choisir « Mercator » dan
 Sorties dans docs/geo/ :
   regions.topojson, departements.topojson, zones_emploi.topojson, epci.topojson   (Power BI, visuel Shape Map)
   regions.geojson, departements.geojson, zones_emploi.geojson, epci.geojson       (site)
+  communes.topojson   (Power BI, carte des communes d'un EPCI ; propriété id = COM-<code Insee> seulement, environ 6 Mo)
 Chaque contour porte les propriétés `id` (exactement l'id de docs/data/powerbi/territoires.csv.gz, par exemple DEP-33)
 et `nom`. Nécessite Node.js (npx)."""
 import gzip, json, math, shutil, subprocess, sys, urllib.request
@@ -42,6 +44,11 @@ NIVEAUX = [('Région', 'regions', 'REG', 'REG', '4%'),
            ("Zone d'emploi", 'zones_emploi', 'ZE2020', 'ZE', '3%'),
            ('EPCI', 'epci', 'EPCI', 'EPCI', '2.5%')]
 TAILLE_MAX_EPCI = 1_000_000   # octets
+# Communes (carte des communes d'un EPCI, page Où du rapport) : TopoJSON seul, propriété id = COM-<code Insee>.
+# Mesuré le 1er décembre 2026 (34 875 communes) : 3 % des points, quantification 20 000 -> 6,3 Mo ; 1,5 % et 10 000 -> 5,9 Mo ;
+# 6 % et 100 000 -> 7,5 Mo. Le plancher (environ 5,5 Mo) tient au nombre de frontières entre communes, pas aux points.
+COMMUNES_GARDER, COMMUNES_QUANTIFICATION = '3%', 20000
+TAILLE_MAX_COMMUNES = 7_000_000
 
 # Encarts d'outre-mer, de haut en bas, dans une colonne à l'ouest de la métropole (coordonnées de Mercator, en degrés)
 ENCARTS = ['971', '972', '973', '974', '976']
@@ -147,9 +154,34 @@ def mapshaper(*args):
     return r.stderr
 
 
-def main():
+def ecrire_communes(communes):
+    """docs/geo/communes.topojson : une forme par commune (outre-mer en encarts), propriété id = COM-<code Insee>, comme
+    docs/data/powerbi/communes.csv.gz. Contrôle : exactement les communes de la base."""
+    sortie = GEO / 'communes.topojson'
+    mapshaper('-i', str(communes), 'name=communes',
+              '-each', 'id="COM-"+com', '-filter-fields', 'id',
+              '-simplify', COMMUNES_GARDER, 'keep-shapes',
+              '-clean',
+              '-o', str(sortie), 'format=topojson', f'quantization={COMMUNES_QUANTIFICATION}')
+    topo = json.loads(sortie.read_text(encoding='utf-8'))
+    ids = [g['properties']['id'] for g in topo['objects']['communes']['geometries']]
+    t = pd.read_parquet(geo.RACINE / 'docs' / 'data' / 'territoires.parquet', columns=['niveau', 'code'])
+    attendus = set('COM-' + t.code[t.niveau == 'Commune'])
+    if sorted(ids) != sorted(attendus):
+        raise SystemExit(f'communes.topojson : ids différents de la base ({len(set(ids) ^ attendus)} écarts, '
+                         f'par exemple {sorted(set(ids) ^ attendus)[:5]})')
+    taille = sortie.stat().st_size
+    print(f'communes : {len(ids)} contours, ko : {round(taille / 1e3)}', flush=True)
+    if taille > TAILLE_MAX_COMMUNES:
+        raise SystemExit(f'communes.topojson fait {taille} octets (plus de {TAILLE_MAX_COMMUNES}) : simplifier davantage')
+
+
+def main(seulement_communes=False):
     GEO.mkdir(parents=True, exist_ok=True)
     communes, terr = communes_jointes()
+    ecrire_communes(communes)
+    if seulement_communes:
+        return
     for niveau, fichier, _, pre, garder in NIVEAUX:
         for fmt, ext, extra in [('topojson', 'topojson', ['quantization=100000', 'id-field=id']), ('geojson', 'geojson', ['precision=0.0001'])]:
             mapshaper('-i', str(communes), 'name=' + fichier,
@@ -173,4 +205,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    main(seulement_communes='communes' in sys.argv[1:])
