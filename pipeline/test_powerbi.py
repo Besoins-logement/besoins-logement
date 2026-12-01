@@ -22,7 +22,7 @@ def lire(nom):
 
 
 def test_fichiers_presents():
-    for n in ['territoires', 'indicateurs', 'besoins_periode', 'series', 'repartitions', 'meta', 'correspondance']:
+    for n in ['territoires', 'indicateurs', 'besoins_periode', 'series', 'repartitions', 'meta', 'correspondance', 'communes']:
         assert (P / f'{n}.csv.gz').exists(), n
 
 
@@ -79,6 +79,14 @@ def test_territoires_et_parents():
     assert not t.duplicated(['niveau', 'nom']).any()
     assert par.loc['ZE-0205', 'nom'] != par.loc['ZE-0404', 'nom']
     assert par.loc['DEP-75', 'nom'] == 'Paris'
+    # départements de chaque EPCI : la Métropole du Grand Paris compte notamment pour Paris, les Hauts-de-Seine et la Seine-Saint-Denis,
+    # qui n'ont aucun EPCI dont ils sont le département principal ; tout département est touché par au moins un EPCI
+    epci = t[t.niveau == 'EPCI']
+    assert epci.departements.notna().all() and t[t.niveau != 'EPCI'].departements.isna().all()
+    assert par.loc['EPCI-200054781', 'departements'] == '|DEP-75|DEP-91|DEP-92|DEP-93|DEP-94|DEP-95|'   # Paray-Vieille-Poste, Argenteuil
+    assert par.loc['EPCI-243300316', 'departements'] == '|DEP-33|'
+    assert all(epci.departements.str.contains('|' + d + '|', regex=False).any()
+               for d in t[t.niveau == 'Département'].id)
     for nom in ['indicateurs', 'besoins_periode', 'series', 'repartitions']:
         assert lire(nom).id.isin(set(t.id)).all(), nom
 
@@ -110,6 +118,77 @@ def test_modalites_triables():
     s = lire('series')
     m = s[(s.id == 'DEP-33') & (s.serie == 'menages')].set_index('annee').valeur
     assert round(m[2012]) == 668201 and round(m[2023]) == 801446
+
+
+def test_indicateurs_v4():
+    """Indicateurs ajoutés pour la restitution v4 (décembre 2026) : noms stables, colonnes source, valeurs de la maquette."""
+    ind = lire('correspondance')
+    ind = ind[ind.fichier == 'indicateurs'].set_index('nom_stable').colonne_source
+    attendu = {'logements_sociaux_mis_en_service': 'rpls_mises_service_2025', 'logements_sociaux_etudiants': 'rpls_etudiants_2025',
+               'logements_sociaux_1_piece': 'rpls_t1_2025', 'logements_sociaux_2_pieces': 'rpls_t2_2025',
+               'communes_sru_soumises': 'sru_soumise_2026', 'communes_sru_deficitaires': 'sru_deficitaire_2025',
+               'communes_sru_carencees': 'sru_carencee_2023_2025', 'menages_pcs_cadres': 'menc_pcs_cadres_2023',
+               'menages_pcs_retraites': 'menc_pcs_retraites_2023'}
+    for nom, col in attendu.items():
+        assert ind[nom] == col, nom
+    i = lire('indicateurs').set_index('id')
+    g = i.loc['DEP-33']
+    assert round(g.logements_sociaux_mis_en_service, -1) == 2990 and round(g.logements_sociaux_etudiants, -2) == 5600
+    assert round((g.logements_sociaux_1_piece + g.logements_sociaux_2_pieces) / g.logements_sociaux * 100) == 29
+    bm = i[(i.index.str.startswith('EPCI-')) & (lire('territoires').set_index('id').nom.reindex(i.index) == 'Bordeaux Métropole')].iloc[0]
+    assert bm.communes_sru_soumises == 25 and bm.communes_sru_deficitaires == 14
+    r = lire('repartitions')
+    c = r[(r.id == 'DEP-33') & (r.repartition == 'csp')].set_index('modalite').valeur
+    parts = (c / c.sum() * 100).round()
+    assert len(c) == 8 and parts['Retraités'] == 28 and parts['Cadres'] == 15 and parts['Professions intermédiaires'] == 17
+    # indicateurs de la v4 renseignés au niveau EPCI (Bordeaux Métropole)
+    for nom in ['autorises_maisons_3ans', 'autorises_3ans', 'foyers_rfr_20k_30k', 'foyers_rfr_detailles', 'prix_m2_appartement',
+                'communes_a', 'profil_etudiant', 'menages_2_personnes', 'menages_1_personne', 'catnat_total',
+                'communes_trait_de_cote', 'dpe_total']:
+        assert pd.notna(bm[nom]), nom
+
+
+def test_mises_en_chantier_par_type():
+    """Forme des logements (restitution v4, décembre 2026) : mises en chantier 2022-2024 par type, pas les autorisations."""
+    corr = lire('correspondance')
+    corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, types in [('commences_maisons_3ans', ('indiv_pur', 'indiv_groupe')), ('commences_collectif_3ans', ('collectif', 'residence'))]:
+        attendu = ' + '.join(f'sit_commences_{t}_{a}' for a in (2022, 2023, 2024) for t in types)
+        assert corr.loc[nom, 'colonne_source'] == attendu and corr.loc[nom, 'millesime'] == '2022-2024', nom
+    i = lire('indicateurs').set_index('id')
+    m, c = i.commences_maisons_3ans, i.commences_collectif_3ans
+    print(f'       mises en chantier 2022-2024 : France {m.FR:.0f} maisons, {c.FR:.0f} collectif ({m.FR / (m.FR + c.FR):.1%} de maisons) ; '
+          f'Gironde {m["DEP-33"]:.0f} maisons, {c["DEP-33"]:.0f} collectif ({m["DEP-33"] / (m["DEP-33"] + c["DEP-33"]):.1%} de maisons)')
+    assert (m.FR, c.FR) == (313168, 483087) and (m['DEP-33'], c['DEP-33']) == (10089, 13936)
+    # les deux types redonnent le total des mises en chantier de chaque année, à tous les niveaux ; aucun EPCI vide
+    s = lire('series')
+    tot = s[(s.serie == 'commences') & s.annee.between(2022, 2024)].groupby('id').valeur.sum()
+    assert ((m + c).reindex(tot.index) - tot).abs().max() < 1e-6
+    assert m[i.index.str.startswith('EPCI-')].notna().all() and c[i.index.str.startswith('EPCI-')].notna().all()
+
+
+def test_communes():
+    """Fichier communes (carte des communes d'un EPCI, page Où) et contours docs/geo/communes.topojson."""
+    import json
+    co = lire('communes')
+    t = lire('territoires').set_index('id')
+    assert list(co.columns) == ['id', 'nom', 'id_epci', 'id_departement', 'id_region', 'menages', 'evolution_menages', 'prix_m2']
+    assert co.id.is_unique and co.id.str.startswith('COM-').all()
+    assert len(co) == t.loc['FR', 'nb_communes'] == 34875        # toutes les communes du COG 2026, Mayotte comprise
+    assert co.id_epci.isin(set(t.index[t.niveau == 'EPCI'])).all()
+    assert co.id_departement.isin(set(t.index[t.niveau == 'Département'])).all()
+    b = co.set_index('id').loc['COM-33063']
+    assert b.id_epci == 'EPCI-243300316' and round(b.menages, -3) == 149000 and abs(b.evolution_menages - 0.01095) < 1e-4
+    assert pd.notna(b.prix_m2)
+    # valeurs absentes restent vides (Mayotte : pas de ménages au recensement ; Alsace-Moselle : pas de DVF)
+    assert co[co.id_departement == 'DEP-976'].menages.isna().all() and co[co.id_departement == 'DEP-67'].prix_m2.isna().all()
+    # ménages de l'EPCI = somme de ses communes
+    s = co.groupby('id_epci').menages.sum(min_count=1)
+    i = lire('indicateurs').set_index('id').menages
+    assert (s - i.reindex(s.index)).abs().max() < 1
+    topo = json.loads((powerbi.RACINE / 'docs' / 'geo' / 'communes.topojson').read_text(encoding='utf-8'))
+    ids = {g['properties']['id'] for g in topo['objects']['communes']['geometries']}
+    assert ids == set(co.id)
 
 
 def test_valeurs_absentes_restent_vides():

@@ -10,6 +10,9 @@ et écrit, pour les niveaux France, Région, Département, Zone d'emploi et EPCI
   repartitions     table longue : id, répartition, modalité, ordre, valeur (toutes les barres empilées ou groupées)
   meta             date de mise à jour de la base et millésime de chaque source utilisée
   correspondance   nom stable -> colonne de la base, thème, millésime, libellés, définition, source
+  communes         une ligne par commune : id (COM-), nom, EPCI, département, région, ménages 2023, évolution annuelle
+                   des ménages 2012-2023, prix médian au m² d'une maison (carte des communes de la page Où ; le besoin
+                   n'est pas calculé sous l'EPCI)
 Format : CSV point-virgule, décimale point, UTF-8 sans BOM, compressé en gzip (fichier .csv.gz), comme les autres CSV de la base.
 
 Noms stables : les requêtes Power Query et les mesures DAX ne lisent que les noms stables. À une nouvelle édition d'une source,
@@ -70,6 +73,15 @@ INDICATEURS = [
     ('menages_age_55_64', 'lage_age_55_64_2023', 'menages', '2023', 'Ménages, personne de référence de 55 à 64 ans'),
     ('menages_age_65_79', 'lage_age_65_79_2023', 'menages', '2023', 'Ménages, personne de référence de 65 à 79 ans'),
     ('menages_age_80_plus', 'lage_age_80p_2023', 'menages', '2023', 'Ménages, personne de référence de 80 ans ou plus'),
+    # Catégorie socioprofessionnelle de la personne de référence (restitution v4, page Pour qui)
+    ('menages_pcs_agriculteurs', 'menc_pcs_agri_2023', 'menages', '2023', 'Ménages, personne de référence agriculteur'),
+    ('menages_pcs_artisans', 'menc_pcs_artcom_2023', 'menages', '2023', 'Ménages, personne de référence artisan, commerçant ou chef d\'entreprise'),
+    ('menages_pcs_cadres', 'menc_pcs_cadres_2023', 'menages', '2023', 'Ménages, personne de référence cadre'),
+    ('menages_pcs_prof_intermediaires', 'menc_pcs_profint_2023', 'menages', '2023', 'Ménages, personne de référence de profession intermédiaire'),
+    ('menages_pcs_employes', 'menc_pcs_employes_2023', 'menages', '2023', 'Ménages, personne de référence employé'),
+    ('menages_pcs_ouvriers', 'menc_pcs_ouvriers_2023', 'menages', '2023', 'Ménages, personne de référence ouvrier'),
+    ('menages_pcs_retraites', 'menc_pcs_retraites_2023', 'menages', '2023', 'Ménages, personne de référence retraitée'),
+    ('menages_pcs_sans_activite', 'menc_pcs_inactifs_2023', 'menages', '2023', 'Ménages, personne de référence sans activité professionnelle'),
     # Profils de ménages
     ('profil_jeune_seul', 'prof_jeune_seul_2023', 'profils', '2023', 'Jeunes actifs seuls'),
     ('profil_couple_sans_enfant', 'prof_couple_sans_enf_2023', 'profils', '2023', 'Couples primo-accédants sans enfant'),
@@ -108,9 +120,23 @@ INDICATEURS = [
     ('rp_sousocc_tres_accentuee', 'logc_sousocc_tres_accentuee_2023', 'logement', '2023', 'Sous-occupation très accentuée'),
     ('vacants_longue_duree', 'lovac_vacants_2ans_2025', 'logement', '2025', 'Logements vacants depuis plus de 2 ans (parc privé)'),
     ('logements_sociaux', 'rpls_logements_2025', 'logement', '2025', 'Logements sociaux'),
+    # Parc social et loi SRU (restitution v4, page En synthèse)
+    ('logements_sociaux_mis_en_service', 'rpls_mises_service_2025', 'logement', '2024', 'Logements sociaux mis en service'),
+    ('logements_sociaux_etudiants', 'rpls_etudiants_2025', 'logement', '2025', 'Logements sociaux étudiants'),
+    ('logements_sociaux_1_piece', 'rpls_t1_2025', 'logement', '2025', 'Logements sociaux d\'une pièce'),
+    ('logements_sociaux_2_pieces', 'rpls_t2_2025', 'logement', '2025', 'Logements sociaux de 2 pièces'),
+    ('communes_sru_soumises', 'sru_soumise_2026', 'logement', '2026', 'Communes soumises à la loi SRU'),
+    ('communes_sru_deficitaires', 'sru_deficitaire_2025', 'logement', '2025', 'Communes déficitaires en logements sociaux (SRU)'),
+    ('communes_sru_carencees', 'sru_carencee_2023_2025', 'logement', '2023-2025', 'Communes carencées (SRU)'),
     # Construction neuve
     ('autorises_3ans', 'sit_autorises_3ans', 'construction', '2023-2025', 'Logements autorisés'),
     ('autorises_maisons_3ans', 'sit_autorises_maisons_3ans', 'construction', '2023-2025', 'Maisons autorisées'),
+    # Mises en chantier par type sur les trois dernières années publiées (restitution v4 : la forme des logements à construire
+    # se lit dans ce qui est réellement commencé, pas dans les autorisations)
+    ('commences_maisons_3ans', ' + '.join(f'sit_commences_{t}_{a}' for a in (2022, 2023, 2024) for t in ('indiv_pur', 'indiv_groupe')),
+     'construction', '2022-2024', 'Maisons mises en chantier (individuel pur et groupé)'),
+    ('commences_collectif_3ans', ' + '.join(f'sit_commences_{t}_{a}' for a in (2022, 2023, 2024) for t in ('collectif', 'residence')),
+     'construction', '2022-2024', 'Logements collectifs mis en chantier (collectif et résidences)'),
     # Marché et prix
     ('prix_m2_maison', 'dvf_prix_m2_maisons_2025', 'marche', '2025', 'Prix médian au m² d\'une maison'),
     ('prix_m2_appartement', 'dvf_prix_m2_appartements_2025', 'marche', '2025', 'Prix médian au m² d\'un appartement'),
@@ -205,6 +231,10 @@ REPARTITIONS = {
     'age_reference': ('menages', '2023', 'Âge de la personne de référence', [
         ('Moins de 25 ans', 'lage_age_15_24_2023'), ('25 à 39 ans', 'lage_age_25_39_2023'), ('40 à 54 ans', 'lage_age_40_54_2023'),
         ('55 à 64 ans', 'lage_age_55_64_2023'), ('65 à 79 ans', 'lage_age_65_79_2023'), ('80 ans ou plus', 'lage_age_80p_2023')]),
+    'csp': ('menages', '2023', 'Catégorie socioprofessionnelle de la personne de référence', [
+        ('Agriculteurs', 'menc_pcs_agri_2023'), ('Artisans, commerçants', 'menc_pcs_artcom_2023'), ('Cadres', 'menc_pcs_cadres_2023'),
+        ('Professions intermédiaires', 'menc_pcs_profint_2023'), ('Employés', 'menc_pcs_employes_2023'),
+        ('Ouvriers', 'menc_pcs_ouvriers_2023'), ('Retraités', 'menc_pcs_retraites_2023'), ('Sans activité', 'menc_pcs_inactifs_2023')]),
     'menages_taille': ('menages', '2023', 'Ménages par nombre de personnes', [
         ('1', 'menc_1p_2023'), ('2', 'mnoc_2pers_2023'), ('3', 'mnoc_3pers_2023'), ('4', 'mnoc_4pers_2023'),
         ('5 ou +', 'mnoc_5pers_2023 + mnoc_6pers_p_2023')]),
@@ -251,6 +281,15 @@ REPARTITIONS = {
         (z.upper()[:2] + z[2:], f'zclim_{z}') for z in ('h1a', 'h1b', 'h1c', 'h2a', 'h2b', 'h2c', 'h2d', 'h3')]),
 }
 
+# Communes (fichier communes, carte de la page Où quand un EPCI est choisi ; le besoin n'est pas calculé sous l'EPCI) :
+# (nom stable, colonne de la base, thème, millésime, libellé court). evolution_menages : ménages 2023 et MENAGES_DEBUT.
+COMMUNES = [
+    ('menages', 'menc_2023', 'menages', '2023', 'Ménages'),
+    ('prix_m2', 'dvf_prix_m2_maisons_2021_2026', 'marche', 'juillet 2021-juin 2026', 'Prix médian au m² d\'une maison'),
+]
+MENAGES_DEBUT = 'menc_2012'   # pour evolution_menages
+ANNEES_EVOLUTION = 2023 - 2012
+
 # Profils non affichés dans le graphique de la page « Pour qui » (ils se recoupent avec d'autres ou sont comptés en habitants)
 PROFILS_MASQUES = {'Seniors en grande maison', 'Grand âge seul', 'Salariés en mobilité (habitants)'}
 
@@ -281,8 +320,10 @@ def lire_dictionnaire():
     return d.drop_duplicates('colonne').set_index('colonne')
 
 
-def lire_base(besoin, dico):
-    """Lit dans les Parquet de la base les colonnes demandées (niveaux du rapport seulement). Garde-fou : colonne absente."""
+def lire_base(besoin, dico, niveaux=None):
+    """Lit dans les Parquet de la base les colonnes demandées (niveaux du rapport seulement, ou ceux donnés).
+    Garde-fou : colonne absente."""
+    niveaux = niveaux or list(NIVEAUX)
     import pyarrow.parquet as pq
     manquantes = [c for c in besoin if c not in dico.index]
     par_theme = {}
@@ -299,10 +340,35 @@ def lire_base(besoin, dico):
     base = None
     for th, cs in sorted(par_theme.items()):
         t = pd.read_parquet(PUB / f'{th}.parquet', columns=['niveau', 'code'] + sorted(set(cs)),
-                            filters=[('niveau', 'in', list(NIVEAUX))])
+                            filters=[('niveau', 'in', niveaux)])
         base = t if base is None else base.merge(t, on=['niveau', 'code'], how='outer')
-    base['id'] = [ident(n, c) for n, c in zip(base.niveau, base.code)]
+    if set(niveaux) <= set(NIVEAUX):
+        base['id'] = [ident(n, c) for n, c in zip(base.niveau, base.code)]
     return base
+
+
+def table_communes(dico, epci_ids):
+    """Une ligne par commune : identifiants (COM-, EPCI-, DEP-, REG-), ménages 2023, évolution annuelle moyenne des ménages
+    2012-2023 (calculée sur les nombres, vide si l'un manque ou si 2012 vaut 0), prix médian au m² d'une maison (DVF).
+    Garde-fous : colonne absente, identifiant en double, EPCI inconnu de territoires."""
+    t = pd.read_parquet(PUB / 'territoires.parquet', filters=[('niveau', '==', 'Commune')])
+    base = lire_base([c for _, c, *_ in COMMUNES] + [MENAGES_DEBUT], dico, niveaux=['Commune']).set_index('code')
+    base = base.reindex(t.code.values)
+    col = {nom: c for nom, c, *_ in COMMUNES}
+    m23, m12 = base[col['menages']].astype(float), base[MENAGES_DEBUT].astype(float)
+    evo = np.where(m23.notna() & m12.notna() & (m12 > 0), (m23 / m12.where(m12 > 0)) ** (1 / ANNEES_EVOLUTION) - 1, np.nan)
+    out = pd.DataFrame({
+        'id': 'COM-' + t.code.values, 'nom': t.nom.values,
+        'id_epci': ['EPCI-' + e if isinstance(e, str) and e else None for e in t.epci],
+        'id_departement': ['DEP-' + d if isinstance(d, str) and d else None for d in t.dep],
+        'id_region': ['REG-' + r if isinstance(r, str) and r else None for r in t.reg],
+        'menages': m23.values, 'evolution_menages': evo, 'prix_m2': base[col['prix_m2']].astype(float).values})
+    if out.id.duplicated().any():
+        raise ErreurPowerBI('communes en double : ' + ', '.join(out.id[out.id.duplicated()].head(10)))
+    inconnus = sorted(set(out.id_epci.dropna()) - set(epci_ids))
+    if inconnus or out.id_epci.isna().any():
+        raise ErreurPowerBI(f'communes sans EPCI ou EPCI absent de territoires : {inconnus[:10]}, {int(out.id_epci.isna().sum())} sans EPCI')
+    return out.sort_values('id').reset_index(drop=True)
 
 
 def ident(niveau, code):
@@ -360,6 +426,10 @@ def table_territoires():
     out['niveau_parent'] = [niv.get(p) if p else None for p in out.id_parent]
     out['nb_communes'] = [nb[n].get(c) for n, c in zip(out.niveau, out.code)]
     out['nb_communes'] = out.nb_communes.astype('Int64')
+    # départements où un EPCI a des communes, entre barres (« |DEP-75|DEP-91|DEP-92|DEP-93|DEP-94|DEP-95| » pour la Métropole du Grand
+    # Paris) : Paris, les Hauts-de-Seine et la Seine-Saint-Denis n'ont aucun EPCI dont ils sont le département principal
+    deps = com.dropna(subset=['epci', 'dep']).groupby('epci').dep.agg(lambda s: '|' + '|'.join('DEP-' + d for d in sorted(set(s))) + '|')
+    out['departements'] = [deps.get(c) if n == 'EPCI' else None for n, c in zip(out.niveau, out.code)]
     if out.id.duplicated().any():
         raise ErreurPowerBI('identifiants de territoire en double : ' + ', '.join(out.id[out.id.duplicated()].head(10)))
     if out.id_parent.notna().sum() != (out.niveau != 'France').sum() or not out.id_parent.dropna().isin(set(out.id)).all():
@@ -379,7 +449,8 @@ def correspondance(dico):
             definition = definition or 'Calcul : ' + formule_libelles(formule, libs) + '. ' + d0['definition']
         lignes.append({'fichier': fichier, 'nom_stable': nom, 'element': element, 'colonne_source': formule, 'theme': theme,
                        'millesime': millesime, 'libelle_court': court,
-                       'libelle': libelle or ('' if d0 is None else d0['libelle']),
+                       'libelle': libelle or ('' if d0 is None else d0['libelle'] if len(cs) == 1 or fichier != 'indicateurs'
+                                              else f'{court} ({millesime})'),
                        'unite': unite or ('' if d0 is None else d0['unite']),
                        'definition': definition or ('' if d0 is None else d0['definition']), 'source': src})
     for nom, col, th, mil, court in INDICATEURS:
@@ -393,6 +464,13 @@ def correspondance(dico):
     for r, (th, mil, court, liste) in REPARTITIONS.items():
         for mod, f in liste:
             ligne('repartitions', r, mod, f, th, mil, court)
+    for nom, col, th, mil, court in COMMUNES:
+        ligne('communes', nom, '', col, th, mil, court)
+    ligne('communes', 'evolution_menages', '', 'menc_2023', 'menages', '2012-2023', 'Évolution annuelle moyenne des ménages',
+          libelle='Évolution annuelle moyenne du nombre de ménages, 2012-2023', unite='taux annuel',
+          definition='(ménages 2023 / ménages 2012) à la puissance 1/11, moins 1 : taux annuel moyen calculé sur les nombres de '
+                     'ménages du recensement (colonnes menc_2012 et menc_2023) ; vide si l\'un des deux manque ou vaut 0.')
+    lignes[-1]['colonne_source'] = 'menc_2012, menc_2023'
     return pd.DataFrame(lignes)
 
 
@@ -421,9 +499,10 @@ def construire():
     """Renvoie les tables du rapport (dictionnaire nom -> DataFrame) sans rien écrire."""
     dico = lire_dictionnaire()
     corr = correspondance(dico)
-    besoin = sorted({c for f in corr.colonne_source for c in colonnes(f)})
+    besoin = sorted({c for f in corr[corr.fichier != 'communes'].colonne_source for c in colonnes(f)})
     base = lire_base(besoin, dico)
     terr = table_territoires()
+    communes = table_communes(dico, terr.id[terr.niveau == 'EPCI'])
     if set(base.id) != set(terr.id):
         raise ErreurPowerBI('les territoires des thèmes et de territoires.parquet ne correspondent pas')
     base = base.set_index('id').loc[terr.id]
@@ -477,7 +556,7 @@ def construire():
                'date': meta_base['mise_a_jour']},
               {'element': 'Géographie', 'ref': '', 'producteur': 'Insee', 'millesime': meta_base.get('geographie', ''), 'date': ''}]
     vus = set()
-    for c in besoin:
+    for c in besoin + [c for _, c, *_ in COMMUNES] + [MENAGES_DEBUT]:
         d = dico.loc[c]
         cle = (d['source_ref'], d['source'])
         if cle in vus or not d['source']: continue
@@ -485,7 +564,7 @@ def construire():
         lignes.append({'element': d['source'], 'ref': d['source_ref'], 'producteur': d['producteur'], 'millesime': d['millesime'], 'date': ''})
     meta = pd.DataFrame(lignes)
     return {'territoires': terr, 'indicateurs': ind, 'besoins_periode': bp, 'series': se, 'repartitions': rp,
-            'meta': meta, 'correspondance': corr}
+            'meta': meta, 'correspondance': corr, 'communes': communes}
 
 
 def main():
