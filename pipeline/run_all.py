@@ -34,6 +34,7 @@ COLONNES_REQUISES = {
                                'besoin_avant_vacants', 'besoin_construction')],
     'rp_menages_2012': [f'mnoc_{t}_2012' for t in ('1pers', '2pers', '3pers', '4pers', '5pers', '6pers_p', '5pers_p')]
                        + [f'mnoc_age_{a}_2012' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')],
+    'ecln': [f'ecln_{k}_2025t4_2026t3' for k in ('mev', 'resa', 'encours', 'delai', 'prix_m2_coll', 'prix_maison')],
 }
 
 

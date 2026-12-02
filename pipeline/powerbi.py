@@ -158,6 +158,14 @@ INDICATEURS = [
     ('prix_m2_appartement', 'dvf_prix_m2_appartements_2025', 'marche', '2025', 'Prix médian au m² d\'un appartement'),
     ('loyer_m2_appartement', 'loyers_m2_appartements_2025', 'marche', '2025', 'Loyer d\'annonce au m² d\'un appartement'),
     ('loyer_m2_maison', 'loyers_m2_maisons_2025', 'marche', '2025', 'Loyer d\'annonce au m² d\'une maison'),
+    # Logements neufs vendus aux particuliers (ECLN, quatre derniers trimestres publiés) : département, région et France
+    # métropolitaine seulement ; vide pour les zones d'emploi, les EPCI et les DOM
+    ('ecln_mises_en_vente', 'ecln_mev_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Logements neufs mis en vente'),
+    ('ecln_reservations', 'ecln_resa_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Logements neufs réservés'),
+    ('ecln_encours', 'ecln_encours_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Encours de logements neufs à vendre'),
+    ('ecln_delai_ecoulement', 'ecln_delai_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Délai d\'écoulement de l\'encours (mois)'),
+    ('ecln_prix_m2_collectif', 'ecln_prix_m2_coll_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen au m² d\'un appartement neuf'),
+    ('ecln_prix_maison', 'ecln_prix_maison_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen d\'une maison neuve'),
     ('communes_zone_tendue', 'zt_zone_tendue_2026', 'territoire', '2026', 'Communes en zone tendue'),
     ('communes_abis', 'abc_abis_2026', 'territoire', '2026', 'Communes en zone Abis'),
     ('communes_a', 'abc_a_2026', 'territoire', '2026', 'Communes en zone A'),

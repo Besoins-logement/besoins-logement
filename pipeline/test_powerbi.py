@@ -270,6 +270,31 @@ def test_menages_2012_taille_age():
     assert i.loc[i.index.str.startswith('ZE-'), 'menages_debut_1_personne'].notna().sum() >= 300
 
 
+def test_ecln():
+    """Logements neufs vendus aux particuliers (ECLN, lot B) : quatre derniers trimestres, département et au-dessus seulement."""
+    noms = {'ecln_mises_en_vente': 'mev', 'ecln_reservations': 'resa', 'ecln_encours': 'encours',
+            'ecln_delai_ecoulement': 'delai', 'ecln_prix_m2_collectif': 'prix_m2_coll', 'ecln_prix_maison': 'prix_maison'}
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, k in noms.items():
+        assert corr.loc[nom, 'colonne_source'] == f'ecln_{k}_2025t4_2026t3', nom
+        assert corr.loc[nom, 'millesime'] == '2025-T4 à 2026-T3', nom
+    i = lire('indicateurs').set_index('id')
+    for t in ['FR', 'DEP-33']:
+        print(f'       ECLN 2025-T4 à 2026-T3 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.1f}' for n in noms))
+    assert round(i.loc['DEP-33', 'ecln_reservations']) == 2158 and round(i.loc['DEP-33', 'ecln_mises_en_vente']) == 2048
+    assert round(i.loc['FR', 'ecln_reservations']) == 65343 and round(i.loc['REG-75', 'ecln_reservations']) == 4953
+    # France = somme des départements ; délai recalculé à partir des nombres à chaque niveau, jamais une moyenne de délais
+    dep = i[i.index.str.startswith('DEP-')]
+    assert round(dep.ecln_reservations.sum()) == round(i.loc['FR', 'ecln_reservations'])
+    d = i[i.ecln_reservations >= 100]    # valeurs arrondies à la décimale : écart négligeable au-delà de 100 réservations
+    assert ((d.ecln_encours / (d.ecln_reservations / 12) - d.ecln_delai_ecoulement).abs() < 0.1).all()
+    # vide (jamais 0) sous le département et dans les DOM
+    sous = i.index.str.startswith('ZE-') | i.index.str.startswith('EPCI-')
+    assert i.loc[sous, list(noms)].isna().all().all()
+    assert i.loc[[f'DEP-{c}' for c in ('971', '972', '973', '974', '976')], list(noms)].isna().all().all()
+    assert dep.ecln_reservations.notna().sum() >= 90
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))
