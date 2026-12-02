@@ -1,18 +1,18 @@
 {
- "date": "2026-11-24T16:13:42+00:00",
+ "date": "2026-12-02T13:51:56+00:00",
  "publiable": true,
  "modules": [
   {
    "module": "aav",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 32
+   "secondes": 26
   },
   {
    "module": "accueil_enfant",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 5
+   "secondes": 4
   },
   {
    "module": "apl",
@@ -30,7 +30,7 @@
    "module": "caf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 17
+   "secondes": 13
   },
   {
    "module": "catnat",
@@ -39,94 +39,118 @@
    "secondes": 10
   },
   {
+   "module": "conso_espaces",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 9
+  },
+  {
    "module": "copro",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 5
+   "secondes": 7
+  },
+  {
+   "module": "demande_hlm",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 0
   },
   {
    "module": "densite",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 6
+   "secondes": 5
   },
   {
    "module": "dispositifs_anct",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 9
   },
   {
    "module": "dpe",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 116
+   "secondes": 113
   },
   {
    "module": "dvf_stats",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 13
+   "secondes": 10
+  },
+  {
+   "module": "ecln",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 2
   },
   {
    "module": "economie_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 599
+   "secondes": 497
   },
   {
    "module": "energie_conso",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 14
+   "secondes": 17
+  },
+  {
+   "module": "eptb",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 1
   },
   {
    "module": "equipements_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 45
+   "secondes": 37
   },
   {
    "module": "filosofi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 87
+   "secondes": 76
   },
   {
    "module": "france_travail",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 15
+   "secondes": 14
   },
   {
    "module": "gares",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 2
   },
   {
    "module": "ircom",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 4
+   "secondes": 5
   },
   {
    "module": "lovac",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 2
   },
   {
    "module": "loyers",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 13
+   "secondes": 7
   },
   {
    "module": "ptz",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 24
+   "secondes": 19
   },
   {
    "module": "qpv",
@@ -135,40 +159,52 @@
    "secondes": 1
   },
   {
+   "module": "retrait_argiles",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 0
+  },
+  {
    "module": "rp_emploi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 736
+   "secondes": 623
   },
   {
    "module": "rp_logement",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 443
+   "secondes": 370
   },
   {
    "module": "rp_menages",
    "etat": "ok",
    "blocs": 2,
-   "secondes": 501
+   "secondes": 428
+  },
+  {
+   "module": "rp_menages_2012",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 39
   },
   {
    "module": "rp_population",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 217
+   "secondes": 184
   },
   {
    "module": "rpls",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1383
+   "secondes": 1250
   },
   {
    "module": "sitadel",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 53
+   "secondes": 49
   },
   {
    "module": "sru",
@@ -192,13 +228,13 @@
    "module": "urssaf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 32
+   "secondes": 31
   },
   {
    "module": "zonage_abc",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 2
   },
   {
    "module": "zone_climatique",
@@ -210,22 +246,15 @@
    "module": "zones_tendues",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 9
   }
  ],
  "echecs": [],
- "indicateurs": 2452,
- "indicateurs_ajoutes": [
-  "gares_voyageurs_2025"
- ],
- "indicateurs_supprimes": [
-  "gares_voyageurs_2019",
-  "gares_voyageurs_2024"
- ],
- "suppressions_acceptees": [
-  "gares_voyageurs_2019",
-  "gares_voyageurs_2024"
- ],
+ "indicateurs": 2534,
+ "indicateurs_ajoutes": [],
+ "indicateurs_supprimes": [],
+ "suppressions_acceptees": [],
  "powerbi": "ok",
- "contours_manquants": []
+ "contours_manquants": [],
+ "colonnes_manquantes": []
 }
