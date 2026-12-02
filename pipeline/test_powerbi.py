@@ -318,6 +318,25 @@ def test_demande_logement_social():
     assert epci.notna().sum() >= 1150 and (epci.dropna() > 0).all()
 
 
+def test_eptb():
+    """Terrains à bâtir et maisons (EPTB 2024, lot B) : région et France ; France = moyenne pondérée qui redonne le chiffre publié."""
+    noms = {'eptb_prix_terrain': 'eptb_prix_terrain_2024', 'eptb_surface_terrain': 'eptb_surface_terrain_2024',
+            'eptb_prix_maison': 'eptb_prix_maison_2024'}
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, col in noms.items():
+        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2024', nom
+    i = lire('indicateurs').set_index('id')
+    for t in ['FR', 'REG-75', 'DEP-33']:
+        print(f'       EPTB 2024 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.0f}' for n in noms))
+    assert round(i.loc['FR', 'eptb_prix_terrain'], -2) == 95000 and round(i.loc['FR', 'eptb_prix_maison'], -2) == 225500
+    assert round(i.loc['REG-75', 'eptb_prix_terrain']) == 81336 and round(i.loc['REG-75', 'eptb_surface_terrain']) == 1208
+    # vide sous la région, et pour les régions d'outre-mer (diffusées ensemble seulement)
+    sous = ~(i.index.str.startswith('REG-') | (i.index == 'FR'))
+    assert i.loc[sous, list(noms)].isna().all().all()
+    assert i.loc[['REG-01', 'REG-02', 'REG-03', 'REG-04', 'REG-06'], list(noms)].isna().all().all()
+    assert i.loc[i.index.str.startswith('REG-'), 'eptb_prix_terrain'].notna().sum() == 13
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))

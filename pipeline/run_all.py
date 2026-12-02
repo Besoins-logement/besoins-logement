@@ -36,6 +36,7 @@ COLONNES_REQUISES = {
                        + [f'mnoc_age_{a}_2012' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')],
     'ecln': [f'ecln_{k}_2025t4_2026t3' for k in ('mev', 'resa', 'encours', 'delai', 'prix_m2_coll', 'prix_maison')],
     'demande_hlm': ['sne_demandes_2025', 'sne_attributions_2025'],
+    'eptb': ['eptb_prix_terrain_2024', 'eptb_surface_terrain_2024', 'eptb_prix_maison_2024'],
 }
 
 

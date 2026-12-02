@@ -169,6 +169,10 @@ INDICATEURS = [
     ('ecln_delai_ecoulement', 'ecln_delai_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Délai d\'écoulement de l\'encours (mois)'),
     ('ecln_prix_m2_collectif', 'ecln_prix_m2_coll_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen au m² d\'un appartement neuf'),
     ('ecln_prix_maison', 'ecln_prix_maison_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen d\'une maison neuve'),
+    # Terrains à bâtir et maisons individuelles en secteur diffus (EPTB) : région et France seulement ; pas de coût total
+    ('eptb_prix_terrain', 'eptb_prix_terrain_2024', 'marche', '2024', 'Prix moyen d\'un terrain à bâtir'),
+    ('eptb_surface_terrain', 'eptb_surface_terrain_2024', 'marche', '2024', 'Surface moyenne d\'un terrain à bâtir'),
+    ('eptb_prix_maison', 'eptb_prix_maison_2024', 'marche', '2024', 'Prix moyen d\'une maison individuelle construite'),
     ('communes_zone_tendue', 'zt_zone_tendue_2026', 'territoire', '2026', 'Communes en zone tendue'),
     ('communes_abis', 'abc_abis_2026', 'territoire', '2026', 'Communes en zone Abis'),
     ('communes_a', 'abc_a_2026', 'territoire', '2026', 'Communes en zone A'),
