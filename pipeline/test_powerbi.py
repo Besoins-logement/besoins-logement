@@ -295,6 +295,29 @@ def test_ecln():
     assert dep.ecln_reservations.notna().sum() >= 90
 
 
+def test_demande_logement_social():
+    """Demande de logement social (SNE, lot B) : EPCI et au-dessus ; région = somme des départements ; zones d'emploi vides."""
+    noms = {'demandes_logement_social': 'sne_demandes_2025', 'attributions_logement_social': 'sne_attributions_2025'}
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, col in noms.items():
+        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2025', nom
+    i = lire('indicateurs').set_index('id')
+    for t in ['FR', 'DEP-33', 'EPCI-243300316']:
+        print(f'       demande de logement social 2025 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.0f}' for n in noms))
+    assert round(i.loc['FR', 'demandes_logement_social']) == 2889536 and round(i.loc['FR', 'attributions_logement_social']) == 398716
+    assert round(i.loc['DEP-33', 'demandes_logement_social']) == 74174 and round(i.loc['DEP-33', 'attributions_logement_social']) == 9505
+    assert round(i.loc['EPCI-243300316', 'demandes_logement_social']) == 53293      # Bordeaux Métropole
+    t = lire('territoires').set_index('id')
+    dep = t[t.niveau == 'Département']
+    for r in ['REG-75', 'REG-11']:
+        s = i.loc[dep.index[dep.id_parent == r], 'demandes_logement_social'].sum()
+        assert abs(s - i.loc[r, 'demandes_logement_social']) < 1, r
+    assert i.loc[dep.index, 'demandes_logement_social'].notna().all()
+    assert i.loc[i.index.str.startswith('ZE-'), list(noms)].isna().all().all()
+    epci = i.loc[i.index.str.startswith('EPCI-'), 'demandes_logement_social']
+    assert epci.notna().sum() >= 1150 and (epci.dropna() > 0).all()
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))

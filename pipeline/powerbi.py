@@ -144,6 +144,9 @@ INDICATEURS = [
     ('communes_sru_soumises', 'sru_soumise_2026', 'logement', '2026', 'Communes soumises à la loi SRU'),
     ('communes_sru_deficitaires', 'sru_deficitaire_2025', 'logement', '2025', 'Communes déficitaires en logements sociaux (SRU)'),
     ('communes_sru_carencees', 'sru_carencee_2023_2025', 'logement', '2023-2025', 'Communes carencées (SRU)'),
+    # Demande de logement social (SNE) : EPCI, département, région, France ; vide pour les zones d'emploi
+    ('demandes_logement_social', 'sne_demandes_2025', 'logement', '2025', 'Demandes de logement social en cours au 31 décembre'),
+    ('attributions_logement_social', 'sne_attributions_2025', 'logement', '2025', 'Attributions de logements sociaux'),
     # Construction neuve
     ('autorises_3ans', 'sit_autorises_3ans', 'construction', '2023-2025', 'Logements autorisés'),
     ('autorises_maisons_3ans', 'sit_autorises_maisons_3ans', 'construction', '2023-2025', 'Maisons autorisées'),
