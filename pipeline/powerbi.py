@@ -5,7 +5,8 @@ Lancé par run_all.py juste après assembler.py (ou seul : python pipeline/power
 et écrit, pour les niveaux France, Région, Département, Zone d'emploi et EPCI seulement :
   territoires      une ligne par territoire : id, niveau, hiérarchie, parent de comparaison, nombre de communes
   indicateurs      table large : id puis les indicateurs du rapport sous des noms stables (sans année)
-  besoins_periode  table longue : id, période, besoin et ses composantes
+  besoins_periode  table longue : id, période, scénario (haut, central, bas), besoin et ses composantes ; une ligne par
+                   territoire, période et scénario : toujours filtrer le scénario (haut par défaut, comme la CERC AURA)
   series           table longue : id, série, année, valeur
   repartitions     table longue : id, répartition, modalité, ordre, valeur (toutes les barres empilées ou groupées)
   meta             date de mise à jour de la base et millésime de chaque source utilisée
@@ -196,16 +197,19 @@ INDICATEURS = [
     ('communes_h3', 'zclim_h3', 'risques_energie', 'RE2020', 'Communes en zone climatique H3'),
 ]
 
-# Besoin par période : nom stable -> colonne de la base ({p} = 2030, 3040 ou 4050)
+# Besoin par période et par scénario de population du SDES : nom stable -> colonne de la base ({p} = 2030, 3040 ou 4050 ;
+# {s} = suffixe du scénario). Une ligne de besoins_periode par territoire, période et scénario (colonne scenario : haut,
+# central, bas) : toujours filtrer le scénario dans le rapport. Le scénario haut est celui de la CERC AURA et des contrôles.
+SCENARIOS = {'haut': '', 'central': '_central', 'bas': '_bas'}
 BESOINS = [
-    ('besoin_construction', 'bes_besoin_construction_{p}', 'Besoin en construction'),
-    ('besoin_avant_vacants', 'bes_besoin_avant_vacants_{p}', 'Besoin avant vacants'),
-    ('menages', 'bes_menages_{p}', 'Croissance des ménages'),
-    ('fluidite', 'bes_fluidite_{p}', 'Fluidité du parc'),
-    ('residences_secondaires', 'bes_res_secondaires_{p}', 'Résidences secondaires'),
-    ('renouvellement', 'bes_renouvellement_{p}', 'Renouvellement du parc'),
-    ('mal_logement', 'bes_mal_logement_{p}', 'Résorption du mal-logement'),
-    ('vacants_mobilises', 'bes_vacants_mobilises_{p}', 'Vacants remis sur le marché'),
+    ('besoin_construction', 'bes_besoin_construction{s}_{p}', 'Besoin en construction'),
+    ('besoin_avant_vacants', 'bes_besoin_avant_vacants{s}_{p}', 'Besoin avant vacants'),
+    ('menages', 'bes_menages{s}_{p}', 'Croissance des ménages'),
+    ('fluidite', 'bes_fluidite{s}_{p}', 'Fluidité du parc'),
+    ('residences_secondaires', 'bes_res_secondaires{s}_{p}', 'Résidences secondaires'),
+    ('renouvellement', 'bes_renouvellement{s}_{p}', 'Renouvellement du parc'),
+    ('mal_logement', 'bes_mal_logement{s}_{p}', 'Résorption du mal-logement'),
+    ('vacants_mobilises', 'bes_vacants_mobilises{s}_{p}', 'Vacants remis sur le marché'),
 ]
 
 # Séries : nom -> (thème, libellé court, [(année, colonne de la base)])
@@ -455,9 +459,10 @@ def correspondance(dico):
                        'definition': definition or ('' if d0 is None else d0['definition']), 'source': src})
     for nom, col, th, mil, court in INDICATEURS:
         ligne('indicateurs', nom, '', col, th, mil, court)
-    for p, lab in PERIODES.items():
-        for nom, col, court in BESOINS:
-            ligne('besoins_periode', nom, lab, col.format(p=p), 'besoins', lab, court)
+    for sc, s in SCENARIOS.items():
+        for p, lab in PERIODES.items():
+            for nom, col, court in BESOINS:
+                ligne('besoins_periode', nom, f'{lab} {sc}', col.format(p=p, s=s), 'besoins', lab, court)
     for s, (th, court, liste) in SERIES.items():
         for a, col in liste:
             ligne('series', s, str(a), col, th, str(a), court)
@@ -514,13 +519,14 @@ def construire():
     ind = pd.DataFrame(cols)
     ind['classe_2030_2040'] = ind.classe_2030_2040.astype('Int64')
 
-    # besoin par période
+    # besoin par période et par scénario (le scénario haut d'abord : mêmes lignes et valeurs qu'avant l'ajout des scénarios)
     bp = []
-    for p, lab in PERIODES.items():
-        x = pd.DataFrame({'id': terr.id.values, 'periode': lab})
-        for nom, col, _ in BESOINS:
-            x[nom] = base[col.format(p=p)].values
-        bp.append(x)
+    for sc, s in SCENARIOS.items():
+        for p, lab in PERIODES.items():
+            x = pd.DataFrame({'id': terr.id.values, 'periode': lab, 'scenario': sc})
+            for nom, col, _ in BESOINS:
+                x[nom] = base[col.format(p=p, s=s)].values
+            bp.append(x)
     bp = pd.concat(bp, ignore_index=True)
 
     # séries
@@ -542,7 +548,7 @@ def construire():
         raise ErreurPowerBI('modalité avec deux ordres différents (tri impossible dans Power BI) : ' + ', '.join(doubles[doubles > 1].index))
 
     # garde-fou : la règle de classe appliquée à 2030-2040 redonne la classe publiée par la base
-    b3 = bp[bp.periode == '2030-2040'].set_index('id')
+    b3 = bp[(bp.periode == '2030-2040') & (bp.scenario == 'haut')].set_index('id')
     cl = classe(ind.set_index('id').construction_actuelle, b3.besoin_avant_vacants, b3.besoin_construction)
     pub = ind.set_index('id').classe_2030_2040.astype(float)
     diff = ~((cl == pub) | (cl.isna() & pub.isna()))

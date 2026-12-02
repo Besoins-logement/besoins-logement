@@ -21,13 +21,19 @@ def lire(nom):
     return pd.read_csv(P / f'{nom}.csv.gz', sep=';', dtype={'id': str, 'code': str, 'id_parent': str})
 
 
+def besoins_haut():
+    """Lignes du scénario haut de besoins_periode (scénario de la CERC AURA, sur lequel portent les contrôles)."""
+    b = lire('besoins_periode')
+    return b[b.scenario == 'haut'].drop(columns='scenario')
+
+
 def test_fichiers_presents():
     for n in ['territoires', 'indicateurs', 'besoins_periode', 'series', 'repartitions', 'meta', 'correspondance', 'communes']:
         assert (P / f'{n}.csv.gz').exists(), n
 
 
 def test_besoin_france_par_decennie():
-    b = lire('besoins_periode').set_index(['id', 'periode']).besoin_construction
+    b = besoins_haut().set_index(['id', 'periode']).besoin_construction
     assert round(b['FR', '2020-2030']) == CONTROLE['besoin_2020_2030']
     assert round(b['FR', '2030-2040']) == CONTROLE['besoin_2030_2040']
     assert round(b['FR', '2040-2050']) == CONTROLE['besoin_2040_2050']
@@ -35,7 +41,7 @@ def test_besoin_france_par_decennie():
 
 def test_construction_couverture_manque_france():
     i = lire('indicateurs').set_index('id')
-    b = lire('besoins_periode').set_index(['id', 'periode']).besoin_construction
+    b = besoins_haut().set_index(['id', 'periode']).besoin_construction
     cons = i.loc['FR', 'construction_actuelle']
     assert round(cons, -2) == CONTROLE['construction_actuelle']
     assert round(cons / b['FR', '2030-2040'] * 100) == CONTROLE['couverture_2030_2040_pct']
@@ -56,7 +62,7 @@ def test_departements_par_classe_mayotte_hors_champ():
 def test_regle_de_classe_par_periode():
     """La règle du rapport (1 si construction >= besoin avant vacants, 2 si >= besoin, sinon 3) redonne bes_classe_3040."""
     i = lire('indicateurs').set_index('id')
-    b = lire('besoins_periode'); b = b[b.periode == '2030-2040'].set_index('id').loc[i.index]
+    b = besoins_haut(); b = b[b.periode == '2030-2040'].set_index('id').loc[i.index]
     cl = powerbi.classe(i.construction_actuelle, b.besoin_avant_vacants, b.besoin_construction)
     pub = i.classe_2030_2040.astype(float)
     assert ((cl == pub) | (cl.isna() & pub.isna())).all()
@@ -195,6 +201,41 @@ def test_valeurs_absentes_restent_vides():
     i = lire('indicateurs').set_index('id')
     assert pd.isna(i.loc['DEP-67', 'prix_m2_maison'])          # DVF absent en Alsace-Moselle
     assert pd.isna(i.loc['DEP-976', 'population']) or i.loc['DEP-976', 'population'] != 0
+
+
+def test_scenarios_sdes():
+    """Scénarios de population du SDES (lot B, P2-002) : besoins_periode a une ligne par territoire, période et scénario ;
+    le scénario haut garde les valeurs d'avant (contrôles France) ; central et bas ont les mêmes colonnes et périodes."""
+    b = lire('besoins_periode')
+    assert list(b.columns[:3]) == ['id', 'periode', 'scenario']
+    assert b.groupby(['scenario', 'periode']).size().to_dict() == {(s, p): 1680 for s in ('bas', 'central', 'haut')
+                                                                   for p in ('2020-2030', '2030-2040', '2040-2050')}
+    assert not b.duplicated(['id', 'periode', 'scenario']).any()
+    # le scénario haut redonne exactement les colonnes de la base d'origine (bes_<composante>_<décennie>)
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'besoins_periode'].set_index(['nom_stable', 'element']).colonne_source
+    assert corr['besoin_construction', '2030-2040 haut'] == 'bes_besoin_construction_3040'
+    assert corr['besoin_construction', '2030-2040 central'] == 'bes_besoin_construction_central_3040'
+    assert corr['menages', '2020-2030 bas'] == 'bes_menages_bas_2030'
+    v = b.set_index(['id', 'periode', 'scenario'])
+    bc = v.besoin_construction
+    for p in ('2020-2030', '2030-2040', '2040-2050'):
+        print(f"       besoin en construction {p} : France haut {bc['FR', p, 'haut']:.0f}, central {bc['FR', p, 'central']:.0f}, "
+              f"bas {bc['FR', p, 'bas']:.0f} ; Gironde haut {bc['DEP-33', p, 'haut']:.0f}, central {bc['DEP-33', p, 'central']:.0f}, "
+              f"bas {bc['DEP-33', p, 'bas']:.0f}")
+    # ménages : chiffres de l'étude du SDES (scénario central 208 000 / 139 000 / 55 000 par an ; bas 2030-2040 : 92 000)
+    m = v.menages
+    assert (round(m['FR', '2020-2030', 'central'], -3), round(m['FR', '2030-2040', 'central'], -3), round(m['FR', '2040-2050', 'central'], -3)) == (207000, 139000, 55000)
+    assert round(m['FR', '2030-2040', 'bas'], -3) == 92000 and round(m['FR', '2030-2040', 'haut'], -3) == 192000
+    # ordre des scénarios et mal-logement identique dans les trois scénarios
+    for p in ('2020-2030', '2030-2040', '2040-2050'):
+        assert bc['FR', p, 'bas'] < bc['FR', p, 'central'] < bc['FR', p, 'haut']
+    ml = v.mal_logement.unstack('scenario')
+    assert ((ml.haut - ml.central).abs().max() < 0.5) and ((ml.haut - ml.bas).abs().max() < 0.5)
+    # Mayotte : vide dans tous les scénarios, jamais 0
+    assert b[b.id == 'DEP-976'].drop(columns=['id', 'periode', 'scenario']).isna().all().all()
+    # somme des composantes = besoin en construction, dans chaque scénario
+    comp = v.menages + v.fluidite + v.residences_secondaires + v.renouvellement + v.mal_logement - v.vacants_mobilises
+    assert (comp - bc).abs().max() < 1
 
 
 def test_garde_fou_colonne_absente():

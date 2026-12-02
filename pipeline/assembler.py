@@ -129,12 +129,15 @@ def synthese_besoins(tabs):
     if 'besoins' not in tabs or 'construction' not in tabs: return []
     b, c = tabs['besoins'], tabs['construction']
     new = []
-    for d, lab in [('2030', '2020-2030'), ('3040', '2030-2040'), ('4050', '2040-2050')]:
-        comp = [f'bes_{k}_{d}' for k in ['menages', 'fluidite', 'res_secondaires', 'renouvellement', 'mal_logement']]
-        b[f'bes_besoin_avant_vacants_{d}'] = b[comp].sum(axis=1, min_count=1).round(1)
-        b[f'bes_besoin_construction_{d}'] = (b[f'bes_besoin_avant_vacants_{d}'] - b[f'bes_vacants_mobilises_{d}']).round(1)
-        new += [(f'bes_besoin_avant_vacants_{d}', f'Besoin avant vacants {lab}', 'logements par an', 'Ménages + fluidité + résidences secondaires + renouvellement + mal-logement.'),
-                (f'bes_besoin_construction_{d}', f'Besoin en construction {lab}', 'logements par an', 'Besoin avant vacants - vacants remis sur le marché (formule de la CERC AURA, sans la composante industrie).')]
+    def totaux(s, nom):
+        """Besoin avant vacants et besoin en construction par décennie ; s = suffixe du scénario ('' : haut, '_central', '_bas')."""
+        for d, lab in [('2030', '2020-2030'), ('3040', '2030-2040'), ('4050', '2040-2050')]:
+            comp = [f'bes_{k}{s}_{d}' for k in ['menages', 'fluidite', 'res_secondaires', 'renouvellement', 'mal_logement']]
+            b[f'bes_besoin_avant_vacants{s}_{d}'] = b[comp].sum(axis=1, min_count=1).round(1)
+            b[f'bes_besoin_construction{s}_{d}'] = (b[f'bes_besoin_avant_vacants{s}_{d}'] - b[f'bes_vacants_mobilises{s}_{d}']).round(1)
+            new.extend([(f'bes_besoin_avant_vacants{s}_{d}', f'Besoin avant vacants {lab}{nom}', 'logements par an', 'Ménages + fluidité + résidences secondaires + renouvellement + mal-logement.'),
+                        (f'bes_besoin_construction{s}_{d}', f'Besoin en construction {lab}{nom}', 'logements par an', 'Besoin avant vacants - vacants remis sur le marché (formule de la CERC AURA, sans la composante industrie).')])
+    totaux('', '')      # scénario haut, scénario de référence de la base (colonnes sans suffixe)
     key = c.niveau + '|' + c.code.astype(str)
     cons = pd.Series(c['sit_construction_actuelle'].values, index=key)
     kb = b.niveau + '|' + b.code.astype(str)
@@ -156,6 +159,10 @@ def synthese_besoins(tabs):
             ('bes_couverture_3040', 'Taux de couverture 2030-2040', 'part (1 = 100 %)', 'Construction actuelle / besoin en construction 2030-2040.'),
             ('bes_classe_3040', 'Classe de conclusion 2030-2040', '1, 2 ou 3', '1 : la construction actuelle couvre le besoin sans les vacants ; 2 : elle ne le couvre qu\'avec eux ; 3 : elle ne le couvre pas.'),
             ('bes_conclusion_3040', 'Conclusion 2030-2040', '', 'Libellé de la classe (même règle que la CERC AURA).')]
+    # scénarios central et bas du SDES (même calcul ; la conclusion et la couverture restent sur le scénario haut)
+    for s, nom in [('_central', ', scénario central'), ('_bas', ', scénario bas')]:
+        if f'bes_menages{s}_2030' in b.columns:
+            totaux(s, nom)
     return [{'col': c_, 'libelle': l, 'unite': u, 'definition': d_ + ' Calcul de la base (bloc 1).', 'agregation': 'texte' if c_ == 'bes_conclusion_3040' else 'calcul',
              'annee': '2030-2040' if '3040' in c_ else '', '_source': {'ref': 'P2-056, B1-02', 'nom': 'Calcul de la base à partir du SDES et de Sitadel', 'producteur': 'Projet Besoins en logement'}} for c_, l, u, d_ in new]
 
@@ -178,7 +185,7 @@ def main():
     for th, t in tabs.items():
         t.to_parquet(PUB / f'{th}.parquet', index=False, compression='zstd', compression_level=12)
         (PUB / 'csv').mkdir(exist_ok=True)
-        t.to_csv(PUB / 'csv' / f'{th}.csv.gz', sep=';', index=False, encoding='utf-8-sig', compression={'method': 'gzip', 'compresslevel': 9, 'mtime': 0})
+        t.to_csv(PUB / 'csv' / f'{th}.csv.gz', sep=';', index=False, encoding='utf-8-sig', lineterminator='\n', compression={'method': 'gzip', 'compresslevel': 9, 'mtime': 0})
     # territoires et appartenances (pour les filtres du site)
     terr = tabs[next(iter(tabs))][['niveau', 'code', 'nom']].copy()
     com = ref.rename(columns={'CODGEO': 'code'})
@@ -193,7 +200,7 @@ def main():
     terr['LIBREG'] = terr.REG.map(reg); terr['LIBDEP'] = terr.DEP.map(dep)
     terr.columns = [c.lower() for c in terr.columns]
     terr.to_parquet(PUB / 'territoires.parquet', index=False, compression='zstd')
-    terr.to_csv(PUB / 'csv' / 'territoires.csv.gz', sep=';', index=False, encoding='utf-8-sig', compression={'method': 'gzip', 'compresslevel': 9, 'mtime': 0})
+    terr.to_csv(PUB / 'csv' / 'territoires.csv.gz', sep=';', index=False, encoding='utf-8-sig', lineterminator='\n', compression={'method': 'gzip', 'compresslevel': 9, 'mtime': 0})
     # dictionnaire
     rows = []
     for x in dico:
@@ -207,7 +214,7 @@ def main():
                      'millesime': s.get('millesime', ''), 'licence': s.get('licence', ''), 'communes_renseignees': cov})
     dic = pd.DataFrame(rows)
     dic.to_parquet(PUB / 'dictionnaire.parquet', index=False, compression='zstd')
-    dic.to_csv(PUB / 'dictionnaire.csv', index=False, encoding='utf-8-sig')
+    dic.to_csv(PUB / 'dictionnaire.csv', index=False, encoding='utf-8-sig', lineterminator='\n')
     # catalogue des sources
     if REGISTRE.exists():
         cat = pd.read_csv(REGISTRE, dtype=str)
@@ -223,11 +230,11 @@ def main():
                 nouv.append({'Réf.': r, 'Source': s.get('nom', ''), 'Producteur': s.get('producteur', ''), 'Adresse': s.get('url', ''), 'Millésime': s.get('millesime', ''),
                              'Licence': s.get('licence', ''), 'integration': 'Intégrée', 'Type': 'Jeu de données'})
         cat = pd.concat([cat, pd.DataFrame(nouv)], ignore_index=True)
-        cat.to_csv(PUB / 'sources.csv', index=False, encoding='utf-8-sig')
+        cat.to_csv(PUB / 'sources.csv', index=False, encoding='utf-8-sig', lineterminator='\n')
     meta = {'mise_a_jour': datetime.date.today().isoformat(), 'geographie': 'COG 2026 (34 875 communes)',
             'themes': {th: {'libelle': THEMES[th], 'fichier': f'{th}.parquet', 'indicateurs': int((dic.theme == th).sum())} for th in tabs},
             'niveaux': [n for n, _, _ in NIVEAUX], 'indicateurs': int(len(dic)), 'territoires': int(len(terr))}
-    json.dump(meta, open(PUB / 'meta.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(meta, open(PUB / 'meta.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print('thèmes :', {th: (len(t), t.shape[1] - 3, round((PUB / f'{th}.parquet').stat().st_size / 1e6, 1)) for th, t in tabs.items()})
     print('indicateurs :', len(dic), '| territoires :', len(terr))
 
