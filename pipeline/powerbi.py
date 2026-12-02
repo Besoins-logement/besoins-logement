@@ -179,6 +179,11 @@ INDICATEURS = [
     ('eptb_prix_terrain', 'eptb_prix_terrain_2024', 'marche', '2024', 'Prix moyen d\'un terrain à bâtir'),
     ('eptb_surface_terrain', 'eptb_surface_terrain_2024', 'marche', '2024', 'Surface moyenne d\'un terrain à bâtir'),
     ('eptb_prix_maison', 'eptb_prix_maison_2024', 'marche', '2024', 'Prix moyen d\'une maison individuelle construite'),
+    # Prêts à taux zéro émis (base PTZ ouverte, dernière année 2021) : communes publiées seulement (groupes d'au moins
+    # 11 prêts), les sommes sous-estiment le total réel ; vide si aucune commune du territoire n'est publiée
+    ('ptz_nb', 'ptz_nb_2021', 'marche', '2021', 'Prêts à taux zéro émis'),
+    ('ptz_neuf', 'ptz_neuf_2021', 'marche', '2021', 'Prêts à taux zéro émis pour un logement neuf'),
+    ('ptz_ancien', 'ptz_ancien_2021', 'marche', '2021', 'Prêts à taux zéro émis pour un logement ancien'),
     ('communes_zone_tendue', 'zt_zone_tendue_2026', 'territoire', '2026', 'Communes en zone tendue'),
     ('communes_abis', 'abc_abis_2026', 'territoire', '2026', 'Communes en zone Abis'),
     ('communes_a', 'abc_a_2026', 'territoire', '2026', 'Communes en zone A'),

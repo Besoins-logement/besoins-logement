@@ -387,6 +387,24 @@ def test_conso_espaces():
     assert i.loc[epci, noms].notna().all().all()
 
 
+def test_ptz():
+    """Prêts à taux zéro 2021 sous des noms stables (lot B) : sommes des communes publiées, vides et jamais 0 sans commune publiée."""
+    noms = {'ptz_nb': 'ptz_nb_2021', 'ptz_neuf': 'ptz_neuf_2021', 'ptz_ancien': 'ptz_ancien_2021'}
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, col in noms.items():
+        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2021', nom
+    i = lire('indicateurs').set_index('id')
+    for t in ['FR', 'DEP-33', 'EPCI-243300316']:
+        print(f'       PTZ 2021 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.0f}' for n in noms))
+    b = pd.read_parquet(powerbi.PUB / 'marche.parquet', filters=[('niveau', '==', 'France')], columns=list(noms.values()))
+    for nom, col in noms.items():
+        assert round(i.loc['FR', nom]) == round(b[col].iloc[0]), nom
+    # neuf et ancien publiés par groupes séparés : leur somme ne dépasse pas le total publié
+    v = i[list(noms)].dropna()
+    assert (v.ptz_neuf <= v.ptz_nb + 1e-6).all() and (v.ptz_ancien <= v.ptz_nb + 1e-6).all()
+    assert (i[list(noms)].stack() != 0).all()
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))
