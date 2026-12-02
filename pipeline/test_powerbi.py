@@ -238,6 +238,38 @@ def test_scenarios_sdes():
     assert (comp - bc).abs().max() < 1
 
 
+def test_menages_2012_taille_age():
+    """Recensement 2012 par taille et âge de la personne de référence (lot B, tableau MEN4) : mêmes tranches qu'en 2023."""
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    attendu = {'menages_debut_1_personne': 'mnoc_1pers_2012', 'menages_debut_4_personnes': 'mnoc_4pers_2012',
+               'menages_debut_6_personnes_plus': 'mnoc_6pers_p_2012', 'menages_debut_taille_5_plus': 'mnoc_5pers_p_2012',
+               'menages_taille_5_plus': 'mnoc_5pers_2023 + mnoc_6pers_p_2023', 'menages_debut_age_15_24': 'mnoc_age_15_24_2012',
+               'menages_debut_age_80_plus': 'mnoc_age_80p_2012'}
+    for nom, col in attendu.items():
+        assert corr.loc[nom, 'colonne_source'] == col, nom
+    assert (corr.loc[[n for n in corr.index if n.startswith('menages_debut_')], 'millesime'] == '2012').all()
+    i = lire('indicateurs').set_index('id')
+    tailles = ['1_personne', '2_personnes', '3_personnes', '4_personnes', 'taille_5_plus']
+    ages = ['age_15_24', 'age_25_39', 'age_40_54', 'age_55_64', 'age_65_79', 'age_80_plus']
+    for t in ['FR', 'DEP-33']:
+        g = i.loc[t]
+        print(f'       ménages 2012 -> 2023 ({t}) : ' + ', '.join(f'{n} {g["menages_debut_" + n]:.0f} -> {g["menages_" + n]:.0f}'
+                                                         for n in tailles + ages))
+    # les tranches de 2012 redonnent le total des ménages 2012 (menc_2012), à tous les niveaux
+    for liste in (tailles, ages):
+        s = i[[f'menages_debut_{n}' for n in liste]].sum(axis=1, min_count=1)
+        assert (s - i.menages_debut).abs().max() < 1
+    # valeurs arrondies à la décimale dans le fichier : écart toléré inférieur à 1
+    assert ((i.menages_debut_5_personnes + i.menages_debut_6_personnes_plus - i.menages_debut_taille_5_plus).abs().max() < 1)
+    assert round(i.loc['DEP-33', 'menages_debut']) == 668201
+    # Mayotte : pas de recensement 2012 dans la base, vide et jamais 0 ; EPCI et zones d'emploi renseignés
+    assert i.loc['DEP-976', [f'menages_debut_{n}' for n in tailles + ages]].isna().all()
+    t = lire('territoires').set_index('id')
+    epci = t.index[(t.niveau == 'EPCI') & ~t.departements.fillna('').str.contains('|DEP-976|', regex=False)]
+    assert i.loc[epci, 'menages_debut_age_80_plus'].notna().all()
+    assert i.loc[i.index.str.startswith('ZE-'), 'menages_debut_1_personne'].notna().sum() >= 300
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))

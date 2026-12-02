@@ -32,6 +32,8 @@ COLONNES_REQUISES = {
     'besoins_sdes': [f'bes_{k}_{s}_{d}' for s in ('central', 'bas') for d in ('2030', '3040', '4050')
                      for k in ('menages', 'fluidite', 'res_secondaires', 'renouvellement', 'mal_logement', 'vacants_mobilises',
                                'besoin_avant_vacants', 'besoin_construction')],
+    'rp_menages_2012': [f'mnoc_{t}_2012' for t in ('1pers', '2pers', '3pers', '4pers', '5pers', '6pers_p', '5pers_p')]
+                       + [f'mnoc_age_{a}_2012' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')],
 }
 
 
