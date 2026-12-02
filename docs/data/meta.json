@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-24",
+ "mise_a_jour": "2026-12-02",
  "geographie": "COG 2026 (34 875 communes)",
  "themes": {
   "territoire": {
@@ -15,7 +15,7 @@
   "menages": {
    "libelle": "Ménages et familles",
    "fichier": "menages.parquet",
-   "indicateurs": 406
+   "indicateurs": 419
   },
   "profils": {
    "libelle": "Profils de ménages",
@@ -25,22 +25,22 @@
   "logement": {
    "libelle": "Logement (parc existant)",
    "fichier": "logement.parquet",
-   "indicateurs": 304
+   "indicateurs": 306
   },
   "construction": {
    "libelle": "Construction neuve",
    "fichier": "construction.parquet",
-   "indicateurs": 60
+   "indicateurs": 62
   },
   "besoins": {
    "libelle": "Besoins en logement",
    "fichier": "besoins.parquet",
-   "indicateurs": 31
+   "indicateurs": 81
   },
   "marche": {
    "libelle": "Marché et prix",
    "fichier": "marche.parquet",
-   "indicateurs": 59
+   "indicateurs": 68
   },
   "revenus": {
    "libelle": "Revenus et aides",
@@ -65,7 +65,7 @@
   "risques_energie": {
    "libelle": "Risques, climat et énergie",
    "fichier": "risques_energie.parquet",
-   "indicateurs": 36
+   "indicateurs": 42
   }
  },
  "niveaux": [
@@ -77,6 +77,6 @@
   "Territoire d'industrie",
   "Commune"
  ],
- "indicateurs": 2452,
+ "indicateurs": 2534,
  "territoires": 36738
 }
