@@ -37,6 +37,8 @@ COLONNES_REQUISES = {
     'ecln': [f'ecln_{k}_2025t4_2026t3' for k in ('mev', 'resa', 'encours', 'delai', 'prix_m2_coll', 'prix_maison')],
     'demande_hlm': ['sne_demandes_2025', 'sne_attributions_2025'],
     'eptb': ['eptb_prix_terrain_2024', 'eptb_surface_terrain_2024', 'eptb_prix_maison_2024'],
+    'retrait_argiles': ['argiles_surface_ha', 'argiles_moyen_fort_ha', 'argiles_fort_ha', 'argiles_part_moyen_fort_2026',
+                        'argiles_part_fort_2026'],
 }
 
 

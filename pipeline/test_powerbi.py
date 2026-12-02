@@ -337,6 +337,31 @@ def test_eptb():
     assert i.loc[i.index.str.startswith('REG-'), 'eptb_prix_terrain'].notna().sum() == 13
 
 
+def test_argiles():
+    """Retrait-gonflement des argiles (carte 2026, lot B) : parts de surface recalculées à chaque niveau (somme / somme)."""
+    noms = {'argiles_part_moyenne_forte': 'argiles_part_moyen_fort_2026', 'argiles_part_forte': 'argiles_part_fort_2026'}
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    for nom, col in noms.items():
+        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2026', nom
+    i = lire('indicateurs').set_index('id')
+    for t in ['FR', 'DEP-33', 'EPCI-243300316']:
+        print(f'       argiles 2026 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.1f} %' for n in noms))
+    # part du département = somme des surfaces exposées / somme des surfaces de ses communes (base publiée)
+    b = pd.read_parquet(powerbi.PUB / 'risques_energie.parquet', columns=['niveau', 'code', 'argiles_moyen_fort_ha', 'argiles_surface_ha'],
+                        filters=[('niveau', 'in', ['Commune', 'Département'])])
+    com = b[b.niveau == 'Commune'].merge(pd.read_parquet(powerbi.PUB / 'territoires.parquet', columns=['niveau', 'code', 'dep'],
+                                                         filters=[('niveau', '==', 'Commune')]), on=['niveau', 'code'])
+    g = com[com.dep == '33']
+    assert abs(g.argiles_moyen_fort_ha.sum() / g.argiles_surface_ha.sum() * 100 - i.loc['DEP-33', 'argiles_part_moyenne_forte']) < 0.01
+    v = i[list(noms)]
+    assert ((v.dropna() >= 0) & (v.dropna() <= 100)).all().all()
+    x = v.dropna()
+    assert (x.argiles_part_forte <= x.argiles_part_moyenne_forte + 0.01).all()
+    # Paris et DOM : vides, jamais 0
+    assert i.loc[['DEP-75', 'DEP-971', 'DEP-972', 'DEP-973', 'DEP-974', 'DEP-976'], list(noms)].isna().all().all()
+    assert i.loc[i.index.str.startswith('EPCI-'), 'argiles_part_moyenne_forte'].notna().sum() >= 1200
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))

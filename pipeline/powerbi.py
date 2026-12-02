@@ -217,6 +217,9 @@ INDICATEURS = [
     ('catnat_secheresse', 'catnat_secheresse_2016_2025', 'risques_energie', '2016-2025', 'Reconnaissances pour sécheresse'),
     ('catnat_inondation', 'catnat_inond_2016_2025', 'risques_energie', '2016-2025', 'Reconnaissances pour inondation'),
     ('communes_trait_de_cote', 'tdc_liste_2026', 'risques_energie', '2026', 'Communes exposées au recul du trait de côte'),
+    # Retrait-gonflement des argiles (carte 2026) : part de la surface, recalculée à chaque niveau ; vide pour Paris et les DOM
+    ('argiles_part_moyenne_forte', 'argiles_part_moyen_fort_2026', 'risques_energie', '2026', 'Part de la surface en exposition moyenne ou forte aux argiles'),
+    ('argiles_part_forte', 'argiles_part_fort_2026', 'risques_energie', '2026', 'Part de la surface en exposition forte aux argiles'),
     ('communes_h1a', 'zclim_h1a', 'risques_energie', 'RE2020', 'Communes en zone climatique H1a'),
     ('communes_h1b', 'zclim_h1b', 'risques_energie', 'RE2020', 'Communes en zone climatique H1b'),
     ('communes_h1c', 'zclim_h1c', 'risques_energie', 'RE2020', 'Communes en zone climatique H1c'),
