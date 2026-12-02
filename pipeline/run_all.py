@@ -39,6 +39,7 @@ COLONNES_REQUISES = {
     'eptb': ['eptb_prix_terrain_2024', 'eptb_surface_terrain_2024', 'eptb_prix_maison_2024'],
     'retrait_argiles': ['argiles_surface_ha', 'argiles_moyen_fort_ha', 'argiles_fort_ha', 'argiles_part_moyen_fort_2026',
                         'argiles_part_fort_2026'],
+    'conso_espaces': ['conso_habitat_2011_2023', 'conso_habitat_m2_2012_2023'] + [f'sit_commences_{a}' for a in range(2012, 2024)],
 }
 
 

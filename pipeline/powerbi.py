@@ -36,7 +36,8 @@ PERIODES = {'2030': '2020-2030', '3040': '2030-2040', '4050': '2040-2050'}
 
 # ---------------------------------------------------------------------------------------------------------------------
 # Table de correspondance. Une ligne : (nom stable, colonne(s) de la base, thème, millésime, libellé court).
-# Une colonne peut être une formule simple « a + b - c » (somme ou différence de colonnes de la base) ; une formule vaut
+# Une colonne peut être une formule simple « a + b - c » (somme ou différence de colonnes de la base), ou le rapport de deux
+# telles sommes « a / b + c » (calculé sur les nombres du territoire, jamais une moyenne de rapports) ; une formule vaut
 # vide si l'une des colonnes est vide. Le libellé du rapport = libellé court + millésime (par exemple « Population 2023 »).
 # ---------------------------------------------------------------------------------------------------------------------
 
@@ -156,6 +157,11 @@ INDICATEURS = [
      'construction', '2022-2024', 'Maisons mises en chantier (individuel pur et groupé)'),
     ('commences_collectif_3ans', ' + '.join(f'sit_commences_{t}_{a}' for a in (2022, 2023, 2024) for t in ('collectif', 'residence')),
      'construction', '2022-2024', 'Logements collectifs mis en chantier (collectif et résidences)'),
+    # Espaces naturels, agricoles et forestiers consommés pour l'habitat (Cerema, fichiers fonciers) ; m² par logement
+    # commencé = rapport des deux sommes du territoire sur 2012-2023, années communes avec les mises en chantier de la base
+    ('conso_espaces_habitat_ha', 'conso_habitat_2011_2023', 'construction', '2011-2023', 'Espaces consommés pour l\'habitat (hectares)'),
+    ('conso_espaces_m2_par_logement', 'conso_habitat_m2_2012_2023 / ' + ' + '.join(f'sit_commences_{a}' for a in range(2012, 2024)),
+     'construction', '2012-2023', 'Espaces consommés pour l\'habitat par logement commencé (m²)'),
     # Marché et prix
     ('prix_m2_maison', 'dvf_prix_m2_maisons_2025', 'marche', '2025', 'Prix médian au m² d\'une maison'),
     ('prix_m2_appartement', 'dvf_prix_m2_appartements_2025', 'marche', '2025', 'Prix médian au m² d\'un appartement'),
@@ -229,6 +235,9 @@ INDICATEURS = [
     ('communes_h2d', 'zclim_h2d', 'risques_energie', 'RE2020', 'Communes en zone climatique H2d'),
     ('communes_h3', 'zclim_h3', 'risques_energie', 'RE2020', 'Communes en zone climatique H3'),
 ]
+
+# Unité d'un indicateur calculé quand ce n'est pas celle de sa première colonne (rapport de deux sommes)
+UNITES = {'conso_espaces_m2_par_logement': 'm² par logement commencé'}
 
 # Besoin par période et par scénario de population du SDES : nom stable -> colonne de la base ({p} = 2030, 3040 ou 4050 ;
 # {s} = suffixe du scénario). Une ligne de besoins_periode par territoire, période et scénario (colonne scenario : haut,
@@ -339,12 +348,17 @@ class ErreurPowerBI(Exception):
 
 
 def colonnes(formule):
-    """Colonnes de la base citées dans une formule « a + b - c »."""
-    return [c for c in re.split(r'\s*[+-]\s*', formule.strip()) if c]
+    """Colonnes de la base citées dans une formule « a + b - c » ou « a / b + c »."""
+    return [c for c in re.split(r'\s*[+/-]\s*', formule.strip()) if c]
 
 
 def evaluer(df, formule):
-    """Somme ou différence de colonnes ; vide si une colonne est vide (jamais 0 à la place d'une valeur absente)."""
+    """Somme ou différence de colonnes ; vide si une colonne est vide (jamais 0 à la place d'une valeur absente).
+    « a / b + c » : rapport de deux sommes du territoire, vide si le dénominateur est vide ou nul."""
+    if ' / ' in formule:
+        num, den = formule.split(' / ', 1)
+        d = evaluer(df, den)
+        return evaluer(df, num) / d.where(d > 0)
     jetons = re.split(r'\s*([+-])\s*', formule.strip())
     val = df[jetons[0]].astype(float)
     for op, col in zip(jetons[1::2], jetons[2::2]):
@@ -488,7 +502,7 @@ def correspondance(dico):
                        'millesime': millesime, 'libelle_court': court,
                        'libelle': libelle or ('' if d0 is None else d0['libelle'] if len(cs) == 1 or fichier != 'indicateurs'
                                               else f'{court} ({millesime})'),
-                       'unite': unite or ('' if d0 is None else d0['unite']),
+                       'unite': unite or UNITES.get(nom) or ('' if d0 is None else d0['unite']),
                        'definition': definition or ('' if d0 is None else d0['definition']), 'source': src})
     for nom, col, th, mil, court in INDICATEURS:
         ligne('indicateurs', nom, '', col, th, mil, court)
@@ -513,6 +527,10 @@ def correspondance(dico):
 
 
 def formule_libelles(formule, libs):
+    if ' / ' in formule:
+        num, den = formule.split(' / ', 1)
+        n = len(colonnes(num))
+        return f'({formule_libelles(num, libs[:n])}) / ({formule_libelles(den, libs[n:])})'
     ops = re.findall(r'[+-]', formule)
     txt = libs[0]
     for op, l in zip(ops, libs[1:]):

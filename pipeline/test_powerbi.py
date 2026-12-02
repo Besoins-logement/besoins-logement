@@ -362,6 +362,31 @@ def test_argiles():
     assert i.loc[i.index.str.startswith('EPCI-'), 'argiles_part_moyenne_forte'].notna().sum() >= 1200
 
 
+def test_conso_espaces():
+    """Consommation d'espaces pour l'habitat (Cerema, lot B) : somme des communes ; m² par logement = rapport des deux sommes."""
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    assert corr.loc['conso_espaces_habitat_ha', 'colonne_source'] == 'conso_habitat_2011_2023'
+    assert corr.loc['conso_espaces_habitat_ha', 'millesime'] == '2011-2023'
+    f = corr.loc['conso_espaces_m2_par_logement']
+    assert f.colonne_source.startswith('conso_habitat_m2_2012_2023 / sit_commences_2012 + ') and f.millesime == '2012-2023'
+    assert f.unite == 'm² par logement commencé'
+    i = lire('indicateurs').set_index('id')
+    noms = ['conso_espaces_habitat_ha', 'conso_espaces_m2_par_logement']
+    for t in ['FR', 'DEP-33', 'EPCI-243300316']:
+        print(f'       consommation d\'espaces habitat ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.1f}' for n in noms))
+    assert abs(i.loc['FR', 'conso_espaces_habitat_ha'] - 189060.1) < 0.5 and abs(i.loc['DEP-33', 'conso_espaces_habitat_ha'] - 5676.5) < 0.5
+    # rapport recalculé sur les nombres du territoire : m² 2012-2023 / logements commencés 2012-2023
+    b = pd.read_parquet(powerbi.PUB / 'construction.parquet', filters=[('niveau', '==', 'Département'), ('code', '==', '33')],
+                        columns=['conso_habitat_m2_2012_2023'] + [f'sit_commences_{a}' for a in range(2012, 2024)])
+    attendu = b.conso_habitat_m2_2012_2023.iloc[0] / b.drop(columns='conso_habitat_m2_2012_2023').iloc[0].sum()
+    assert abs(attendu - i.loc['DEP-33', 'conso_espaces_m2_par_logement']) < 0.01
+    # Mayotte : pas de donnée, vide et jamais 0
+    assert i.loc['DEP-976', noms].isna().all()
+    t = lire('territoires').set_index('id')
+    epci = t.index[(t.niveau == 'EPCI') & ~t.departements.fillna('').str.contains('|DEP-976|', regex=False)]
+    assert i.loc[epci, noms].notna().all().all()
+
+
 def test_garde_fou_colonne_absente():
     ancien = list(powerbi.INDICATEURS)
     powerbi.INDICATEURS.append(('colonne_inventee', 'menc_2099', 'menages', '2099', 'Test'))
