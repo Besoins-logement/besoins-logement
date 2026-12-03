@@ -1,16 +1,16 @@
 {
- "mise_a_jour": "2026-12-02",
+ "mise_a_jour": "2026-12-03",
  "geographie": "COG 2026 (34 875 communes)",
  "themes": {
   "territoire": {
    "libelle": "Territoire et zonages",
    "fichier": "territoire.parquet",
-   "indicateurs": 82
+   "indicateurs": 87
   },
   "population": {
    "libelle": "Population",
    "fichier": "population.parquet",
-   "indicateurs": 176
+   "indicateurs": 194
   },
   "menages": {
    "libelle": "Ménages et familles",
@@ -25,12 +25,12 @@
   "logement": {
    "libelle": "Logement (parc existant)",
    "fichier": "logement.parquet",
-   "indicateurs": 306
+   "indicateurs": 329
   },
   "construction": {
    "libelle": "Construction neuve",
    "fichier": "construction.parquet",
-   "indicateurs": 62
+   "indicateurs": 76
   },
   "besoins": {
    "libelle": "Besoins en logement",
@@ -77,6 +77,6 @@
   "Territoire d'industrie",
   "Commune"
  ],
- "indicateurs": 2534,
+ "indicateurs": 2594,
  "territoires": 36738
 }
