@@ -5,8 +5,11 @@ Lancé par run_all.py juste après assembler.py (ou seul : python pipeline/power
 et écrit, pour les niveaux France, Région, Département, Zone d'emploi et EPCI seulement :
   territoires      une ligne par territoire : id, niveau, hiérarchie, parent de comparaison, nombre de communes
   indicateurs      table large : id puis les indicateurs du rapport sous des noms stables (sans année)
-  besoins_periode  table longue : id, période, scénario (haut, central, bas), besoin et ses composantes ; une ligne par
-                   territoire, période et scénario : toujours filtrer le scénario (haut par défaut, comme la CERC AURA)
+  besoins_periode  table longue : id, période, besoin et ses composantes, scénario haut seulement (celui de la CERC AURA et
+                   des contrôles) ; mêmes colonnes et mêmes lignes qu'avant l'ajout des scénarios, pour le modèle déjà publié
+                   qui additionne ce fichier sans filtre
+  besoins_periode_scenarios  même table pour les trois scénarios de population du SDES : colonne scenario (haut, central,
+                   bas) après la période, une ligne par territoire, période et scénario : toujours filtrer le scénario
   series           table longue : id, série, année, valeur
   repartitions     table longue : id, répartition, modalité, ordre, valeur (toutes les barres empilées ou groupées)
   meta             date de mise à jour de la base et millésime de chaque source utilisée
@@ -54,6 +57,10 @@ INDICATEURS = [
     ('population_debut', 'pop_2017', 'population', '2017', 'Population'),
     ('population_1an_plus', 'migr_2023', 'population', '2023', 'Population de 1 an ou plus'),
     ('arrivants', 'migr_ante_autre_com_2023', 'population', '2023', 'Habitants arrivés d\'une autre commune en un an'),
+    # Habitants qui vivaient dans un autre logement un an avant, par âge (recensement 2023, tableau détaillé MIG1 ; restitution v7)
+    *[(f'mob_{k}', f'migd_autre_log_{c}_2023', 'population', '2023', f'Habitants {al} arrivés dans leur logement en un an')
+      for k, c, al in (('15_24', '15_24', 'de 15 à 24 ans'), ('25_39', '25_39', 'de 25 à 39 ans'), ('40_54', '40_54', 'de 40 à 54 ans'),
+                       ('55_64', '55_64', 'de 55 à 64 ans'), ('65_79', '65_79', 'de 65 à 79 ans'), ('80p', '80p', 'de 80 ans ou plus'))],
     ('menages', 'menc_2023', 'menages', '2023', 'Ménages'),
     ('menages_milieu', 'menc_2017', 'menages', '2017', 'Ménages'),
     ('menages_debut', 'menc_2012', 'menages', '2012', 'Ménages'),
@@ -135,10 +142,25 @@ INDICATEURS = [
     ('rp_sousocc_moderee', 'logc_sousocc_moderee_2023', 'logement', '2023', 'Sous-occupation modérée'),
     ('rp_sousocc_accentuee', 'logc_sousocc_accentuee_2023', 'logement', '2023', 'Sous-occupation accentuée'),
     ('rp_sousocc_tres_accentuee', 'logc_sousocc_tres_accentuee_2023', 'logement', '2023', 'Sous-occupation très accentuée'),
+    # Emménagés récents (restitution v7) : résidences principales dont le ménage est arrivé depuis moins de 2 ans, par type et
+    # nombre de pièces (recensement 2023, tableau détaillé PRINC5) ; emm2_p* = tous types de logement, autres logements compris
+    *[(f'emm2_{t}{k}', f'lcar_emm2_{t}{k}_2023', 'logement', '2023', f'Emménagés depuis moins de 2 ans, {tl} {pl}')
+      for t, tl in (('maison_', 'maisons'), ('appart_', 'appartements'), ('', 'tous logements'))
+      for k, pl in (('p1', "d'une pièce"), ('p2', 'de 2 pièces'), ('p3', 'de 3 pièces'), ('p4', 'de 4 pièces'), ('p5p', 'de 5 pièces ou plus'))],
+    # Résidences principales et leurs habitants par nombre de pièces : rp_pers_pX / rp_pX = nombre moyen de personnes par logement
+    # (habitants : ménages de 6 personnes ou plus comptés pour 6, tableau détaillé PRINC3)
+    *[(f'rp_{k}', f'log_rp_pieces_{c}_2023', 'logement', '2023', f'Résidences principales {pl}')
+      for k, c, pl in (('p1', '1', "d'une pièce"), ('p2', '2', 'de 2 pièces'), ('p3', '3', 'de 3 pièces'), ('p4', '4', 'de 4 pièces'),
+                       ('p5p', '5p', 'de 5 pièces ou plus'))],
+    *[(f'rp_pers_{k}', f'lcar_pers_{k}_2023', 'logement', '2023', f'Habitants des résidences principales {pl}')
+      for k, pl in (('p1', "d'une pièce"), ('p2', 'de 2 pièces'), ('p3', 'de 3 pièces'), ('p4', 'de 4 pièces'), ('p5p', 'de 5 pièces ou plus'))],
     ('vacants_longue_duree', 'lovac_vacants_2ans_2025', 'logement', '2025', 'Logements vacants depuis plus de 2 ans (parc privé)'),
     ('logements_sociaux', 'rpls_logements_2025', 'logement', '2025', 'Logements sociaux'),
     # Parc social et loi SRU (restitution v4, page En synthèse)
     ('logements_sociaux_mis_en_service', 'rpls_mises_service_2025', 'logement', '2024', 'Logements sociaux mis en service'),
+    # Moyenne annuelle des mises en service 2022-2024 (RPLS au 1er janvier 2023, 2024 et 2025 ; restitution v7)
+    ('logements_sociaux_mis_en_service_3ans', 'rpls_mises_service_moy_2022_2024', 'logement', '2022-2024',
+     'Logements sociaux mis en service par an, moyenne'),
     ('logements_sociaux_etudiants', 'rpls_etudiants_2025', 'logement', '2025', 'Logements sociaux étudiants'),
     ('logements_sociaux_1_piece', 'rpls_t1_2025', 'logement', '2025', 'Logements sociaux d\'une pièce'),
     ('logements_sociaux_2_pieces', 'rpls_t2_2025', 'logement', '2025', 'Logements sociaux de 2 pièces'),
@@ -157,6 +179,8 @@ INDICATEURS = [
      'construction', '2022-2024', 'Maisons mises en chantier (individuel pur et groupé)'),
     ('commences_collectif_3ans', ' + '.join(f'sit_commences_{t}_{a}' for a in (2022, 2023, 2024) for t in ('collectif', 'residence')),
      'construction', '2022-2024', 'Logements collectifs mis en chantier (collectif et résidences)'),
+    ('commences_indiv_pur_3ans', ' + '.join(f'sit_commences_indiv_pur_{a}' for a in (2022, 2023, 2024)),
+     'construction', '2022-2024', 'Maisons individuelles pures mises en chantier (hors individuel groupé)'),
     # Espaces naturels, agricoles et forestiers consommés pour l'habitat (Cerema, fichiers fonciers) ; m² par logement
     # commencé = rapport des deux sommes du territoire sur 2012-2023, années communes avec les mises en chantier de la base
     ('conso_espaces_habitat_ha', 'conso_habitat_2011_2023', 'construction', '2011-2023', 'Espaces consommés pour l\'habitat (hectares)'),
@@ -190,6 +214,9 @@ INDICATEURS = [
     ('communes_b1', 'abc_b1_2026', 'territoire', '2026', 'Communes en zone B1'),
     ('communes_b2', 'abc_b2_2026', 'territoire', '2026', 'Communes en zone B2'),
     ('communes_c', 'abc_c_2026', 'territoire', '2026', 'Communes en zone C'),
+    # Logements (recensement 2023) des communes de chaque zone ABC : zone majoritaire du parc d'un territoire (restitution v7)
+    *[(f'logements_zone_{z}', f'abc_logements_{z}_2026', 'territoire', '2026', f'Logements des communes en zone {lib}')
+      for z, lib in (('abis', 'Abis'), ('a', 'A'), ('b1', 'B1'), ('b2', 'B2'), ('c', 'C'))],
     # Revenus et aides
     ('niveau_vie_median', 'filo_med_2023', 'revenus', '2023', 'Niveau de vie médian'),
     ('niveau_vie_locataires', 'filoage_med_loc_2023', 'revenus', '2023', 'Niveau de vie médian des locataires'),
@@ -245,8 +272,9 @@ INDICATEURS = [
 UNITES = {'conso_espaces_m2_par_logement': 'm² par logement commencé'}
 
 # Besoin par période et par scénario de population du SDES : nom stable -> colonne de la base ({p} = 2030, 3040 ou 4050 ;
-# {s} = suffixe du scénario). Une ligne de besoins_periode par territoire, période et scénario (colonne scenario : haut,
-# central, bas) : toujours filtrer le scénario dans le rapport. Le scénario haut est celui de la CERC AURA et des contrôles.
+# {s} = suffixe du scénario). besoins_periode : scénario haut seul (celui de la CERC AURA et des contrôles), sans colonne
+# scenario ; besoins_periode_scenarios : une ligne par territoire, période et scénario (colonne scenario : haut, central, bas),
+# toujours filtrer le scénario dans le rapport.
 SCENARIOS = {'haut': '', 'central': '_central', 'bas': '_bas'}
 BESOINS = [
     ('besoin_construction', 'bes_besoin_construction{s}_{p}', 'Besoin en construction'),
@@ -262,6 +290,10 @@ BESOINS = [
 # Séries : nom -> (thème, libellé court, [(année, colonne de la base)])
 SERIES = {
     'commences': ('construction', 'Logements mis en chantier', [(a, f'sit_commences_{a}') for a in range(2012, 2025)]),
+    # Rythme actuel (restitution v7) : série mensuelle départementale estimée du SDES, sommée par année, répartie sous le département
+    # avec la clé de la construction actuelle (moyenne 2023-2025 = construction_actuelle) ; France sans Mayotte
+    'commences_estimes': ('construction', 'Logements mis en chantier (série estimée du SDES)',
+                          [(a, f'sit_commences_estimes_{a}') for a in range(2012, 2026)]),
     'autorises': ('construction', 'Logements autorisés', [(a, f'sit_autorises_{a}') for a in range(2012, 2026)]),
     'prix_m2_maisons': ('marche', 'Prix médian au m² des maisons', [(a, f'dvf_prix_m2_maisons_{a}') for a in range(2022, 2026)]),
     'prix_m2_appartements': ('marche', 'Prix médian au m² des appartements', [(a, f'dvf_prix_m2_appartements_{a}') for a in range(2022, 2026)]),
@@ -511,10 +543,13 @@ def correspondance(dico):
                        'definition': definition or ('' if d0 is None else d0['definition']), 'source': src})
     for nom, col, th, mil, court in INDICATEURS:
         ligne('indicateurs', nom, '', col, th, mil, court)
+    for p, lab in PERIODES.items():
+        for nom, col, court in BESOINS:
+            ligne('besoins_periode', nom, lab, col.format(p=p, s=SCENARIOS['haut']), 'besoins', lab, court)
     for sc, s in SCENARIOS.items():
         for p, lab in PERIODES.items():
             for nom, col, court in BESOINS:
-                ligne('besoins_periode', nom, f'{lab} {sc}', col.format(p=p, s=s), 'besoins', lab, court)
+                ligne('besoins_periode_scenarios', nom, f'{lab} {sc}', col.format(p=p, s=s), 'besoins', lab, court)
     for s, (th, court, liste) in SERIES.items():
         for a, col in liste:
             ligne('series', s, str(a), col, th, str(a), court)
@@ -584,6 +619,9 @@ def construire():
                 x[nom] = base[col.format(p=p, s=s)].values
             bp.append(x)
     bp = pd.concat(bp, ignore_index=True)
+    # fichier publié sous l'ancien nom : scénario haut seul, sans la colonne scenario (le modèle déjà publié additionne ce fichier
+    # sans filtrer le scénario : avec les trois scénarios, chaque besoin serait compté trois fois)
+    bp_haut = bp[bp.scenario == 'haut'].drop(columns='scenario').reset_index(drop=True)
 
     # séries
     se = []
@@ -625,8 +663,8 @@ def construire():
         vus.add(cle)
         lignes.append({'element': d['source'], 'ref': d['source_ref'], 'producteur': d['producteur'], 'millesime': d['millesime'], 'date': ''})
     meta = pd.DataFrame(lignes)
-    return {'territoires': terr, 'indicateurs': ind, 'besoins_periode': bp, 'series': se, 'repartitions': rp,
-            'meta': meta, 'correspondance': corr, 'communes': communes}
+    return {'territoires': terr, 'indicateurs': ind, 'besoins_periode': bp_haut, 'besoins_periode_scenarios': bp, 'series': se,
+            'repartitions': rp, 'meta': meta, 'correspondance': corr, 'communes': communes}
 
 
 def main():

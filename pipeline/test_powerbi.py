@@ -21,14 +21,22 @@ def lire(nom):
     return pd.read_csv(P / f'{nom}.csv.gz', sep=';', dtype={'id': str, 'code': str, 'id_parent': str})
 
 
+# En-tête de besoins_periode publié sur main avant l'ajout des scénarios : le modèle Power BI publié le lit par nom de colonne
+# et additionne sans filtre de scénario, il doit rester identique (scénario haut seul)
+ENTETE_BESOINS_PERIODE = ['id', 'periode', 'besoin_construction', 'besoin_avant_vacants', 'menages', 'fluidite',
+                          'residences_secondaires', 'renouvellement', 'mal_logement', 'vacants_mobilises']
+
+
 def besoins_haut():
-    """Lignes du scénario haut de besoins_periode (scénario de la CERC AURA, sur lequel portent les contrôles)."""
+    """besoins_periode : scénario haut seul (scénario de la CERC AURA, sur lequel portent les contrôles)."""
     b = lire('besoins_periode')
-    return b[b.scenario == 'haut'].drop(columns='scenario')
+    assert 'scenario' not in b.columns
+    return b
 
 
 def test_fichiers_presents():
-    for n in ['territoires', 'indicateurs', 'besoins_periode', 'series', 'repartitions', 'meta', 'correspondance', 'communes']:
+    for n in ['territoires', 'indicateurs', 'besoins_periode', 'besoins_periode_scenarios', 'series', 'repartitions', 'meta',
+              'correspondance', 'communes']:
         assert (P / f'{n}.csv.gz').exists(), n
 
 
@@ -93,7 +101,7 @@ def test_territoires_et_parents():
     assert par.loc['EPCI-243300316', 'departements'] == '|DEP-33|'
     assert all(epci.departements.str.contains('|' + d + '|', regex=False).any()
                for d in t[t.niveau == 'Département'].id)
-    for nom in ['indicateurs', 'besoins_periode', 'series', 'repartitions']:
+    for nom in ['indicateurs', 'besoins_periode', 'besoins_periode_scenarios', 'series', 'repartitions']:
         assert lire(nom).id.isin(set(t.id)).all(), nom
 
 
@@ -204,15 +212,15 @@ def test_valeurs_absentes_restent_vides():
 
 
 def test_scenarios_sdes():
-    """Scénarios de population du SDES (lot B, P2-002) : besoins_periode a une ligne par territoire, période et scénario ;
-    le scénario haut garde les valeurs d'avant (contrôles France) ; central et bas ont les mêmes colonnes et périodes."""
-    b = lire('besoins_periode')
+    """Scénarios de population du SDES (lot B, P2-002) : besoins_periode_scenarios a une ligne par territoire, période et
+    scénario ; le scénario haut garde les valeurs d'avant (contrôles France) ; central et bas ont les mêmes colonnes et périodes."""
+    b = lire('besoins_periode_scenarios')
     assert list(b.columns[:3]) == ['id', 'periode', 'scenario']
     assert b.groupby(['scenario', 'periode']).size().to_dict() == {(s, p): 1680 for s in ('bas', 'central', 'haut')
                                                                    for p in ('2020-2030', '2030-2040', '2040-2050')}
     assert not b.duplicated(['id', 'periode', 'scenario']).any()
     # le scénario haut redonne exactement les colonnes de la base d'origine (bes_<composante>_<décennie>)
-    corr = lire('correspondance'); corr = corr[corr.fichier == 'besoins_periode'].set_index(['nom_stable', 'element']).colonne_source
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'besoins_periode_scenarios'].set_index(['nom_stable', 'element']).colonne_source
     assert corr['besoin_construction', '2030-2040 haut'] == 'bes_besoin_construction_3040'
     assert corr['besoin_construction', '2030-2040 central'] == 'bes_besoin_construction_central_3040'
     assert corr['menages', '2020-2030 bas'] == 'bes_menages_bas_2030'
@@ -236,6 +244,30 @@ def test_scenarios_sdes():
     # somme des composantes = besoin en construction, dans chaque scénario
     comp = v.menages + v.fluidite + v.residences_secondaires + v.renouvellement + v.mal_logement - v.vacants_mobilises
     assert (comp - bc).abs().max() < 1
+
+
+def test_besoins_periode_compatible():
+    """besoins_periode garde le format publié sur main (scénario haut seul, sans colonne scenario, mêmes colonnes dans le même
+    ordre, une ligne par territoire et période) et redonne exactement les lignes « haut » de besoins_periode_scenarios."""
+    b, s = lire('besoins_periode'), lire('besoins_periode_scenarios')
+    assert list(b.columns) == ENTETE_BESOINS_PERIODE
+    assert list(s.columns) == ENTETE_BESOINS_PERIODE[:2] + ['scenario'] + ENTETE_BESOINS_PERIODE[2:]
+    assert len(b) == 3 * 1680 and not b.duplicated(['id', 'periode']).any()
+    assert list(b.periode.unique()) == ['2020-2030', '2030-2040', '2040-2050']
+    h = s[s.scenario == 'haut'].drop(columns='scenario').reset_index(drop=True)
+    pd.testing.assert_frame_equal(b, h)
+    # fichiers bruts : les lignes de besoins_periode sont les lignes « haut » du fichier des scénarios, sans la colonne
+    import gzip
+    brut = gzip.open(P / 'besoins_periode.csv.gz', 'rt', encoding='utf-8').read().splitlines()
+    brut_s = gzip.open(P / 'besoins_periode_scenarios.csv.gz', 'rt', encoding='utf-8').read().splitlines()
+    haut = [';'.join(l.split(';')[:2] + l.split(';')[3:]) for l in brut_s[1:] if l.split(';')[2] == 'haut']
+    assert brut[0] == ';'.join(ENTETE_BESOINS_PERIODE) and brut[1:] == haut
+    # correspondance : besoins_periode comme sur main (élément = période, colonnes sans suffixe de scénario)
+    corr = lire('correspondance')
+    c = corr[corr.fichier == 'besoins_periode'].set_index(['nom_stable', 'element']).colonne_source
+    assert len(c) == 3 * 8 and c['besoin_construction', '2030-2040'] == 'bes_besoin_construction_3040'
+    assert c['vacants_mobilises', '2020-2030'] == 'bes_vacants_mobilises_2030'
+    assert (corr.fichier == 'besoins_periode_scenarios').sum() == 3 * 3 * 8
 
 
 def test_menages_2012_taille_age():
@@ -403,6 +435,95 @@ def test_ptz():
     v = i[list(noms)].dropna()
     assert (v.ptz_neuf <= v.ptz_nb + 1e-6).all() and (v.ptz_ancien <= v.ptz_nb + 1e-6).all()
     assert (i[list(noms)].stack() != 0).all()
+
+
+def test_indicateurs_v7():
+    """Indicateurs de la restitution v7 (décembre 2026) : emménagés récents par type et taille, habitants par nombre de pièces,
+    arrivées dans le logement par âge, logements par zone ABC, maisons individuelles pures commencées, mises en service de
+    logements sociaux sur trois ans."""
+    corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
+    pieces = ['p1', 'p2', 'p3', 'p4', 'p5p']
+    attendu = {**{f'emm2_{t}{k}': f'lcar_emm2_{t}{k}_2023' for t in ('maison_', 'appart_', '') for k in pieces},
+               **{f'rp_{k}': f'log_rp_pieces_{k[1:]}_2023' for k in pieces},
+               **{f'rp_pers_{k}': f'lcar_pers_{k}_2023' for k in pieces},
+               **{f'mob_{a}': f'migd_autre_log_{a}_2023' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')},
+               **{f'logements_zone_{z}': f'abc_logements_{z}_2026' for z in ('abis', 'a', 'b1', 'b2', 'c')},
+               'commences_indiv_pur_3ans': ' + '.join(f'sit_commences_indiv_pur_{a}' for a in (2022, 2023, 2024)),
+               'logements_sociaux_mis_en_service_3ans': 'rpls_mises_service_moy_2022_2024'}
+    for nom, col in attendu.items():
+        assert corr.loc[nom, 'colonne_source'] == col, nom
+        assert corr.loc[nom, 'definition'], nom
+    i = lire('indicateurs').set_index('id')
+    emm = {t: i[[f'emm2_{t}{k}' for k in pieces]] for t in ('maison_', 'appart_', '')}
+    for t in ['FR', 'DEP-33']:
+        g = i.loc[t]
+        m3 = sum(g[f'emm2_maison_{k}'] for k in pieces[2:]); a3 = sum(g[f'emm2_{k}'] for k in pieces[2:])
+        print(f'       emménagés depuis moins de 2 ans ({t}) : ' + ', '.join(f'{k} {g["emm2_" + k]:.0f} (maisons {g["emm2_maison_" + k]:.0f}, '
+              f'appartements {g["emm2_appart_" + k]:.0f})' for k in pieces) + f' ; part des maisons en 3 pièces ou plus {m3 / a3:.1%}')
+        print(f'       personnes par logement ({t}) : ' + ', '.join(f'{k} {g["rp_pers_" + k] / g["rp_" + k]:.2f}' for k in pieces)
+              + ' ; arrivés dans leur logement en un an : ' + ', '.join(f'{a} {g["mob_" + a]:.0f}' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')))
+        print(f'       logements par zone ABC ({t}) : ' + ', '.join(f'{z} {g["logements_zone_" + z]:.0f}' for z in ('abis', 'a', 'b1', 'b2', 'c'))
+              + f' ; individuel pur commencé 2022-2024 {g.commences_indiv_pur_3ans:.0f} ; logements sociaux mis en service par an 2022-2024 '
+              f'{g.logements_sociaux_mis_en_service_3ans:.1f}')
+    # maisons + appartements <= tous types (autres logements en plus), à tous les niveaux (valeurs arrondies au dixième)
+    for k in pieces:
+        x = i[[f'emm2_maison_{k}', f'emm2_appart_{k}', f'emm2_{k}']].dropna()
+        assert len(x) >= 1670 and ((x.iloc[:, 0] + x.iloc[:, 1]) <= x.iloc[:, 2] + 0.5).all(), k
+    # tous types par pièces : leur somme redonne les emménagés depuis moins de 2 ans du dossier complet (écart d'arrondi)
+    b = pd.read_parquet(powerbi.PUB / 'logement.parquet', filters=[('niveau', '==', 'France')], columns=['log_rp_emm_lt2_2023', 'log_2023'])
+    assert abs(emm[''].loc['FR'].sum() / b.log_rp_emm_lt2_2023.iloc[0] - 1) < 1e-4
+    # habitants : un peu moins que la population des ménages (ménages de 6 personnes ou plus comptés pour 6) ; écart plus fort là
+    # où les grands ménages sont fréquents (Guyane : jusqu'à 15 %) ; tableaux différents, d'où une légère marge au-dessus de 1
+    pers = i[[f'rp_pers_{k}' for k in pieces]].sum(axis=1, min_count=1)
+    r = (pers / i.population_menages).dropna()
+    assert ((r <= 1.005) & (r > 0.8)).all() and abs(r['FR'] - 0.9964) < 0.001
+    moy = i.loc['FR', [f'rp_pers_{k}' for k in pieces]].values / i.loc['FR', [f'rp_{k}' for k in pieces]].values
+    assert (np.diff(moy) > 0).all() and 1.1 < moy[0] < 1.2
+    # logements par zone : la somme des zones redonne les logements du recensement (Mayotte : vide, jamais 0)
+    z = i[[f'logements_zone_{x}' for x in ('abis', 'a', 'b1', 'b2', 'c')]].sum(axis=1, min_count=1)
+    ok = i.logements.notna() & z.notna()
+    assert ((z[ok] - i.logements[ok]).abs() <= 1).all() and abs(z['FR'] - b.log_2023.iloc[0]) < 1
+    assert i.loc['DEP-976', [f'logements_zone_{x}' for x in ('abis', 'a', 'b1', 'b2', 'c')]].isna().all()
+    assert i.loc['DEP-976', ['emm2_p1', 'rp_pers_p1', 'mob_15_24']].isna().all()
+    # arrivés dans leur logement en un an, 15-24 ans = autre logement de la même commune + autre commune (dossier complet)
+    m = pd.read_parquet(powerbi.PUB / 'population.parquet', filters=[('niveau', '==', 'France')],
+                        columns=['migr_age_15_24_ante_meme_com_2023', 'migr_age_15_24_ante_autre_com_2023']).iloc[0].sum()
+    assert abs(m - i.loc['FR', 'mob_15_24']) < 1
+    # individuel pur <= maisons (individuel pur + groupé) ; mises en service : moyenne des trois années
+    assert (i.commences_indiv_pur_3ans.dropna() <= i.commences_maisons_3ans.reindex(i.commences_indiv_pur_3ans.dropna().index) + 1e-6).all()
+    c = pd.read_parquet(powerbi.PUB / 'logement.parquet', filters=[('niveau', '==', 'Département'), ('code', '==', '33')],
+                        columns=['rpls_mises_service_en_2022', 'rpls_mises_service_en_2023', 'rpls_mises_service_2025'])
+    assert abs(c.iloc[0].sum() / 3 - i.loc['DEP-33', 'logements_sociaux_mis_en_service_3ans']) < 0.1
+    # renseignés pour tous les EPCI hors Mayotte
+    t = lire('territoires').set_index('id')
+    epci = t.index[(t.niveau == 'EPCI') & ~t.departements.fillna('').str.contains('|DEP-976|', regex=False)]
+    assert i.loc[epci, list(attendu)].notna().all().all()
+
+
+def test_commences_estimes():
+    """Rythme actuel (restitution v7) : série commences_estimes = mises en chantier annuelles de la série départementale estimée du
+    SDES, réparties sous le département comme la construction actuelle ; sa moyenne 2023-2025 redonne construction_actuelle."""
+    s = lire('series')
+    e = s[s.serie == 'commences_estimes'].pivot(index='id', columns='annee', values='valeur')
+    assert list(e.columns) == list(range(2012, 2026))
+    g = e.loc['DEP-33']
+    print('       mises en chantier estimées, Gironde : ' + ', '.join(f'{a} {v:.0f}' for a, v in g.items())
+          + f' ; France 2023-2025 : ' + ', '.join(f'{a} {e.loc["FR", a]:.0f}' for a in (2023, 2024, 2025)))
+    i = lire('indicateurs').set_index('id')
+    moy = e[[2023, 2024, 2025]].mean(axis=1)
+    ca = i.construction_actuelle.reindex(moy.index)
+    assert round(moy['DEP-33'], -1) == 8720 and round(moy['FR'], -2) == CONTROLE['construction_actuelle']
+    assert ((moy - ca).dropna().abs() < 0.2).all() and ca.notna().sum() >= len(moy) - 5
+    # France = somme des départements (sans Mayotte, absente de la série estimée : aucune ligne, jamais 0)
+    dep = e[e.index.str.startswith('DEP-')]
+    assert 'DEP-976' not in e.index and len(dep) == 100
+    assert ((dep.sum() - e.loc['FR']).abs() < 1).all()
+    t = lire('territoires').set_index('id')
+    epci = t.index[(t.niveau == 'EPCI') & ~t.departements.fillna('').str.contains('|DEP-976|', regex=False)]
+    assert e.reindex(epci)[2025].notna().all()
+    # la série brute des communes (commences) ne change pas
+    c = s[s.serie == 'commences']
+    assert sorted(c.annee.unique()) == list(range(2012, 2025))
 
 
 def test_garde_fou_colonne_absente():

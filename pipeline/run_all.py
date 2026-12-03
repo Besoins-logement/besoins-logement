@@ -25,7 +25,7 @@ GEO = geo.RACINE / 'docs' / 'geo'
 CONTOURS = ['regions', 'departements', 'zones_emploi', 'epci', 'communes']   # docs/geo/<nom>.topojson, faits par contours.py
 PAUSE_AVANT_RELANCE = 60          # secondes entre l'échec d'une source et son second essai
 
-# Colonnes que la base doit contenir après l'assemblage (sources du lot B, décembre 2026, lues sous des noms stables par
+# Colonnes que la base doit contenir après l'assemblage (sources du lot B et de la restitution v7, décembre 2026, lues sous des noms stables par
 # powerbi.py) : si l'une manque, rien n'est publié. Chaque module s'arrête aussi en erreur si une colonne attendue manque
 # dans le fichier de la source.
 COLONNES_REQUISES = {
@@ -41,6 +41,13 @@ COLONNES_REQUISES = {
                         'argiles_part_fort_2026'],
     'conso_espaces': ['conso_habitat_2011_2023', 'conso_habitat_m2_2012_2023'] + [f'sit_commences_{a}' for a in range(2012, 2024)],
     'ptz': ['ptz_nb_2021', 'ptz_neuf_2021', 'ptz_ancien_2021'],
+    # restitution v7 (décembre 2026)
+    'rp_logement_caract': [f'lcar_emm2_{t}{k}_2023' for t in ('maison_', 'appart_', '') for k in ('p1', 'p2', 'p3', 'p4', 'p5p')]
+                          + [f'lcar_pers_{k}_2023' for k in ('p1', 'p2', 'p3', 'p4', 'p5p')],
+    'rp_migrations_age': [f'migd_autre_log_{a}_2023' for a in ('15_24', '25_39', '40_54', '55_64', '65_79', '80p')],
+    'zonage_abc': [f'abc_logements_{z}_2026' for z in ('abis', 'a', 'b1', 'b2', 'c')],
+    'rpls': ['rpls_mises_service_en_2022', 'rpls_mises_service_en_2023', 'rpls_mises_service_moy_2022_2024'],
+    'sitadel': [f'sit_commences_estimes_{a}' for a in range(2012, 2026)],
 }
 
 
