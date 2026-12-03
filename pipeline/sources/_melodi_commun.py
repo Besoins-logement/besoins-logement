@@ -359,16 +359,20 @@ def traiter(jeu, cache):
     return {'data': data, 'indicateurs': inds, 'publies': publies, 'jeu': jeu}
 
 
-def somme_cellules(ds, cache, sel, totaux=None, annee=None):
+def somme_cellules(ds, cache, sel, totaux=None, annee=None, poids=None):
     """Somme par commune 2026 des observations dont les dimensions prennent les codes listés dans `sel`
     ({dim: [codes]}), les autres dimensions étant au total (code '_T' ou `totaux`) quand ce total existe.
+    `poids` ({dim: {code: coefficient}}, facultatif) : chaque cellule est multipliée par le coefficient de son code
+    (par exemple le nombre de personnes du ménage pour compter des habitants, ou -1 pour une différence).
     Somme vide si l'une des cellules est vide. Renvoie une Series indexée par CODGEO (34 875 communes)."""
     lu = lire(ds, str(cache), ('COM',), None)       # même clé de cache que traiter()
     if lu is None: return None
-    df, _ = lu
-    com = df[df.GEO_OBJECT == 'COM']
-    annee = annee or str(max(com.TIME_PERIOD.astype(str).unique()))
-    m = np.array((com.TIME_PERIOD == annee).to_numpy(), dtype=bool)
+    com, _ = lu
+    m = np.asarray(com.GEO_OBJECT == 'COM', dtype=bool)   # masques sur la table lue, sans la recopier (gros jeux)
+    if annee is None:                                    # dernière période présente, lue sur les codes des catégories
+        codes = np.unique(com.TIME_PERIOD.cat.codes.to_numpy()[m])
+        annee = max(str(c) for c in com.TIME_PERIOD.cat.categories[codes[codes >= 0]])
+    m = m & np.asarray(com.TIME_PERIOD == annee, dtype=bool)
     totaux = totaux or {}
     ncomb = 1
     for d in [c for c in com.columns if c not in HORS_DIM]:
@@ -381,6 +385,13 @@ def somme_cellules(ds, cache, sel, totaux=None, annee=None):
     n = x.groupby('GEO', observed=True).size()
     if len(n) == 0 or n.max() > ncomb or n.min() < ncomb:
         raise ValueError(f'{ds} : sélection {sel} incohérente ({n.min() if len(n) else 0} à {n.max() if len(n) else 0} cellules par commune pour {ncomb} attendues)')
+    if poids:
+        coef = np.ones(len(x))
+        for d, cs in poids.items():
+            if set(map(str, x[d].unique())) - set(cs):
+                raise ValueError(f'{ds} : coefficient manquant pour un code de {d}')
+            coef = coef * x[d].astype(str).map(cs).to_numpy(dtype=float)
+        x = x.assign(OBS_VALUE=x.OBS_VALUE.to_numpy() * coef)
     v = x.groupby('GEO', observed=True).OBS_VALUE.sum(min_count=1)
     v[x.OBS_VALUE.isna().groupby(x.GEO, observed=True).sum() > 0] = np.nan
     v.index = v.index.astype(str)
