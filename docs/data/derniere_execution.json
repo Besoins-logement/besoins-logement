@@ -1,18 +1,18 @@
 {
- "date": "2026-12-03T16:16:23+00:00",
+ "date": "2026-12-04T06:37:27+00:00",
  "publiable": true,
  "modules": [
   {
    "module": "aav",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 22
+   "secondes": 35
   },
   {
    "module": "accueil_enfant",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 4
+   "secondes": 6
   },
   {
    "module": "apl",
@@ -24,109 +24,109 @@
    "module": "besoins_sdes",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 65
+   "secondes": 381
   },
   {
    "module": "caf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 18
+   "secondes": 23
   },
   {
    "module": "catnat",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 7
+   "secondes": 12
   },
   {
    "module": "copro",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 22
+   "secondes": 8
   },
   {
    "module": "densite",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 4
+   "secondes": 7
   },
   {
    "module": "dispositifs_anct",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 7
+   "secondes": 9
   },
   {
    "module": "dpe",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 85
+   "secondes": 127
   },
   {
    "module": "dvf_stats",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 15
+   "secondes": 14
   },
   {
    "module": "economie_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 395
+   "secondes": 683
   },
   {
    "module": "energie_conso",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 10
+   "secondes": 16
   },
   {
    "module": "equipements_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 30
+   "secondes": 53
   },
   {
    "module": "filosofi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 61
+   "secondes": 103
   },
   {
    "module": "france_travail",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 23
+   "secondes": 15
   },
   {
    "module": "gares",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 2
+   "secondes": 3
   },
   {
    "module": "ircom",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 6
+   "secondes": 5
   },
   {
    "module": "lovac",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 4
+   "secondes": 3
   },
   {
    "module": "loyers",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 15
+   "secondes": 10
   },
   {
    "module": "ptz",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 55
+   "secondes": 27
   },
   {
    "module": "qpv",
@@ -138,67 +138,67 @@
    "module": "rp_emploi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 488
+   "secondes": 851
   },
   {
    "module": "rp_logement",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 286
+   "secondes": 493
   },
   {
    "module": "rp_menages",
    "etat": "ok",
    "blocs": 2,
-   "secondes": 327
+   "secondes": 570
   },
   {
    "module": "rp_population",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 142
+   "secondes": 247
   },
   {
    "module": "rpls",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1256
+   "secondes": 1218
   },
   {
    "module": "sitadel",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 54
+   "secondes": 55
   },
   {
    "module": "sru",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 2
   },
   {
    "module": "thrs",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 7
+   "secondes": 2
   },
   {
    "module": "trait_de_cote",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 4
+   "secondes": 1
   },
   {
    "module": "urssaf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 36
+   "secondes": 40
   },
   {
    "module": "zonage_abc",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 2
   },
   {
    "module": "zone_climatique",
