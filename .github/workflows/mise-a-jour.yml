@@ -2,20 +2,52 @@ name: Mise à jour de la base
 
 on:
   schedule:
-    - cron: "17 4 3 * *"   # le 3 de chaque mois à 4 h 17 (UTC)
+    # Trois essais par mois, le 3, le 4 et le 5 à 4 h 17 (UTC), car GitHub retarde parfois une exécution planifiée
+    # (celle du 3 décembre 2026 n'a démarré que le 4). Un essai qui trouve une mise à jour déjà réussie
+    # dans le mois s'arrête tout de suite, sans rien faire.
+    - cron: "17 4 3,4,5 * *"
   workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
 
 permissions:
   contents: write
+  issues: write
+  actions: read
 
 concurrency:
   group: mise-a-jour
   cancel-in-progress: false
 
 jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    outputs:
+      deja_fait: ${{ steps.deja.outputs.deja_fait }}
+    steps:
+      - name: Mise à jour déjà réussie ce mois-ci ?
+        id: deja
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "deja_fait=non" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          debut=$(date -u +%Y-%m-01)
+          n=$(gh api -X GET "repos/${{ github.repository }}/actions/workflows/mise-a-jour.yml/runs" \
+                -f branch=main -f status=success -f created=">=$debut" --jq '.total_count')
+          if [ "$n" -gt 0 ]; then
+            echo "deja_fait=oui" >> "$GITHUB_OUTPUT"
+            echo "La mise à jour de ce mois a déjà réussi : rien à faire." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "deja_fait=non" >> "$GITHUB_OUTPUT"
+          fi
+
   recalcul:
+    needs: verifier
+    if: needs.verifier.outputs.deja_fait != 'oui'
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -37,3 +69,48 @@ jobs:
           git commit -m "Mise à jour mensuelle de la base ($(date -u +%Y-%m-%d))" || { echo "Aucun changement"; exit 0; }
           git pull --rebase
           git push
+
+      # En cas d'échec : un ticket (onglet Issues) par mois, que les personnes qui suivent le dépôt reçoivent par courriel.
+      - name: Signaler l'échec par un ticket
+        if: failure()
+        run: |
+          mois=$(date -u +%Y-%m)
+          titre="La mise à jour de la base a échoué ($mois)"
+          lien="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          detail=$(python3 - <<'PY'
+          import json, os
+          p = "docs/data/derniere_execution.json"
+          if not os.path.exists(p):
+              print("Le compte rendu de l'exécution n'a pas été produit : voir le lien ci-dessus.")
+          else:
+              d = json.load(open(p, encoding="utf-8"))
+              lignes = []
+              if d.get("echecs"): lignes.append("- Sources en échec : " + ", ".join(d["echecs"]))
+              if d.get("indicateurs_supprimes"): lignes.append("- Indicateurs disparus : " + ", ".join(d["indicateurs_supprimes"][:30]))
+              if d.get("colonnes_manquantes"): lignes.append("- Colonnes attendues par le rapport Power BI absentes : " + ", ".join(d["colonnes_manquantes"]))
+              if d.get("contours_manquants"): lignes.append("- Contours de cartes absents : " + ", ".join(d["contours_manquants"]))
+              print("\n".join(lignes) or "Voir le détail dans le lien ci-dessus.")
+          PY
+          )
+          corps=$(printf '%s\n\n%s\n\n%s\n\n%s\n' \
+            "La mise à jour automatique de la base n'a rien publié. Le site et le rapport gardent la version précédente, qui reste juste." \
+            "Exécution : $lien" \
+            "$detail" \
+            "Demandez à Claude : le robot a échoué, que faut-il faire ?")
+          num=$(gh issue list --repo "${{ github.repository }}" --state open --search "\"$titre\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "${{ github.repository }}" --body "$corps"
+          else
+            gh issue create --repo "${{ github.repository }}" --title "$titre" --body "$corps"
+          fi
+
+      # Quand une mise à jour réussit : fermer les tickets d'alerte encore ouverts.
+      - name: Fermer les tickets d'alerte
+        if: success()
+        run: |
+          jour=$(date -u +%d/%m)
+          for recherche in "La mise à jour de la base a échoué in:title" "La base n'a pas été mise à jour in:title"; do
+            for num in $(gh issue list --repo "${{ github.repository }}" --state open --search "$recherche" --json number --jq '.[].number'); do
+              gh issue close "$num" --repo "${{ github.repository }}" --comment "Résolu par l'exécution du $jour."
+            done
+          done
