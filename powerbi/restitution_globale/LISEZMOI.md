@@ -4,10 +4,23 @@
 
 Le projet est dans le dossier `powerbi/restitution_globale` du dépôt, version v7 du 21 décembre 2026. Il ne contient que des données publiques : le modèle lit les fichiers publiés sur le site (`docs/data/powerbi/`), rien n'est stocké dans le projet.
 
-Pour le modifier :
-- **Dans Power BI Desktop** : télécharger le dépôt (bouton « Code » puis « Download ZIP », ou `git clone`), ouvrir `restitution_globale.pbip`, cliquer sur **Actualiser**, modifier, enregistrer, puis proposer la modification (demande de fusion). Attention : une modification faite dans Desktop est écrasée si l'on régénère le projet avec les scripts ; la reporter ensuite dans `outils/`.
-- **Par les scripts** (méthode habituelle) : modifier `outils/` (mesures DAX dans `mesures*.py`, pages dans `pages_v4.py` et `rapport.py`), puis `python outils/generer_pbip.py --forcer` avec Desktop fermé. Les scripts lisent les données de `docs/data/powerbi/`, les contours de `docs/geo/` et les images de `maquette/` (miniatures des pages, logo).
-- Après toute modification : ouvrir la page masquée **Contrôle**, qui doit afficher « Tous les chiffres de contrôle sont retrouvés (écart 0) ».
+Le dépôt est public : n'y mettre aucune donnée interne Procivis.
+
+### Modifier le rapport dans Power BI Desktop, pas à pas
+
+Il faut un compte GitHub qui a accès au dépôt, une version récente de Power BI Desktop et GitHub Desktop (logiciel gratuit : https://desktop.github.com).
+
+1. **Récupérer le dépôt, une seule fois.** Ouvrir GitHub Desktop et se connecter avec son compte GitHub. Menu **File** > **Clone repository**, onglet **GitHub.com**, choisir `Besoins-logement/besoins-logement`, puis **Clone**. Environ 350 Mo sont téléchargés.
+2. **Créer sa branche, à chaque série de modifications.** En haut de GitHub Desktop, **Current branch** > **New branch**, donner un nom court (par exemple `modifs-rapport`), puis **Create branch**. Les modifications restent à part tant qu'elles n'ont pas été relues.
+3. **Ouvrir le rapport.** Menu **Repository** > **Show in Explorer**, puis ouvrir `powerbi` > `restitution_globale` > `restitution_globale.pbip`.
+4. **Charger les données.** À l'ouverture, les pages sont vides : c'est normal, les données ne sont pas dans le dossier. Onglet **Accueil** > **Actualiser**. Si Power BI demande comment se connecter au site, choisir **Anonyme**, puis le niveau de confidentialité **Public**. Les données se chargent depuis le site public en quelques minutes.
+5. **Modifier, puis enregistrer** (Ctrl+S). Vérifier ensuite la page masquée **Contrôle** : elle doit afficher « Tous les chiffres de contrôle sont retrouvés (écart 0) ».
+6. **Envoyer les modifications.** Revenir dans GitHub Desktop : les fichiers modifiés s'affichent à gauche. En bas à gauche, résumer en une phrase ce qui a changé (champ **Summary**), cliquer sur **Commit to modifs-rapport**, puis sur **Publish branch** en haut. Cliquer enfin sur **Create Pull Request** : GitHub s'ouvre dans le navigateur, cliquer sur **Create pull request**.
+7. **Relecture.** L'équipe projet relit la demande, reporte la modification dans les scripts du dossier `outils/` (sinon elle serait effacée à la prochaine génération du rapport), puis l'accepte.
+
+### Modifier par les scripts (méthode de l'équipe projet)
+
+Modifier `outils/` (mesures DAX dans `mesures*.py`, pages dans `pages_v4.py` et `rapport.py`), puis lancer `python outils/generer_pbip.py --forcer` avec Desktop fermé. Les scripts lisent les données de `docs/data/powerbi/`, les contours de `docs/geo/` et les images de `maquette/` (miniatures des pages, logo). Vérifier ensuite la page **Contrôle** (écart 0).
 
 Projet au format PBIP (modèle sémantique en TMDL, rapport en PBIR), créé le 24 novembre 2026, passé à la maquette v4 le 1er décembre 2026 (`rapport/maquette/v4/`, dix images qui font foi), puis à la v5 le 2 décembre 2026 (`prompt_claude_code_v5_analyse.md` : lots A, B et C, voir « Restitution v5 » plus bas), puis à la v6 le même jour (lisibilité et récit, voir « Restitution v6 »), puis à la v7 le 21 décembre 2026 (`prompt_claude_code_v7.md` : méthode et visuel, voir « Restitution v7 »). Il est rangé ici, à côté du dépôt public `besoins-logement`, et non dedans : les rapports à données Procivis ne doivent jamais se retrouver dans le dépôt.
 
