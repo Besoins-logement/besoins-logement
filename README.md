@@ -35,6 +35,7 @@ Le rapport « Besoins en logement en France » (restitution globale) est dans `p
 ## Documentation
 
 - [Guide du projet (PDF)](documentation/Guide_projet_besoins_logement.pdf) : le projet expliqué pour les personnes qui le reprennent.
+- [Installation et prise en main (PDF)](documentation/Installation_prise_en_main_besoins_logement.pdf) : comptes, logiciels et premiers pas, étape par étape.
 - `CLAUDE.md` : les consignes techniques que Claude lit avant de travailler.
 - `.claude/skills/besoins-logement/` : la compétence Claude du projet (règles de conduite et demandes courantes).
 
