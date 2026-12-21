@@ -200,9 +200,9 @@ INDICATEURS = [
     ('ecln_prix_m2_collectif', 'ecln_prix_m2_coll_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen au m² d\'un appartement neuf'),
     ('ecln_prix_maison', 'ecln_prix_maison_2025t4_2026t3', 'marche', '2025-T4 à 2026-T3', 'Prix moyen d\'une maison neuve'),
     # Terrains à bâtir et maisons individuelles en secteur diffus (EPTB) : région et France seulement ; pas de coût total
-    ('eptb_prix_terrain', 'eptb_prix_terrain_2024', 'marche', '2024', 'Prix moyen d\'un terrain à bâtir'),
-    ('eptb_surface_terrain', 'eptb_surface_terrain_2024', 'marche', '2024', 'Surface moyenne d\'un terrain à bâtir'),
-    ('eptb_prix_maison', 'eptb_prix_maison_2024', 'marche', '2024', 'Prix moyen d\'une maison individuelle construite'),
+    ('eptb_prix_terrain', 'eptb_prix_terrain_2025', 'marche', '2025', 'Prix moyen d\'un terrain à bâtir'),
+    ('eptb_surface_terrain', 'eptb_surface_terrain_2025', 'marche', '2025', 'Surface moyenne d\'un terrain à bâtir'),
+    ('eptb_prix_maison', 'eptb_prix_maison_2025', 'marche', '2025', 'Prix moyen d\'une maison individuelle construite'),
     # Prêts à taux zéro émis (base PTZ ouverte, dernière année 2021) : communes publiées seulement (groupes d'au moins
     # 11 prêts), les sommes sous-estiment le total réel ; vide si aucune commune du territoire n'est publiée
     ('ptz_nb', 'ptz_nb_2021', 'marche', '2021', 'Prêts à taux zéro émis'),

@@ -1304,10 +1304,16 @@ def ecrire(projet, nom):
     base.mkdir(parents=True, exist_ok=True)
     # thème de base livré avec Power BI Desktop (copié depuis l'installation), thème Procivis, logo, pictogrammes
     import subprocess
-    src_base = subprocess.run(['powershell', '-NoProfile', '-Command',
-                               '(Get-AppxPackage -Name "Microsoft.MicrosoftPowerBIDesktop").InstallLocation'],
-                              capture_output=True, text=True).stdout.strip()
+    # sans Power BI Desktop (poste sans Windows, session en ligne) : copie du thème de base gardée dans outils/
+    try:
+        src_base = subprocess.run(['powershell', '-NoProfile', '-Command',
+                                   '(Get-AppxPackage -Name "Microsoft.MicrosoftPowerBIDesktop").InstallLocation'],
+                                  capture_output=True, text=True).stdout.strip()
+    except FileNotFoundError:
+        src_base = ''
     fb = Path(src_base) / 'bin' / 'WebView2Resources' / 'minerva' / 'sharedresources' / 'BaseThemes' / f'{THEME_BASE}.json'
+    if not (src_base and fb.exists()):
+        fb = Path(__file__).resolve().parent / f'theme_base_{THEME_BASE}.json'
     shutil.copyfile(fb, base / f'{THEME_BASE}.json')
     theme_txt = json.dumps(THEME, ensure_ascii=False, indent=2)
     (projet / 'theme_procivis.json').write_text(theme_txt, encoding='utf-8', newline='\n')
