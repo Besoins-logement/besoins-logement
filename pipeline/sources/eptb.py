@@ -7,7 +7,7 @@ diffusés qu'ensemble (« région fictive » XX) : ils comptent dans la France m
 Départements, zones d'emploi, EPCI et communes : vides (les données départementales n'existent que dans les publications
 régionales des DREAL, sans fichier national ; elles ne sont pas reprises ici).
 France = moyenne des régions pondérée par le nombre de terrains (prix et surface du terrain) ou de maisons (prix de la
-maison), ce qui redonne les chiffres nationaux publiés (95 000 euros pour le terrain et 225 500 euros pour la maison en 2024).
+maison), ce qui redonne les chiffres nationaux publiés (93 400 euros pour le terrain, 882 m² et 222 100 euros pour la maison en 2025).
 Le coût total du projet (terrain et maison) n'est pas repris : il n'est publié ni par région dans DiDo ni dans un fichier
 national par région, et il ne se déduit pas des deux moyennes (les maisons sans achat de terrain y comptent).
 Le millésime DiDo est fixé (MILLESIME) : à une nouvelle édition, le changer ici. Garde-fou : colonne absente -> erreur."""
@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 import geo
 
-MILLESIME = '2024-01'
+MILLESIME = '2025-01'
 API = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{rid}/csv?millesime={m}&withColumnName=true&withColumnDescription=false&withColumnUnit=false'
 FICHIERS = {'terrains': ('7b0b1184-f92e-4f8a-8a6a-19b4b23d5118', ['ANNEE', 'ZONE_CODE', 'NB_TERRAINS', 'SURFT_MOY', 'PT_MOY']),
             'maisons': ('d23a979d-8a05-4cc5-a434-c8e19ca9259c', ['ANNEE', 'ZONE_CODE', 'NB_MAISONS', 'PM_MOY'])}
@@ -25,7 +25,7 @@ SOURCE = {'ref': 'P2-009',
           'producteur': 'SDES',
           'url': 'https://www.statistiques.developpement-durable.gouv.fr/enquete-sur-le-prix-des-terrains-batir-eptb',
           'telechargement': API.format(rid=FICHIERS['terrains'][0], m=MILLESIME) + ' ; ' + API.format(rid=FICHIERS['maisons'][0], m=MILLESIME),
-          'millesime': f'Millésime DiDo {MILLESIME} (permis délivrés en 2024)',
+          'millesime': f'Millésime DiDo {MILLESIME} (permis délivrés en 2025)',
           'licence': 'Licence ouverte 2.0'}
 
 
