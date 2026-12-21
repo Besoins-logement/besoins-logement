@@ -1,0 +1,257 @@
+/// Parts du besoin par produit de chaque département (revenus et prix du département, règle d'arbitrage v7) et composantes du besoin par période et scénario ; calculée à l'actualisation. Sert aux produits de la région et de la France (somme des départements).
+table Parts_departements
+	lineageTag: db758d8d-fd69-5db6-a795-807981e30b54
+
+	column id_dep
+		dataType: string
+		isHidden
+		lineageTag: 1f233a84-4aa9-5651-b980-9d975d6f139a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id_dep]
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_reg
+		dataType: string
+		isHidden
+		lineageTag: 0a583505-8225-5b4b-a269-126482d42189
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id_reg]
+
+		annotation SummarizationSetBy = Automatic
+
+	column ok
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: bd354472-83a1-54aa-939f-49ea5d989973
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [ok]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sA
+		dataType: double
+		isHidden
+		lineageTag: dc4c8dd3-fba2-5c62-b9f4-6d0daa881142
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sA]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sU
+		dataType: double
+		isHidden
+		lineageTag: 250c3f7f-83fd-5478-accd-cb805f99a26d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sU]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sI
+		dataType: double
+		isHidden
+		lineageTag: 77cbe1fa-73d6-5b51-bd4f-ae61317d429a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sI]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sPs
+		dataType: double
+		isHidden
+		lineageTag: b49ea480-7089-5e21-b010-52a6fda0f077
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sPs]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sBr
+		dataType: double
+		isHidden
+		lineageTag: 2e21d52a-6d5a-5e44-8455-4d7cf657efbf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sBr]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sL
+		dataType: double
+		isHidden
+		lineageTag: 3ea8d638-1187-5ffa-a1bb-3c437ddc9e91
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sL]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sH
+		dataType: double
+		isHidden
+		lineageTag: ae3b748b-3887-59f9-8235-2dd786ba59f1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sH]
+
+		annotation SummarizationSetBy = Automatic
+
+	column rL
+		dataType: double
+		isHidden
+		lineageTag: f3be64e4-4eb0-5cab-830a-6c3cb2d73e37
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [rL]
+
+		annotation SummarizationSetBy = Automatic
+
+	column rH
+		dataType: double
+		isHidden
+		lineageTag: cb71c9f9-9e87-5fa2-800a-0c0a3cd957b6
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [rH]
+
+		annotation SummarizationSetBy = Automatic
+
+	column periode
+		dataType: string
+		isHidden
+		lineageTag: 31c7abbe-1eb3-591a-832c-9699911d0ffc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [periode]
+
+		annotation SummarizationSetBy = Automatic
+
+	column scenario
+		dataType: string
+		isHidden
+		lineageTag: aa6ce3d3-eb15-5e6b-9ff6-16915c414f9b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [scenario]
+
+		annotation SummarizationSetBy = Automatic
+
+	column ml
+		dataType: double
+		isHidden
+		lineageTag: 5cd7b90f-1b66-5890-b20b-0a63b10f9c80
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [ml]
+
+		annotation SummarizationSetBy = Automatic
+
+	column rs
+		dataType: double
+		isHidden
+		lineageTag: b9124ce0-506c-5697-8d5d-3fca66d5e786
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [rs]
+
+		annotation SummarizationSetBy = Automatic
+
+	column re
+		dataType: double
+		isHidden
+		lineageTag: b9d192f8-ccba-5ff6-9eaa-461a18944e5a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [re]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parts_departements = calculated
+		mode: import
+		source =
+				VAR _parts = GENERATE(
+				    SELECTCOLUMNS(FILTER(ALL(Territoires), Territoires[niveau] = "Département"), "id_dep", Territoires[id], "id_reg", Territoires[id_region]),
+				    VAR _x = [id_dep]
+				    RETURN CALCULATETABLE(
+				VAR _idT = SELECTEDVALUE(Territoires[id])
+				VAR _idR = SELECTEDVALUE(Territoires[id_region])
+				VAR _idD = SELECTEDVALUE(Territoires[id_departement])
+				VAR _mult = IF(_idT = "REG-11" || _idR = "REG-11", LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "multiplicateur_idf"), 1)
+				VAR _medF = CALCULATE(SUM(Indicateurs[niveau_vie_median]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id]))
+				VAR _s1F = LN(_medF / CALCULATE(SUM(Indicateurs[niveau_vie_d1]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id]))) / 1.2816
+				VAR _s9F = LN(CALCULATE(SUM(Indicateurs[niveau_vie_d9]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id])) / _medF) / 1.2816
+				VAR _zA = NORM.S.INV(LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "part_menages_sous_plai"))
+				VAR _zU = NORM.S.INV(LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "part_menages_sous_plus"))
+				VAR _zS = NORM.S.INV(LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "part_menages_sous_pls"))
+				VAR _tA = _medF * EXP(IF(_zA < 0, _s1F, _s9F) * _zA) * _mult
+				VAR _tU = _medF * EXP(IF(_zU < 0, _s1F, _s9F) * _zU) * _mult
+				VAR _tS = _medF * EXP(IF(_zS < 0, _s1F, _s9F) * _zS) * _mult
+				VAR _med = SUM(Indicateurs[niveau_vie_median])
+				VAR _d1 = SUM(Indicateurs[niveau_vie_d1])
+				VAR _d9 = SUM(Indicateurs[niveau_vie_d9])
+				VAR _s1 = COALESCE(IF(_d1 > 0 && _med > 0, LN(_med / _d1) / 1.2816), CALCULATE(VAR _a = SUM(Indicateurs[niveau_vie_median]) VAR _z = SUM(Indicateurs[niveau_vie_d1]) RETURN IF(_a > 0 && _z > 0, LN(_a / _z) / 1.2816), REMOVEFILTERS(Territoires), TREATAS({_idD}, Territoires[id])), CALCULATE(VAR _a = SUM(Indicateurs[niveau_vie_median]) VAR _z = SUM(Indicateurs[niveau_vie_d1]) RETURN IF(_a > 0 && _z > 0, LN(_a / _z) / 1.2816), REMOVEFILTERS(Territoires), TREATAS({_idR}, Territoires[id])), _s1F)
+				VAR _s9 = COALESCE(IF(_d9 > 0 && _med > 0, LN(_d9 / _med) / 1.2816), CALCULATE(VAR _a = SUM(Indicateurs[niveau_vie_d9]) VAR _z = SUM(Indicateurs[niveau_vie_median]) RETURN IF(_a > 0 && _z > 0, LN(_a / _z) / 1.2816), REMOVEFILTERS(Territoires), TREATAS({_idD}, Territoires[id])), CALCULATE(VAR _a = SUM(Indicateurs[niveau_vie_d9]) VAR _z = SUM(Indicateurs[niveau_vie_median]) RETURN IF(_a > 0 && _z > 0, LN(_a / _z) / 1.2816), REMOVEFILTERS(Territoires), TREATAS({_idR}, Territoires[id])), _s9F)
+				VAR _pxL = SUM(Indicateurs[prix_m2_appartement])
+				VAR _px = COALESCE(IF(_pxL > 0, _pxL), CALCULATE(SUM(Indicateurs[prix_m2_appartement]), REMOVEFILTERS(Territoires), TREATAS({_idD}, Territoires[id])),
+				    CALCULATE(SUM(Indicateurs[prix_m2_appartement]), REMOVEFILTERS(Territoires), TREATAS({_idR}, Territoires[id])), CALCULATE(SUM(Indicateurs[prix_m2_appartement]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id])))
+				VAR _eT = SUM(Indicateurs[ecln_prix_m2_collectif])
+				VAR _eD = CALCULATE(SUM(Indicateurs[ecln_prix_m2_collectif]), REMOVEFILTERS(Territoires), TREATAS({_idD}, Territoires[id]))
+				VAR _dD = CALCULATE(SUM(Indicateurs[prix_m2_appartement]), REMOVEFILTERS(Territoires), TREATAS({_idD}, Territoires[id]))
+				VAR _pxN = SWITCH(TRUE(), _eT > 0, _eT, _eD > 0 && _dD > 0 && _pxL > 0, _pxL * _eD / _dD, _eD > 0, _eD, _px * LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "coef_neuf_ancien"))
+				VAR _cout = _pxN * [Surface de référence] * (1 + LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "frais_acquisition"))
+				VAR _ti = LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "taux_credit") / 12
+				VAR _mens = _cout * (1 - LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "apport")) * _ti / (1 - POWER(1 + _ti, -12 * LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "duree_credit")))
+				VAR _revN = _mens * 12 / LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "taux_effort")
+				VAR _S = _revN / LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "uc_acheteur")
+				VAR _Sx = MAX(_S, _tS)
+				VAR _H = LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "multiple_haut_de_gamme") * _Sx
+				VAR _tP = _tS * DIVIDE(LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "plafond_psla_brs"), LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "plafond_pls"))
+				VAR _zoAb = SUM(Indicateurs[logements_zone_abis])
+				VAR _zoA = SUM(Indicateurs[logements_zone_a])
+				VAR _zoB1 = SUM(Indicateurs[logements_zone_b1])
+				VAR _zoB2 = SUM(Indicateurs[logements_zone_b2])
+				VAR _zoC = SUM(Indicateurs[logements_zone_c])
+				VAR _zoMx = MAX(MAX(MAX(_zoAb, _zoA), MAX(_zoB1, _zoB2)), _zoC)
+				VAR _zone = SWITCH(TRUE(), _zoMx <= 0, "B1", _zoAb = _zoMx, "Abis", _zoA = _zoMx, "A", _zoB1 = _zoMx, "B1", _zoB2 = _zoMx, "B2", "C")
+				VAR _pxPs = SWITCH(_zone, "Abis", LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "prix_psla_abis"), "A", LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "prix_psla_a"), "B1", LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "prix_psla_b1"), "B2", LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "prix_psla_b2"),
+				    LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "prix_psla_c"))
+				VAR _pxPsL = _pxN / (1 + LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "tva_normale"))
+				VAR _coutPs = MIN(_pxPs, _pxPsL) * (1 + LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "tva_psla")) * [Surface de référence] * (1 + LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "frais_acquisition"))
+				VAR _Sps = _S * DIVIDE(_coutPs, _cout)
+				VAR _Sbr = _S * (1 - LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "decote_brs"))
+				VAR _coutBr = _cout * (1 - LOOKUPVALUE(Parametres[Valeur], Parametres[Cle], "decote_brs"))
+				VAR _cA = IF(_med > 0 && _tA > 0, NORM.S.DIST(LN(_tA / _med) / IF(_tA < _med, _s1, _s9), TRUE))
+				VAR _cU = IF(_med > 0 && _tU > 0, NORM.S.DIST(LN(_tU / _med) / IF(_tU < _med, _s1, _s9), TRUE))
+				VAR _cS = IF(_med > 0 && _tS > 0, NORM.S.DIST(LN(_tS / _med) / IF(_tS < _med, _s1, _s9), TRUE))
+				VAR _cP = IF(_med > 0 && _tP > 0, NORM.S.DIST(LN(_tP / _med) / IF(_tP < _med, _s1, _s9), TRUE))
+				VAR _cH = IF(_med > 0 && _H > 0, NORM.S.DIST(LN(_H / _med) / IF(_H < _med, _s1, _s9), TRUE))
+				VAR _cN = IF(_med > 0 && _S > 0, NORM.S.DIST(LN(_S / _med) / IF(_S < _med, _s1, _s9), TRUE))
+				VAR _cPs = IF(_med > 0 && _Sps > 0, NORM.S.DIST(LN(_Sps / _med) / IF(_Sps < _med, _s1, _s9), TRUE))
+				VAR _cBr = IF(_med > 0 && _Sbr > 0, NORM.S.DIST(LN(_Sbr / _med) / IF(_Sbr < _med, _s1, _s9), TRUE))
+				VAR _aLo = MAX(_tU, _Sbr)
+				VAR _aHi = MIN(_tP, _S)
+				VAR _acc1 = IF(_aHi > _aLo, IF(_med > 0 && _aHi > 0, NORM.S.DIST(LN(_aHi / _med) / IF(_aHi < _med, _s1, _s9), TRUE)) - IF(_med > 0 && _aLo > 0, NORM.S.DIST(LN(_aLo / _med) / IF(_aLo < _med, _s1, _s9), TRUE)), 0)
+				VAR _psLo = MAX(_aLo, _Sps)
+				VAR _psla = IF(_aHi > _psLo, IF(_med > 0 && _aHi > 0, NORM.S.DIST(LN(_aHi / _med) / IF(_aHi < _med, _s1, _s9), TRUE)) - IF(_med > 0 && _psLo > 0, NORM.S.DIST(LN(_psLo / _med) / IF(_psLo < _med, _s1, _s9), TRUE)), 0)
+				VAR _b2Hi = MIN(_tP, _Sbr)
+				VAR _brs2 = IF(_b2Hi > _tS, IF(_med > 0 && _b2Hi > 0, NORM.S.DIST(LN(_b2Hi / _med) / IF(_b2Hi < _med, _s1, _s9), TRUE)) - _cS, 0)
+				VAR _brs = _acc1 - _psla + _brs2
+				VAR _ovHi = MIN(_aHi, _tS)
+				VAR _ov = IF(_ovHi > _aLo, IF(_med > 0 && _ovHi > 0, NORM.S.DIST(LN(_ovHi / _med) / IF(_ovHi < _med, _s1, _s9), TRUE)) - IF(_med > 0 && _aLo > 0, NORM.S.DIST(LN(_aLo / _med) / IF(_aLo < _med, _s1, _s9), TRUE)), 0)
+				VAR _int = MAX(_cS - _cU - _ov, 0)
+				VAR _lbLo = MAX(_tS, _S)
+				VAR _lib0 = IF(_tP > _lbLo, _cP - IF(_med > 0 && _lbLo > 0, NORM.S.DIST(LN(_lbLo / _med) / IF(_lbLo < _med, _s1, _s9), TRUE)), 0)
+				RETURN ROW("ok", IF(_med > 0, 1, 0), "sA", _cA, "sU", _cU - _cA, "sI", _int, "sPs", _psla, "sBr", _brs, "sL", _lib0 + _cH - _cP, "sH", 1 - _cH, "rL", DIVIDE(_cH - _cP, 1 - _cP), "rH", DIVIDE(1 - _cH, 1 - _cP)),
+				        REMOVEFILTERS(Territoires), Territoires[id] = _x))
+				VAR _ps = SUMMARIZE(Besoins_periode, Besoins_periode[periode], Besoins_periode[scenario])
+				RETURN SELECTCOLUMNS(GENERATE(_parts, VAR _x = [id_dep] RETURN ADDCOLUMNS(_ps, "ml", CALCULATE(SUM(Besoins_periode[mal_logement]), REMOVEFILTERS(Territoires), Territoires[id] = _x), "rs", CALCULATE(SUM(Besoins_periode[residences_secondaires]), REMOVEFILTERS(Territoires), Territoires[id] = _x), "re", CALCULATE(SUM(Besoins_periode[menages]) + SUM(Besoins_periode[fluidite]) + SUM(Besoins_periode[renouvellement]) - SUM(Besoins_periode[vacants_mobilises]), REMOVEFILTERS(Territoires), Territoires[id] = _x))),
+				    "id_dep", [id_dep], "id_reg", [id_reg], "ok", [ok], "sA", [sA], "sU", [sU], "sI", [sI], "sPs", [sPs], "sBr", [sBr], "sL", [sL], "sH", [sH], "rL", [rL], "rH", [rH], "periode", Besoins_periode[periode], "scenario", Besoins_periode[scenario], "ml", [ml], "rs", [rs], "re", [re])
+
+	annotation PBI_Id = 3255c0ee82575acb97ca82741d074e75

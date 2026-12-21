@@ -1,0 +1,53 @@
+/// Paramètre de champ : indicateur qui trie le classement de la page « Où » (manque par an par défaut).
+table 'Tri classement'
+	lineageTag: c7f6d03b-7e13-5885-9b3f-9bc4b08c408e
+
+	column 'Tri classement'
+		dataType: string
+		lineageTag: ab642394-ef8d-5c45-b33c-e1462dad8b18
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Tri classement Ordre'
+
+		relatedColumnDetails
+			groupByColumn: 'Tri classement Champs'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tri classement Champs'
+		dataType: string
+		isHidden
+		lineageTag: f8ad732f-bb62-5e98-a61f-aa6b49181396
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Tri classement Ordre'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tri classement Ordre'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 0e99daea-be52-582a-bd42-b6879e55ef8b
+		summarizeBy: none
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Tri classement' = calculated
+		mode: import
+		source =
+				{
+				    ("Manque par an", NAMEOF('Mesures'[Manque]), 0),
+				    ("Besoin pour 1 000 ménages", NAMEOF('Mesures'[Besoin pour 1 000 ménages]), 1),
+				    ("Couverture", NAMEOF('Mesures'[Couverture]), 2),
+				    ("Besoin", NAMEOF('Mesures'[Besoin]), 3)
+				}
+
+	annotation PBI_Id = 248d2ee513e259f994c3ddccad5d4444

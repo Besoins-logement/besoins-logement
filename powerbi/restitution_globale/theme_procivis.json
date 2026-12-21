@@ -1,0 +1,304 @@
+{
+  "name": "Procivis 2025",
+  "dataColors": [
+    "#97C33D",
+    "#515459",
+    "#A9ABAF",
+    "#C5E08F",
+    "#005CCE",
+    "#61D2D1",
+    "#00ACFF",
+    "#FFC400",
+    "#FF3E65"
+  ],
+  "foreground": "#515459",
+  "foregroundNeutralSecondary": "#7A7D82",
+  "foregroundNeutralTertiary": "#A9ABAF",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F5F5F5",
+  "backgroundNeutral": "#DCDDDE",
+  "tableAccent": "#97C33D",
+  "good": "#97C33D",
+  "neutral": "#FFC400",
+  "bad": "#FF3E65",
+  "maximum": "#97C33D",
+  "center": "#FFC400",
+  "minimum": "#FF3E65",
+  "null": "#A9ABAF",
+  "hyperlink": "#005CCE",
+  "visitedHyperlink": "#005CCE",
+  "textClasses": {
+    "callout": {
+      "fontSize": 33,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "largeTitle": {
+      "fontSize": 21,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "header": {
+      "fontSize": 13,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "largeLabel": {
+      "fontSize": 13,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "largeLightLabel": {
+      "fontSize": 13,
+      "fontFace": "Arial",
+      "color": "#7A7D82"
+    },
+    "label": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "semiboldLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "boldLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "lightLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#7A7D82"
+    },
+    "smallLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    },
+    "smallLightLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#7A7D82"
+    },
+    "smallDataLabel": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#515459"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#DCDDDE"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 16,
+            "bottom": 16,
+            "left": 22,
+            "right": 22
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#515459"
+              }
+            },
+            "fontSize": 13,
+            "bold": true,
+            "fontFamily": "Arial",
+            "alignment": "left"
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#7A7D82"
+              }
+            },
+            "fontSize": 11,
+            "fontFamily": "Arial"
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "labelColor": {
+              "solid": {
+                "color": "#515459"
+              }
+            },
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "labelColor": {
+              "solid": {
+                "color": "#515459"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E6E7E8"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "labelColor": {
+              "solid": {
+                "color": "#515459"
+              }
+            },
+            "position": "Bottom"
+          }
+        ],
+        "labels": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "color": {
+              "solid": {
+                "color": "#515459"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F5F5"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F5F5"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "fontSize": 33,
+            "fontFamily": "Arial",
+            "color": {
+              "solid": {
+                "color": "#515459"
+              }
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "color": {
+              "solid": {
+                "color": "#7A7D82"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "fontColor": {
+              "solid": {
+                "color": "#7A7D82"
+              }
+            }
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Arial",
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#515459"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#E6E7E8"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

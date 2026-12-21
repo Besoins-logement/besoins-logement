@@ -1,0 +1,103 @@
+/// Nom stable, colonne de la base, millésime, libellés, définition et source de chaque indicateur (info-bulles et libellés).
+table Correspondance
+	lineageTag: 74cfba6f-202a-574e-b65d-39c2804f8276
+
+	column fichier
+		dataType: string
+		lineageTag: d0ea21b0-681a-5d7a-bae3-8045b57ea78b
+		summarizeBy: none
+		sourceColumn: fichier
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_stable
+		dataType: string
+		lineageTag: ba736b8c-5616-519e-866e-6dc93d074ee7
+		summarizeBy: none
+		sourceColumn: nom_stable
+
+		annotation SummarizationSetBy = Automatic
+
+	column element
+		dataType: string
+		lineageTag: 96d40587-7c0c-5bdc-9151-75e878eac2a6
+		summarizeBy: none
+		sourceColumn: element
+
+		annotation SummarizationSetBy = Automatic
+
+	column colonne_source
+		dataType: string
+		lineageTag: 09156181-8282-5d18-b116-1f972cef35d0
+		summarizeBy: none
+		sourceColumn: colonne_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column theme
+		dataType: string
+		lineageTag: f20c427b-8ee4-50c0-b222-f8a0506ede35
+		summarizeBy: none
+		sourceColumn: theme
+
+		annotation SummarizationSetBy = Automatic
+
+	column millesime
+		dataType: string
+		lineageTag: 98bcb257-1537-5b7d-883a-a47a5d6c1159
+		summarizeBy: none
+		sourceColumn: millesime
+
+		annotation SummarizationSetBy = Automatic
+
+	column libelle_court
+		dataType: string
+		lineageTag: 07722efa-1659-56e1-bcb7-e9476d9f806c
+		summarizeBy: none
+		sourceColumn: libelle_court
+
+		annotation SummarizationSetBy = Automatic
+
+	column libelle
+		dataType: string
+		lineageTag: 1527ff96-7679-55ec-b3b6-3629e1ca4cd5
+		summarizeBy: none
+		sourceColumn: libelle
+
+		annotation SummarizationSetBy = Automatic
+
+	column unite
+		dataType: string
+		lineageTag: 775803fb-44a7-5c74-ad4d-d6227975b9fb
+		summarizeBy: none
+		sourceColumn: unite
+
+		annotation SummarizationSetBy = Automatic
+
+	column definition
+		dataType: string
+		lineageTag: c2dfead0-2563-56c7-ae65-07ff06135b32
+		summarizeBy: none
+		sourceColumn: definition
+
+		annotation SummarizationSetBy = Automatic
+
+	column source
+		dataType: string
+		lineageTag: becc7705-a324-5c36-a88b-8e4903b5020b
+		summarizeBy: none
+		sourceColumn: source
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Correspondance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/correspondance.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"fichier", type text}, {"nom_stable", type text}, {"element", type text}, {"colonne_source", type text}, {"theme", type text}, {"millesime", type text}, {"libelle_court", type text}, {"libelle", type text}, {"unite", type text}, {"definition", type text}, {"source", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

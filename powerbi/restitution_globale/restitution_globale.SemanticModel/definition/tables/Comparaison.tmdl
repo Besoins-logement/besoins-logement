@@ -1,0 +1,30 @@
+/// Lignes des comparaisons : 1 territoire choisi, 2 territoire parent, 3 France. Table sans relation.
+table Comparaison
+	lineageTag: a9add7da-ec69-5e24-976d-d60522ce7e18
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		lineageTag: 4662df85-0db9-56ca-ba68-1f0ec64bb215
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ligne
+		dataType: string
+		lineageTag: b19a92d1-8c3b-539f-ac87-16e7c1714c4d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ligne]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Comparaison = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Ligne", STRING, {{1, "Territoire"}, {2, "Parent"}, {3, "France"}})
+
+	annotation PBI_Id = 44404f91c00859ddac7dd03fc805d09e

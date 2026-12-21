@@ -1,0 +1,106 @@
+/// Territoires des cartes et des listes (priorités, classements) : copie sans relation de Territoires (hors France), pour montrer tous les territoires d'un périmètre quel que soit le territoire choisi dans le panneau ; plus les communes (niveau « Commune », carte de la page Où). epci_dep : nombre d'EPCI dont le département du territoire est le département principal (calculé une fois, lu par les mesures des cartes).
+table Carte_territoires
+	lineageTag: 556c8d20-cb4d-5f44-b618-a27b13e39c26
+
+	column id
+		dataType: string
+		lineageTag: 5bd37c9d-a5ac-5c5b-8049-ca535428d580
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id]
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau
+		dataType: string
+		lineageTag: b9327901-8ea8-5bf4-95ba-2e5f73e3a461
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [niveau]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom
+		dataType: string
+		lineageTag: 09800ae6-3950-58a7-8fb6-2b07888ea073
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nom]
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_region
+		dataType: string
+		lineageTag: 485842bf-d7b1-54da-a65c-ef796410fb44
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id_region]
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_departement
+		dataType: string
+		lineageTag: fe39b2d5-ebc0-5266-be4f-7deb5e6042e1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id_departement]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_departement
+		dataType: string
+		lineageTag: c553a236-eaf8-5cdb-bbdb-8eee994d04b3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nom_departement]
+
+		annotation SummarizationSetBy = Automatic
+
+	column departements
+		dataType: string
+		isHidden
+		lineageTag: 419462a9-e916-5e62-97e8-61c0ba9ef223
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [departements]
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_epci
+		dataType: string
+		isHidden
+		lineageTag: 515bf4f2-908b-5e3c-9491-50cdbeabd64b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [id_epci]
+
+		annotation SummarizationSetBy = Automatic
+
+	column epci_dep
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f6ac3d1d-a3d1-5545-93fb-2f4ed1a53fb1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [epci_dep]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Carte_territoires = calculated
+		mode: import
+		source =
+				UNION(
+				    SELECTCOLUMNS(FILTER(Territoires, Territoires[niveau] <> "France"),
+				        "id", Territoires[id], "niveau", Territoires[niveau], "nom", Territoires[nom],
+				        "id_region", Territoires[id_region], "id_departement", Territoires[id_departement],
+				        "nom_departement", Territoires[nom_departement], "departements", Territoires[departements], "id_epci", "",
+				        "epci_dep", VAR _d = Territoires[id_departement] RETURN
+				            COUNTROWS(FILTER(ALL(Territoires), Territoires[niveau] = "EPCI" && Territoires[id_departement] = _d)) + 0),
+				    SELECTCOLUMNS(Communes,
+				        "id", Communes[id], "niveau", "Commune", "nom", Communes[nom],
+				        "id_region", Communes[id_region], "id_departement", Communes[id_departement],
+				        "nom_departement", LOOKUPVALUE(Territoires[nom], Territoires[id], Communes[id_departement]),
+				        "departements", "", "id_epci", Communes[id_epci], "epci_dep", 0))
+
+	annotation PBI_Id = 6949fe82104b5ea6909564fc23c764e5

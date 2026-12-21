@@ -1,0 +1,138 @@
+/// Un territoire par ligne (France, régions, départements, zones d'emploi, EPCI) : hiérarchie et territoire parent de comparaison.
+table Territoires
+	lineageTag: 1fa9e9b6-69f3-5d02-a1df-851e06a7f65f
+
+	column id
+		dataType: string
+		lineageTag: 2b0dc74a-908f-56be-895f-71e42b464f8f
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau
+		dataType: string
+		lineageTag: 051927d4-5db6-5ca5-b74e-e7505bab728b
+		summarizeBy: none
+		sourceColumn: niveau
+		sortByColumn: ordre_niveau
+
+		annotation SummarizationSetBy = Automatic
+
+	column ordre_niveau
+		dataType: int64
+		formatString: 0
+		lineageTag: 581ade42-b519-56c2-b637-c2776ca25e5b
+		summarizeBy: none
+		sourceColumn: ordre_niveau
+
+		annotation SummarizationSetBy = Automatic
+
+	column code
+		dataType: string
+		lineageTag: 969ede66-3a75-5570-af23-2d02f9be22f2
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom
+		dataType: string
+		lineageTag: b12e4cab-f072-5817-8e1e-dcff1b64a1a4
+		summarizeBy: none
+		sourceColumn: nom
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_affiche
+		dataType: string
+		lineageTag: 6244231f-255d-5a0c-a058-e2abe79ccfd6
+		summarizeBy: none
+		sourceColumn: nom_affiche
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_region
+		dataType: string
+		lineageTag: 194ee7e1-7220-5c57-8632-e84188403156
+		summarizeBy: none
+		sourceColumn: id_region
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_region
+		dataType: string
+		lineageTag: 0a75530c-47f2-5994-a308-ef9b3c5301c4
+		summarizeBy: none
+		sourceColumn: nom_region
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_departement
+		dataType: string
+		lineageTag: 90dab10c-6bc8-5f51-85f6-5df2bda42605
+		summarizeBy: none
+		sourceColumn: id_departement
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_departement
+		dataType: string
+		lineageTag: 1aa2447a-7fad-5a6f-b303-a43283877a00
+		summarizeBy: none
+		sourceColumn: nom_departement
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_parent
+		dataType: string
+		lineageTag: 15fcf043-9a1d-5d5a-9bf9-40b6a9160214
+		summarizeBy: none
+		sourceColumn: id_parent
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_parent
+		dataType: string
+		lineageTag: ca269801-a191-511d-92a8-d174752235f6
+		summarizeBy: none
+		sourceColumn: nom_parent
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_parent
+		dataType: string
+		lineageTag: 5fb658ad-1334-589a-bfca-a629bd7016b0
+		summarizeBy: none
+		sourceColumn: niveau_parent
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_communes
+		dataType: int64
+		formatString: 0
+		lineageTag: 42fede1f-2a64-5d54-914a-a62ccd09ff41
+		summarizeBy: none
+		sourceColumn: nb_communes
+
+		annotation SummarizationSetBy = Automatic
+
+	column departements
+		dataType: string
+		lineageTag: 56ad4046-79bc-53d0-932e-2135b0608f00
+		summarizeBy: none
+		sourceColumn: departements
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Territoires = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/territoires.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id", type text}, {"niveau", type text}, {"ordre_niveau", Int64.Type}, {"code", type text}, {"nom", type text}, {"nom_affiche", type text}, {"id_region", type text}, {"nom_region", type text}, {"id_departement", type text}, {"nom_departement", type text}, {"id_parent", type text}, {"nom_parent", type text}, {"niveau_parent", type text}, {"nb_communes", Int64.Type}, {"departements", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

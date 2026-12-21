@@ -1,0 +1,31 @@
+/// Tri du classement de la page Où et de la liste « Où construire en priorité ? ».
+table 'Tri carte'
+	lineageTag: b5f241e4-82be-5c69-a021-564d3da7b99e
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 15fb5209-b5f7-5c4b-ba8b-5d79233b2004
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tri
+		dataType: string
+		lineageTag: 197ce9cd-01cf-5bd6-81ce-cfe23b83db9c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Tri]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Tri carte' = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Tri", STRING, {{1, "Manque / an"}, {2, "Pour 1 000 ménages"}})
+
+	annotation PBI_Id = b922e031dd975b1994ae7d56eeb6bf4f

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "en_synthese",
+    "aujourdhui",
+    "production",
+    "demain",
+    "ou",
+    "pour_qui",
+    "emmenages",
+    "profils",
+    "logements",
+    "revenus",
+    "marches",
+    "emploi",
+    "climat",
+    "methode",
+    "parametres",
+    "essai_deneb",
+    "controle"
+  ],
+  "activePageName": "en_synthese"
+}

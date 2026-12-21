@@ -1,0 +1,710 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "climat",
+  "displayName": "Climat",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "segment_territoire",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_graphique",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "dpe_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "secheresse_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "secheresse_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "secheresse_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "carte_secheresse",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "secheresse_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "passoires_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "passoires_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "passoires_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "passoires_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "catastrophes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "catastrophes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "catastrophes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "catastrophes_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "catastrophes_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "argiles_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "argiles_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "argiles_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "argiles_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "littoral_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "littoral_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "littoral_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "littoral_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "segment_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_graphique",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "dpe_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "secheresse_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "secheresse_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "secheresse_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "secheresse_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "passoires_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "passoires_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "passoires_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "passoires_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "catastrophes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "catastrophes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "catastrophes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "catastrophes_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "catastrophes_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "argiles_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "argiles_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "argiles_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "argiles_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "littoral_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "littoral_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "littoral_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "littoral_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "carte_secheresse",
+      "target": "sources",
+      "type": "NoFilter"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+/// Paramètres modifiables : plafonds de ressources 2026, prix PSLA, calage et solvabilité de la restitution v5 (changer la valeur ici, pas dans les mesures ; la page Paramètres les liste).
+table Parametres
+	lineageTag: 4ddc758b-1dba-5fdd-8417-dcac1d1dab34
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 40b5e755-36a1-56a7-8411-0a1f0d34caba
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cle
+		dataType: string
+		lineageTag: 8644d9c5-ca8d-526f-a69d-92512bac22ec
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cle]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Libelle
+		dataType: string
+		lineageTag: 47c01197-4b97-5454-b493-01634332e129
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Libelle]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Valeur
+		dataType: double
+		formatString: #,0.###
+		lineageTag: 832933c3-5307-5f70-a038-e2d3c76b3c25
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Valeur]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unite
+		dataType: string
+		isHidden
+		lineageTag: b3715e64-d646-52b2-b0d1-48a9c59933a0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Unite]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valeur affichée' =
+			VAR _v = Parametres[Valeur] VAR _p = _v * 100 RETURN SWITCH(Parametres[Unite], "%", IF(ROUND(_p, 1) = INT(_p), FORMAT(_p, "0", "fr-FR"), FORMAT(_p, "0.0", "fr-FR")) & " %", "€", FORMAT(_v, "#,0", "fr-FR") & " €", "€/m²", FORMAT(_v, "#,0", "fr-FR") & " €/m²", "ans", FORMAT(_v, "0", "fr-FR") & " ans", "année", FORMAT(_v, "0"), IF(ROUND(_v, 3) = INT(_v), FORMAT(_v, "#,0", "fr-FR"), FORMAT(_v, "#,0.0##", "fr-FR")))
+		dataType: string
+		lineageTag: b34277a5-07fe-509d-ab44-26989ed70e86
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parametres = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Cle", STRING, "Libelle", STRING, "Valeur", DOUBLE, "Unite", STRING, {
+				    {1, "plafond_plai", "Plafond de ressources PLAI 2026, personne seule, autres régions (Île-de-France : × multiplicateur ci-dessous)", 12870, "€"},
+				    {2, "plafond_plus", "Plafond de ressources PLUS 2026, personne seule, autres régions", 23403, "€"},
+				    {3, "plafond_pls", "Plafond de ressources PLS 2026, personne seule, autres régions", 30424, "€"},
+				    {4, "plafond_psla_brs", "Plafond de ressources PSLA et BRS 2026, personne seule (valeur de la zone B1, appliquée partout ; Île-de-France : × multiplicateur ; ANIL)", 38844, "€"},
+				    {5, "prix_psla_abis", "Prix PSLA hors taxe au m², zone Abis", 5837, "€/m²"},
+				    {6, "prix_psla_a", "Prix PSLA hors taxe au m², zone A", 4423, "€/m²"},
+				    {7, "prix_psla_b1", "Prix PSLA hors taxe au m², zone B1", 3524, "€/m²"},
+				    {8, "prix_psla_b2", "Prix PSLA hors taxe au m², zone B2", 3269, "€/m²"},
+				    {9, "prix_psla_c", "Prix PSLA hors taxe au m², zone C", 2857, "€/m²"},
+				    {10, "tva_psla", "TVA à taux réduit du PSLA et du BRS", 0.055, "%"},
+				    {11, "decote_brs", "BRS : décote du prix sur le libre neuf (hypothèse : le foncier reste à l’organisme de foncier solidaire)", 0.35, "%"},
+				    {12, "tva_normale", "TVA à taux normal du libre neuf (prix du PSLA au plus égal au libre ramené hors taxe puis à la TVA réduite)", 0.2, "%"},
+				    {13, "seuil_presque_couvert", "Couverture à partir de laquelle un territoire non couvert est dit « presque couvert »", 0.9, "%"},
+				    {14, "part_menages_sous_plai", "Part des ménages sous le plafond PLAI en France (ANCOLS, Panorama du logement social : 24 %) : calage", 0.24, "%"},
+				    {15, "part_menages_sous_plus", "Part des ménages sous le plafond PLUS en France (ANCOLS) : calage", 0.54, "%"},
+				    {16, "part_menages_sous_pls", "Part des ménages sous le plafond PLS en France (ANCOLS) : calage", 0.7, "%"},
+				    {17, "multiplicateur_idf", "Île-de-France : seuils multipliés par le rapport des plafonds Île-de-France / autres régions", 1.15, ""},
+				    {18, "coef_neuf_ancien", "Prix du neuf / prix de l’ancien (appartements DVF), là où l’ECLN manque (DOM)", 1.25, ""},
+				    {19, "frais_acquisition", "Frais d’acquisition dans le neuf, part du prix", 0.025, "%"},
+				    {20, "apport", "Apport personnel, part du coût", 0.1, "%"},
+				    {21, "taux_credit", "Taux du crédit immobilier, annuel", 0.033, "%"},
+				    {22, "duree_credit", "Durée du crédit, en années", 25, "ans"},
+				    {23, "taux_effort", "Taux d’effort maximal", 0.35, "%"},
+				    {24, "uc_acheteur", "Unités de consommation d’un ménage acheteur", 1.6, ""},
+				    {25, "multiple_haut_de_gamme", "Haut de gamme : au-dessus de N fois le seuil d’entrée du libre", 2, ""},
+				    {26, "part_t1t2_mal_logement", "Part de T1-T2 dans le besoin lié au mal-logement", 0.7, "%"},
+				    {27, "part_collectif_t1t2", "Part de collectif dans les T1-T2", 1, "%"},
+				    {28, "part_seuls_menages_sup", "Part des personnes seules dans les ménages supplémentaires (SDES 2020-2050), sans recensement 2012", 0.95, "%"},
+				    {29, "rythme_long_debut", "Rythme de construction de long terme : première année", 2013, "année"},
+				    {30, "rythme_long_fin", "Rythme de construction de long terme : dernière année", 2022, "année"},
+				    {31, "multiple_vacants_rehabiliter", "Réhabiliter d’abord : vacants de longue durée au moins N fois le besoin annuel", 5, ""},
+				    {32, "seuil_argiles_forte", "Argiles : part de la surface en exposition forte à partir de laquelle « Collectif ou maisons ? » le signale", 0.2, "%"},
+				    {33, "part_fg_onre", "Part des logements F ou G dans le parc locatif privé en France au 1er janvier 2025 (ONRE, SDES) : calage de la base des DPE", 0.138, "%"}})
+
+	annotation PBI_Id = 1fda77a6d97e5b529b18398daa0286e2

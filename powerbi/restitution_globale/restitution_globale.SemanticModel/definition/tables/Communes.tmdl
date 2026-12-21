@@ -1,0 +1,90 @@
+/// Communes de la carte de la page Où (quand un EPCI est choisi) : ménages, évolution annuelle des ménages 2012-2023, prix médian au m² des maisons (DVF). Table sans relation ; le besoin n'est pas calculé à la commune.
+table Communes
+	lineageTag: 24dd93c5-642a-5267-9ce0-dcae5e950c6d
+
+	column id
+		dataType: string
+		isHidden
+		lineageTag: 78629915-aa7c-5f07-aa41-0fa81f335b39
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom
+		dataType: string
+		isHidden
+		lineageTag: 442f8a66-1ac2-58ab-8d0e-77ef16bc5755
+		summarizeBy: none
+		sourceColumn: nom
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_epci
+		dataType: string
+		isHidden
+		lineageTag: 224a27a5-6df0-5dd7-b4c0-1b14645ed89c
+		summarizeBy: none
+		sourceColumn: id_epci
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_departement
+		dataType: string
+		isHidden
+		lineageTag: d489c6f7-7993-54f1-b331-84c6b994aed5
+		summarizeBy: none
+		sourceColumn: id_departement
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_region
+		dataType: string
+		isHidden
+		lineageTag: 5bef489a-1f9c-5ded-8966-6a54c8429a2f
+		summarizeBy: none
+		sourceColumn: id_region
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d05cdec7-cc54-5d0f-99db-efcc2927eaa6
+		summarizeBy: none
+		sourceColumn: menages
+
+		annotation SummarizationSetBy = Automatic
+
+	column evolution_menages
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d79d3095-c3a0-5fd8-81bd-7abf65580cbb
+		summarizeBy: none
+		sourceColumn: evolution_menages
+
+		annotation SummarizationSetBy = Automatic
+
+	column prix_m2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 636dc137-4ba9-5a1a-ad2a-b4e9ac0d84b1
+		summarizeBy: none
+		sourceColumn: prix_m2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Communes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/communes.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id", type text}, {"nom", type text}, {"id_epci", type text}, {"id_departement", type text}, {"id_region", type text}, {"menages", type number}, {"evolution_menages", type number}, {"prix_m2", type number}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
