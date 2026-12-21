@@ -1,0 +1,102 @@
+/// Chiffres de contrôle de la base (France) et valeur attendue ; page masquée « Contrôle ».
+table Controles
+	lineageTag: 5a0dd091-30b9-5dcf-bb30-da9060fae62d
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		lineageTag: 040ca6c5-d84f-56e6-b9b4-6d0e0b7494eb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Controle
+		dataType: string
+		lineageTag: 7deb00e6-4c2a-56f9-a79f-6ecd4da4b2b6
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Controle]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Attendu
+		dataType: int64
+		formatString: #,0
+		lineageTag: 23b510bb-7bd2-5586-a592-f32619abc069
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Attendu]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Controles = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Controle", STRING, "Attendu", INTEGER, {
+				    {1, "Besoin en construction France 2020-2030", 340804},
+				    {2, "Besoin en construction France 2030-2040", 335354},
+				    {3, "Besoin en construction France 2040-2050", 179622},
+				    {4, "Construction actuelle France (à la centaine)", 278500},
+				    {5, "Couverture France 2030-2040 (%)", 83},
+				    {6, "Manque France 2030-2040 (par an)", 56855},
+				    {7, "Départements couverts 2030-2040", 33},
+				    {8, "Départements couverts avec les vacants 2030-2040", 9},
+				    {9, "Départements non couverts 2030-2040", 58},
+				    {10, "Mayotte hors champ (1 = oui)", 1},
+				    {11, "Territoires où la règle de classe diffère de la base", 0},
+				    {12, "Besoin Gironde 2020-2030 (à la dizaine)", 16380},
+				    {13, "Construction actuelle Gironde (à la dizaine)", 8720},
+				    {14, "Couverture Gironde 2020-2030 (%)", 53},
+				    {15, "Manque Gironde 2020-2030 (à la dizaine)", 7650},
+				    {16, "Couverture Nouvelle-Aquitaine 2020-2030 (%)", 72},
+				    {17, "Couverture France 2020-2030 (%)", 82},
+				    {18, "Besoin pour 1 000 ménages Gironde 2020-2030 (x 10)", 204},
+				    {19, "Besoin pour 1 000 ménages Nouvelle-Aquitaine 2020-2030 (x 10)", 134},
+				    {20, "Besoin pour 1 000 ménages France 2020-2030 (x 10)", 109},
+				    {21, "Classe France 2020-2030 (3 = non couvert)", 3},
+				    {22, "Manque France 2020-2030 (par an, à la centaine)", 62300},
+				    {23, "Vacants remis sur le marché France 2020-2030 (à la dizaine)", 9740},
+				    {24, "Part de maisons dans les mises en chantier 2022-2024, Gironde (‰)", 420},
+				    {27, "Part des ménages sous le seuil PLUS, France (%, calage ANCOLS)", 54},
+				    {28, "Part des ménages sous le seuil PLS, France (%, calage ANCOLS)", 70},
+				    {30, "Somme des tailles moins besoin, France", 0},
+				    {32, "Maisons + collectif moins besoin, France (non arrondis)", 0},
+				    {33, "Somme des produits moins besoin, Gironde (logements par an)", 0},
+				    {34, "Somme des tailles moins besoin, Gironde", 0},
+				    {36, "Maisons + collectif moins besoin, Gironde (non arrondis)", 0},
+				    {37, "Besoin social Gironde 2020-2030 (à la dizaine)", 7990},
+				    {41, "Creuse : réhabiliter d’abord (1 = oui)", 1},
+				    {42, "Besoin France 2020-2030, scénario central", 296817},
+				    {43, "Besoin Gironde 2020-2030, scénario bas", 14021},
+				    {44, "Lignes de Besoins_periode France 2020-2030 (une par scénario)", 3},
+				    {45, "Ménages Gironde 2012 (recensement)", 668201},
+				    {46, "Logements neufs réservés Gironde (ECLN, quatre trimestres)", 2158},
+				    {47, "Demandes de logement social en cours, France", 2889536},
+				    {48, "Prix moyen d’une maison construite, France (EPTB, €)", 225502},
+				    {49, "Surface en exposition moyenne ou forte aux argiles, Gironde (‰)", 674},
+				    {50, "Espace consommé par logement commencé, France (m²)", 428},
+				    {51, "PTZ neufs émis en 2021, Gironde", 1036},
+				    {26, "Part des ménages sous le seuil PLAI, France (%, calage ANCOLS 24 %)", 24},
+				    {60, "Accession aidée Gironde 2020-2030 non nulle (1 = oui)", 1},
+				    {61, "Sept produits arrondis moins besoin arrondi, Gironde", 0},
+				    {29, "Produits France moins somme des régions (sept produits, écarts absolus)", 0},
+				    {62, "Produits France moins somme des départements (sept produits, écarts absolus)", 0},
+				    {70, "Parts de la Gironde (table calculée) moins calcul direct (sept produits, écarts absolus)", 0},
+				    {68, "Sept produits arrondis moins somme arrondie des produits, France", 0},
+				    {69, "Produits France + besoin des départements sans revenus publiés moins besoin France (à la dizaine)", 0},
+				    {63, "Décomposition arrondie moins besoin arrondi, Gironde", 0},
+				    {64, "Décomposition arrondie moins besoin arrondi, France", 0},
+				    {31, "Somme des publics moins besoin, France", 0},
+				    {35, "Somme des publics moins besoin, Gironde", 0},
+				    {25, "Besoin en maisons Gironde 2020-2030 (T1-T2 en collectif, T3 et plus selon les emménagés récents, à la dizaine)", 5170},
+				    {38, "Besoin PLAI Gironde 2020-2030 (calage ANCOLS 24 %, à la dizaine)", 3910},
+				    {39, "Besoin en T1-T2 Gironde 2020-2030 (selon les emménagés récents, à la dizaine)", 7170},
+				    {40, "Couverture France au rythme 2013-2022 (%, série estimée)", 112},
+				    {65, "Rythme unique : rythme actuel moins moyenne 2023-2025 des barres, Gironde", 0},
+				    {66, "Rythme unique : rythme actuel moins moyenne 2023-2025 des barres, France", 0},
+				    {67, "Rythme 2013-2022 Gironde (série estimée, à la dizaine)", 14800}})
+
+	annotation PBI_Id = 149b08218a2f56f1b0b3fcadd66e1f0a

@@ -1,0 +1,64 @@
+/// Les douze indicateurs du tableau comparé de la fiche territoire ; libellés avec millésime lus dans Correspondance.
+table Fiche_indicateurs
+	lineageTag: b43c071c-11b9-5db1-b134-ed081eb007d3
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: ae836e0a-d7a7-522d-850c-88028708f1ec
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cle
+		dataType: string
+		isHidden
+		lineageTag: 92359a38-d892-5bd6-8bf9-68dc2be21bc9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cle]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Indicateur =
+			SWITCH(Fiche_indicateurs[Cle],
+			    "population", "Population " & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "population"),
+			    "evo_population", "Évolution de la population par an (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "population_debut") & "-" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "population") & ")",
+			    "evo_menages", "Évolution des ménages par an (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "menages_debut") & "-" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "menages") & ")",
+			    "taille_menages", "Personnes par ménage (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "menages") & ")",
+			    "part_maisons", "Part des maisons dans les logements (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "logements") & ")",
+			    "part_vacants", "Part des logements vacants (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "logements") & ")",
+			    "part_rs", "Part des résidences secondaires (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "logements") & ")",
+			    "prix_maison", "Prix médian au m² d'une maison (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "prix_m2_maison") & ")",
+			    "prix_appartement", "Prix médian au m² d'un appartement (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "prix_m2_appartement") & ")",
+			    "loyer_appartement", "Loyer d'annonce au m² d'un appartement (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "loyer_m2_appartement") & ")",
+			    "niveau_vie", "Niveau de vie médian (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "niveau_vie_median") & ")",
+			    "pauvrete", "Taux de pauvreté (" & LOOKUPVALUE(Correspondance[millesime], Correspondance[fichier], "indicateurs", Correspondance[nom_stable], "taux_pauvrete") & ")")
+		dataType: string
+		lineageTag: b85248b3-eb7f-517e-877d-edc29f55ad2a
+		summarizeBy: none
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fiche_indicateurs = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Cle", STRING, {
+				    {1, "population"},
+				    {2, "evo_population"},
+				    {3, "evo_menages"},
+				    {4, "taille_menages"},
+				    {5, "part_maisons"},
+				    {6, "part_vacants"},
+				    {7, "part_rs"},
+				    {8, "prix_maison"},
+				    {9, "prix_appartement"},
+				    {10, "loyer_appartement"},
+				    {11, "niveau_vie"},
+				    {12, "pauvrete"}})
+
+	annotation PBI_Id = 600a758acbb958c58d295b0619a3f940

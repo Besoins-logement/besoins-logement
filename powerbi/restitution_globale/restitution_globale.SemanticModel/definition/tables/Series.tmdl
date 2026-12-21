@@ -1,0 +1,51 @@
+/// Séries annuelles : logements commencés et autorisés, prix au m², population, ménages.
+table Series
+	lineageTag: 494a1bf3-a32d-552a-bc4c-e556719a2c79
+
+	column id
+		dataType: string
+		isHidden
+		lineageTag: 4262586e-fa40-57a6-8af0-0e8690f3aca2
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column serie
+		dataType: string
+		lineageTag: 62bf700a-2e6c-5743-983b-a891e7ab6ea3
+		summarizeBy: none
+		sourceColumn: serie
+
+		annotation SummarizationSetBy = Automatic
+
+	column annee
+		dataType: int64
+		formatString: 0
+		lineageTag: 088ae5a0-8435-597e-a8c4-f5b2d906191b
+		summarizeBy: none
+		sourceColumn: annee
+
+		annotation SummarizationSetBy = Automatic
+
+	column valeur
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ab0db7da-4859-5f52-87a6-14639e9e1f79
+		summarizeBy: none
+		sourceColumn: valeur
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Series = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/series.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id", type text}, {"serie", type text}, {"annee", Int64.Type}, {"valeur", type number}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

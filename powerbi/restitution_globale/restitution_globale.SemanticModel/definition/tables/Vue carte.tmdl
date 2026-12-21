@@ -1,0 +1,31 @@
+/// Vue des cartes des pages Où et En synthèse : le territoire parmi ses voisins (par défaut) ou découpé.
+table 'Vue carte'
+	lineageTag: 2773708d-e9a9-564c-bb19-80b4dba4b2da
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6321b839-2209-58b7-b4a4-490ebf2716b9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vue
+		dataType: string
+		lineageTag: 44394c2f-eb0f-53da-92d1-e3da81531f04
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Vue]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Vue carte' = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Vue", STRING, {{1, "Voisins"}, {2, "Découpage"}})
+
+	annotation PBI_Id = a0104e3ccad9567185aa414358b7b2af

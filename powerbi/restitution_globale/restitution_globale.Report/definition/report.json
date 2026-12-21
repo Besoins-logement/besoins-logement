@@ -1,0 +1,885 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.4.0",
+        "report": "3.0.0",
+        "page": "2.0.0"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "theme_procivis.json",
+      "reportVersionAtImport": {
+        "visual": "2.4.0",
+        "report": "3.0.0",
+        "page": "2.0.0"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "deneb7E15AEF80B9E4D4F8E12924291ECE89A"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU10",
+          "path": "BaseThemes/CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "theme_procivis.json",
+          "path": "theme_procivis.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "logo_procivis.png",
+          "path": "logo_procivis.png",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_barres.svg",
+          "path": "v4_kpi_barres.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_briques.svg",
+          "path": "v4_kpi_briques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_calques.svg",
+          "path": "v4_kpi_calques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_carte.svg",
+          "path": "v4_kpi_carte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_cible.svg",
+          "path": "v4_kpi_cible.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_cle.svg",
+          "path": "v4_kpi_cle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_couple.svg",
+          "path": "v4_kpi_couple.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_emploi.svg",
+          "path": "v4_kpi_emploi.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_euro.svg",
+          "path": "v4_kpi_euro.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_famille.svg",
+          "path": "v4_kpi_famille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_feuille.svg",
+          "path": "v4_kpi_feuille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_fiche.svg",
+          "path": "v4_kpi_fiche.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_goutte.svg",
+          "path": "v4_kpi_goutte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_horloge.svg",
+          "path": "v4_kpi_horloge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_immeuble.svg",
+          "path": "v4_kpi_immeuble.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_info.svg",
+          "path": "v4_kpi_info.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_jauge.svg",
+          "path": "v4_kpi_jauge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_livre.svg",
+          "path": "v4_kpi_livre.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_loupe.svg",
+          "path": "v4_kpi_loupe.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_maison.svg",
+          "path": "v4_kpi_maison.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_menages.svg",
+          "path": "v4_kpi_menages.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_moins.svg",
+          "path": "v4_kpi_moins.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_mono.svg",
+          "path": "v4_kpi_mono.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_personne.svg",
+          "path": "v4_kpi_personne.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_regle.svg",
+          "path": "v4_kpi_regle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_repere.svg",
+          "path": "v4_kpi_repere.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_soleil.svg",
+          "path": "v4_kpi_soleil.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_tendance.svg",
+          "path": "v4_kpi_tendance.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_thermo.svg",
+          "path": "v4_kpi_thermo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_kpi_vague.svg",
+          "path": "v4_kpi_vague.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_legende_classes.svg",
+          "path": "v4_legende_classes.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_legende_niveau_vie.svg",
+          "path": "v4_legende_niveau_vie.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_legende_seules.svg",
+          "path": "v4_legende_seules.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_barres_blanc.svg",
+          "path": "v4_onglet_barres_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_barres_vert.svg",
+          "path": "v4_onglet_barres_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_briques_blanc.svg",
+          "path": "v4_onglet_briques_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_briques_vert.svg",
+          "path": "v4_onglet_briques_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_calques_blanc.svg",
+          "path": "v4_onglet_calques_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_calques_vert.svg",
+          "path": "v4_onglet_calques_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_carte_blanc.svg",
+          "path": "v4_onglet_carte_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_carte_vert.svg",
+          "path": "v4_onglet_carte_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_cible_blanc.svg",
+          "path": "v4_onglet_cible_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_cible_vert.svg",
+          "path": "v4_onglet_cible_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_cle_blanc.svg",
+          "path": "v4_onglet_cle_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_cle_vert.svg",
+          "path": "v4_onglet_cle_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_couple_blanc.svg",
+          "path": "v4_onglet_couple_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_couple_vert.svg",
+          "path": "v4_onglet_couple_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_emploi_blanc.svg",
+          "path": "v4_onglet_emploi_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_emploi_vert.svg",
+          "path": "v4_onglet_emploi_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_euro_blanc.svg",
+          "path": "v4_onglet_euro_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_euro_vert.svg",
+          "path": "v4_onglet_euro_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_famille_blanc.svg",
+          "path": "v4_onglet_famille_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_famille_vert.svg",
+          "path": "v4_onglet_famille_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_feuille_blanc.svg",
+          "path": "v4_onglet_feuille_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_feuille_vert.svg",
+          "path": "v4_onglet_feuille_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_fiche_blanc.svg",
+          "path": "v4_onglet_fiche_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_fiche_vert.svg",
+          "path": "v4_onglet_fiche_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_goutte_blanc.svg",
+          "path": "v4_onglet_goutte_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_goutte_vert.svg",
+          "path": "v4_onglet_goutte_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_horloge_blanc.svg",
+          "path": "v4_onglet_horloge_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_horloge_vert.svg",
+          "path": "v4_onglet_horloge_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_immeuble_blanc.svg",
+          "path": "v4_onglet_immeuble_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_immeuble_vert.svg",
+          "path": "v4_onglet_immeuble_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_info_blanc.svg",
+          "path": "v4_onglet_info_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_info_vert.svg",
+          "path": "v4_onglet_info_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_jauge_blanc.svg",
+          "path": "v4_onglet_jauge_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_jauge_vert.svg",
+          "path": "v4_onglet_jauge_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_livre_blanc.svg",
+          "path": "v4_onglet_livre_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_livre_vert.svg",
+          "path": "v4_onglet_livre_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_loupe_blanc.svg",
+          "path": "v4_onglet_loupe_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_loupe_vert.svg",
+          "path": "v4_onglet_loupe_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_maison_blanc.svg",
+          "path": "v4_onglet_maison_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_maison_vert.svg",
+          "path": "v4_onglet_maison_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_menages_blanc.svg",
+          "path": "v4_onglet_menages_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_menages_vert.svg",
+          "path": "v4_onglet_menages_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_moins_blanc.svg",
+          "path": "v4_onglet_moins_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_moins_vert.svg",
+          "path": "v4_onglet_moins_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_mono_blanc.svg",
+          "path": "v4_onglet_mono_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_mono_vert.svg",
+          "path": "v4_onglet_mono_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_personne_blanc.svg",
+          "path": "v4_onglet_personne_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_personne_vert.svg",
+          "path": "v4_onglet_personne_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_regle_blanc.svg",
+          "path": "v4_onglet_regle_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_regle_vert.svg",
+          "path": "v4_onglet_regle_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_repere_blanc.svg",
+          "path": "v4_onglet_repere_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_repere_vert.svg",
+          "path": "v4_onglet_repere_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_soleil_blanc.svg",
+          "path": "v4_onglet_soleil_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_soleil_vert.svg",
+          "path": "v4_onglet_soleil_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_tendance_blanc.svg",
+          "path": "v4_onglet_tendance_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_tendance_vert.svg",
+          "path": "v4_onglet_tendance_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_thermo_blanc.svg",
+          "path": "v4_onglet_thermo_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_thermo_vert.svg",
+          "path": "v4_onglet_thermo_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_vague_blanc.svg",
+          "path": "v4_onglet_vague_blanc.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_onglet_vague_vert.svg",
+          "path": "v4_onglet_vague_vert.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_barres.svg",
+          "path": "v4_pastille_barres.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_briques.svg",
+          "path": "v4_pastille_briques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_calques.svg",
+          "path": "v4_pastille_calques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_carte.svg",
+          "path": "v4_pastille_carte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_cible.svg",
+          "path": "v4_pastille_cible.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_cle.svg",
+          "path": "v4_pastille_cle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_couple.svg",
+          "path": "v4_pastille_couple.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_emploi.svg",
+          "path": "v4_pastille_emploi.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_euro.svg",
+          "path": "v4_pastille_euro.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_famille.svg",
+          "path": "v4_pastille_famille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_feuille.svg",
+          "path": "v4_pastille_feuille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_fiche.svg",
+          "path": "v4_pastille_fiche.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_goutte.svg",
+          "path": "v4_pastille_goutte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_horloge.svg",
+          "path": "v4_pastille_horloge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_immeuble.svg",
+          "path": "v4_pastille_immeuble.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_info.svg",
+          "path": "v4_pastille_info.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_jauge.svg",
+          "path": "v4_pastille_jauge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_livre.svg",
+          "path": "v4_pastille_livre.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_loupe.svg",
+          "path": "v4_pastille_loupe.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_maison.svg",
+          "path": "v4_pastille_maison.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_menages.svg",
+          "path": "v4_pastille_menages.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_moins.svg",
+          "path": "v4_pastille_moins.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_mono.svg",
+          "path": "v4_pastille_mono.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_personne.svg",
+          "path": "v4_pastille_personne.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_regle.svg",
+          "path": "v4_pastille_regle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_repere.svg",
+          "path": "v4_pastille_repere.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_soleil.svg",
+          "path": "v4_pastille_soleil.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_tendance.svg",
+          "path": "v4_pastille_tendance.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_thermo.svg",
+          "path": "v4_pastille_thermo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_pastille_vague.svg",
+          "path": "v4_pastille_vague.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_repere_badge.svg",
+          "path": "v4_repere_badge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_barres.svg",
+          "path": "v4_tuile_barres.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_briques.svg",
+          "path": "v4_tuile_briques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_calques.svg",
+          "path": "v4_tuile_calques.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_carte.svg",
+          "path": "v4_tuile_carte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_cible.svg",
+          "path": "v4_tuile_cible.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_cible_gris.svg",
+          "path": "v4_tuile_cible_gris.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_cle.svg",
+          "path": "v4_tuile_cle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_couple.svg",
+          "path": "v4_tuile_couple.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_emploi.svg",
+          "path": "v4_tuile_emploi.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_euro.svg",
+          "path": "v4_tuile_euro.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_famille.svg",
+          "path": "v4_tuile_famille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_feuille.svg",
+          "path": "v4_tuile_feuille.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_fiche.svg",
+          "path": "v4_tuile_fiche.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_goutte.svg",
+          "path": "v4_tuile_goutte.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_horloge.svg",
+          "path": "v4_tuile_horloge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_immeuble.svg",
+          "path": "v4_tuile_immeuble.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_info.svg",
+          "path": "v4_tuile_info.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_jauge.svg",
+          "path": "v4_tuile_jauge.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_livre.svg",
+          "path": "v4_tuile_livre.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_loupe.svg",
+          "path": "v4_tuile_loupe.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_maison.svg",
+          "path": "v4_tuile_maison.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_menages.svg",
+          "path": "v4_tuile_menages.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_moins.svg",
+          "path": "v4_tuile_moins.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_mono.svg",
+          "path": "v4_tuile_mono.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_personne.svg",
+          "path": "v4_tuile_personne.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_regle.svg",
+          "path": "v4_tuile_regle.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_repere.svg",
+          "path": "v4_tuile_repere.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_soleil.svg",
+          "path": "v4_tuile_soleil.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_tendance.svg",
+          "path": "v4_tuile_tendance.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_thermo.svg",
+          "path": "v4_tuile_thermo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v4_tuile_vague.svg",
+          "path": "v4_tuile_vague.svg",
+          "type": "Image"
+        },
+        {
+          "name": "v7_code_couleur.svg",
+          "path": "v7_code_couleur.svg",
+          "type": "Image"
+        },
+        {
+          "name": "carte_departements.json",
+          "path": "carte_departements.json",
+          "type": "ShapeMap"
+        },
+        {
+          "name": "carte_epci.json",
+          "path": "carte_epci.json",
+          "type": "ShapeMap"
+        },
+        {
+          "name": "carte_territoires.json",
+          "path": "carte_territoires.json",
+          "type": "ShapeMap"
+        },
+        {
+          "name": "carte_territoires_communes.json",
+          "path": "carte_territoires_communes.json",
+          "type": "ShapeMap"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

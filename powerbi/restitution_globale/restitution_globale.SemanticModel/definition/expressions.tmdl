@@ -1,0 +1,5 @@
+/// Adresse des fichiers du rapport sur GitHub Pages. Documentation seulement : les requêtes gardent l'adresse écrite en clair, sinon l'actualisation planifiée échoue dans le service Power BI.
+expression Adresse_base = "https://besoins-logement.github.io/besoins-logement/data/powerbi/" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: ff7919ee-07e9-57f2-93b8-11c69a9d1525
+
+	annotation PBI_ResultType = Text

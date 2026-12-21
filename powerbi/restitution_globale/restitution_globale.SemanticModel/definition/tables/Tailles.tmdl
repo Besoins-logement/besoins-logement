@@ -1,0 +1,44 @@
+/// Tailles de logement de « Quelle taille ? » (page En synthèse) et taille de ménage associée.
+table Tailles
+	lineageTag: ff82d288-89dc-5c8b-9025-867dd2713f23
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 29365fd8-e408-5f1e-a640-b41bbf836e69
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Taille
+		dataType: string
+		lineageTag: 32e960d6-a616-5a74-9c77-0138a429ec27
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Taille]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Menage
+		dataType: string
+		lineageTag: 82c1116a-cab4-5603-bf99-e539f17fcb21
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Menage]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Tailles = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Taille", STRING, "Menage", STRING, {
+				    {1, "T1-T2", "1 personne"},
+				    {2, "T2-T3", "2 personnes"},
+				    {3, "T3-T4", "3 ou 4"},
+				    {4, "T5", "5 et plus"}})
+
+	annotation PBI_Id = 61f54e30babb5167a5184cfebc94697d

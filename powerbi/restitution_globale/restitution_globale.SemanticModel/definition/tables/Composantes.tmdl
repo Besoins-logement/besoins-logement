@@ -1,0 +1,48 @@
+/// Lignes du tableau « De quoi est fait le besoin ? » (page Demain).
+table Composantes
+	lineageTag: 12a59e26-c66a-5cde-ad9c-347edbd7a127
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 0c15635e-d445-50b0-99b4-3c8a99e7fb5b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Composante
+		dataType: string
+		lineageTag: ce930a64-635c-5705-9fce-6baab227ff30
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Composante]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cle
+		dataType: string
+		isHidden
+		lineageTag: 750029f6-5077-5ab5-bc73-220f668d5c46
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cle]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Composantes = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Composante", STRING, "Cle", STRING, {
+				    {1, "Croissance des ménages", "menages"},
+				    {2, "Fluidité du parc", "fluidite"},
+				    {3, "Résidences secondaires", "residences_secondaires"},
+				    {4, "Renouvellement du parc", "renouvellement"},
+				    {5, "Résorption du mal-logement", "mal_logement"},
+				    {6, "Vacants remis sur le marché", "vacants_mobilises"},
+				    {7, "Besoin en construction", "besoin_construction"}})
+
+	annotation PBI_Id = ca88889185a35c53ac4eab1fb3bd4a08

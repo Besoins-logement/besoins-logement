@@ -28,6 +28,10 @@ Chaque indicateur est défini dans `docs/data/dictionnaire.csv` (définition, un
 
 La page de consultation (dossier `docs`, publiée par GitHub Pages) permet de choisir un thème, un niveau, des territoires et des indicateurs, puis d'exporter la sélection en Excel ou en CSV. Chaque thème complet se télécharge aussi en CSV (`docs/data/csv`) ou en Parquet. Les fichiers de `docs/data` (format Parquet) se lisent aussi avec Python, R ou DuckDB.
 
+## Rapport Power BI
+
+Le rapport « Besoins en logement en France » (restitution globale) est dans `powerbi/restitution_globale` : projet Power BI au format PBIP, à ouvrir dans Power BI Desktop, et scripts qui le génèrent. Il lit les fichiers publiés dans `docs/data/powerbi/`. Mode d'emploi : `powerbi/restitution_globale/LISEZMOI.md`.
+
 ## Comment les sources sont collectées
 
 Chaque source a son script dans `pipeline/sources/`. Le fichier `COLLECTE.md`, régénéré à chaque exécution, dit pour chaque source d'où viennent les données (page et adresse de téléchargement), quel millésime est utilisé, ce que fait le script et combien d'indicateurs il produit.

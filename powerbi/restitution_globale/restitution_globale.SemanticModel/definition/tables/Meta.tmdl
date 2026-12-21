@@ -1,0 +1,56 @@
+/// Date de mise à jour de la base et millésime de chaque source.
+table Meta
+	lineageTag: 0d6ca335-6f00-510e-bff1-d7ba76d0a1ac
+
+	column element
+		dataType: string
+		lineageTag: f0464a87-be3e-5f34-a9ae-78b5a9a99bfd
+		summarizeBy: none
+		sourceColumn: element
+
+		annotation SummarizationSetBy = Automatic
+
+	column ref
+		dataType: string
+		lineageTag: 6c7a8abd-bac8-5c4f-a9e2-cec4750e5cc5
+		summarizeBy: none
+		sourceColumn: ref
+
+		annotation SummarizationSetBy = Automatic
+
+	column producteur
+		dataType: string
+		lineageTag: e4366220-e77c-507b-ad27-397ac9859d48
+		summarizeBy: none
+		sourceColumn: producteur
+
+		annotation SummarizationSetBy = Automatic
+
+	column millesime
+		dataType: string
+		lineageTag: 406337c7-ba70-50dc-bf98-5472e35c9981
+		summarizeBy: none
+		sourceColumn: millesime
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: d mmmm yyyy
+		lineageTag: 0dca1bd0-803e-5258-bf50-4831ec16dafc
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Meta = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/meta.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"element", type text}, {"ref", type text}, {"producteur", type text}, {"millesime", type text}, {"date", type date}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

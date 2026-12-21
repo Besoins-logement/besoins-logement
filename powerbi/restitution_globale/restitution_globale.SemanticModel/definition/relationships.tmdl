@@ -1,0 +1,16 @@
+relationship 5fee990e-9866-5ccb-9405-0f1b73bd404b
+	fromColumn: Indicateurs.id
+	toColumn: Territoires.id
+
+relationship 3c2c3200-c663-545b-8b25-7e29336cca78
+	fromColumn: Besoins_periode.id
+	toColumn: Territoires.id
+
+relationship 7a4990e8-e420-5ace-81ff-13afa229b0d9
+	fromColumn: Series.id
+	toColumn: Territoires.id
+
+relationship 19825247-4dda-5a21-bb92-45a782c78d01
+	fromColumn: Repartitions.id
+	toColumn: Territoires.id
+

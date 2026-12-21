@@ -1,0 +1,45 @@
+/// Les cinq produits de « Quels produits ? » (page En synthèse), dans l'ordre du graphique.
+table Produits
+	lineageTag: e54d30bc-bcbf-5ef6-97bc-3d1ad41fa84b
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 08f3a5f0-5a96-5b0c-8a7e-481a386f9092
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Produit
+		dataType: string
+		lineageTag: f70e218e-e64e-57d8-a0dc-026927df8cd2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Produit]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Detail
+		dataType: string
+		lineageTag: 152e6f61-8d7d-57a5-8d9e-f0c55b640633
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Detail]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Produits = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Produit", STRING, "Detail", STRING, {
+				    {1, "Social", "PLAI, PLUS"},
+				    {2, "Intermédiaire", "PLS, LLI"},
+				    {3, "Accession aidée", "PSLA, BRS"},
+				    {4, "Libre", ""},
+				    {5, "Haut de gamme", ""}})
+
+	annotation PBI_Id = 12763f2e1ad75acaa5a510bede4087bb
