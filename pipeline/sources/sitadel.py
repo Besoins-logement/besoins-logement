@@ -3,16 +3,20 @@
 et construction actuelle (moyenne 2023-2025 du département, série estimée, répartie selon les communes en 2021-2023).
 La série estimée est aussi donnée année par année (sit_commences_estimes_<année>, années complètes du fichier départemental),
 avec la même clé de répartition : sa moyenne 2023-2025 redonne la construction actuelle à tous les niveaux."""
-import gzip, shutil, time, urllib.request
+import gzip, json, shutil, time, urllib.request
 from pathlib import Path
 import numpy as np, pandas as pd
 import geo
 
-DIDO = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{}/csv?millesime=2026-10&withColumnName=true&withColumnDescription=false&withColumnUnit=false&ANNEE=gte:2012'
+# le SDES retire l'ancien millésime à chaque mise à jour (millésime 2026-10 retiré le 21 décembre 2026) : on lit le dernier publié
+META = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{}'
+MILLESIME_DEFAUT = '2026-11'
+DIDO = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{}/csv?millesime={}&withColumnName=true&withColumnDescription=false&withColumnUnit=false&ANNEE=gte:2012'
 COMM_ID, DEP_ID = '9c90a880-4ba0-49b4-b99d-d7dd6c810dd0', 'd264957b-c6d2-4efa-bf5e-6a8da836550a'
 SOURCE = {'ref': 'B1-02', 'nom': 'Sit@del2 - logements autorisés et commencés (séries annuelles communales en date réelle ; séries mensuelles départementales estimées)',
           'producteur': 'SDES', 'url': 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datasets/6513ee3a3b05e5cd969c270f',
-          'telechargement': DIDO.format(COMM_ID), 'millesime': 'Millésime 2026-10', 'licence': 'Licence ouverte 2.0'}
+          'telechargement': DIDO.format(COMM_ID, '<dernier millésime>'), 'millesime': 'Dernier millésime DiDo (2026-11 au 21 décembre 2026)',
+          'licence': 'Licence ouverte 2.0'}
 TYPES = {'Individuel pur': 'indiv_pur', 'Individuel groupe': 'indiv_groupe', 'Collectif': 'collectif', 'Residence': 'residence'}
 
 def _get(url, dst, gz=False):
@@ -29,10 +33,21 @@ def _get(url, dst, gz=False):
             time.sleep(10 * (k + 1))
     raise RuntimeError(f'téléchargement impossible : {url}')
 
+def millesime(rid):
+    """Dernier millésime publié du fichier DiDo ; à défaut (API indisponible), MILLESIME_DEFAUT."""
+    for k in range(3):
+        try:
+            with urllib.request.urlopen(META.format(rid), timeout=60) as r:
+                return json.load(r)['millesime']
+        except Exception:
+            time.sleep(5 * (k + 1))
+    return MILLESIME_DEFAUT
+
 def charger(cache):
     c = Path(cache) / 'sitadel'
-    fc = _get(DIDO.format(COMM_ID), c / 'sitadel_communes_annuel_2012_2025.csv.gz', gz=True)
-    fd = _get(DIDO.format(DEP_ID), c / 'sitadel_dep_mensuel_estime.csv')
+    mc, md = millesime(COMM_ID), millesime(DEP_ID)
+    fc = _get(DIDO.format(COMM_ID, mc), c / f'sitadel_communes_annuel_{mc}.csv.gz', gz=True)
+    fd = _get(DIDO.format(DEP_ID, md), c / f'sitadel_dep_mensuel_estime_{md}.csv')
     s = pd.read_csv(fc, sep=';', dtype={'COMM': str, 'ANNEE': int})
     s['CODGEO'] = geo.vers_cog2026(s.COMM).values
     s = s.dropna(subset=['CODGEO'])
