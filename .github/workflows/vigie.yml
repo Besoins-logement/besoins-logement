@@ -1,0 +1,43 @@
+name: Vigie de la mise à jour
+
+# Le 10 de chaque mois : si la dernière mise à jour réussie de la base date de plus de 40 jours,
+# un ticket (onglet Issues) est ouvert. Il rattrape le cas où aucun des trois essais du mois n'a tourné.
+
+on:
+  schedule:
+    - cron: "23 6 10 * *"
+  workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  issues: write
+  actions: read
+
+jobs:
+  vigie:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Date de la dernière mise à jour réussie
+        run: |
+          derniere=$(gh api -X GET "repos/${{ github.repository }}/actions/workflows/mise-a-jour.yml/runs" \
+                       -f branch=main -f status=success -f per_page=1 --jq '.workflow_runs[0].updated_at // empty')
+          if [ -z "$derniere" ]; then
+            age=999; texte="aucune mise à jour réussie trouvée"
+          else
+            age=$(( ( $(date -u +%s) - $(date -u -d "$derniere" +%s) ) / 86400 ))
+            texte="dernière mise à jour réussie le $(date -u -d "$derniere" +%d/%m/%Y), il y a $age jours"
+          fi
+          echo "Vigie : $texte." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$age" -le 40 ]; then exit 0; fi
+          titre="La base n'a pas été mise à jour depuis plus de 40 jours"
+          corps=$(printf '%s\n\n%s\n\n%s\n' \
+            "Vigie du $(date -u +%d/%m/%Y) : $texte." \
+            "Le site et le rapport gardent la dernière version publiée, qui reste juste, mais elle vieillit." \
+            "Demandez à Claude : la base n'est plus mise à jour, que faut-il faire ?")
+          num=$(gh issue list --repo "${{ github.repository }}" --state open --search "\"$titre\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "${{ github.repository }}" --body "$corps"
+          else
+            gh issue create --repo "${{ github.repository }}" --title "$titre" --body "$corps"
+          fi

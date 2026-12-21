@@ -32,13 +32,19 @@ La page de consultation (dossier `docs`, publiée par GitHub Pages) permet de ch
 
 Le rapport « Besoins en logement en France » (restitution globale) est dans `powerbi/restitution_globale` : projet Power BI au format PBIP, à ouvrir dans Power BI Desktop, et scripts qui le génèrent. Il lit les fichiers publiés dans `docs/data/powerbi/`. Mode d'emploi : `powerbi/restitution_globale/LISEZMOI.md`.
 
+## Documentation
+
+- [Guide du projet (PDF)](documentation/Guide_projet_besoins_logement.pdf) : le projet expliqué pour les personnes qui le reprennent.
+- `CLAUDE.md` : les consignes techniques que Claude lit avant de travailler.
+- `.claude/skills/besoins-logement/` : la compétence Claude du projet (règles de conduite et demandes courantes).
+
 ## Comment les sources sont collectées
 
 Chaque source a son script dans `pipeline/sources/`. Le fichier `COLLECTE.md`, régénéré à chaque exécution, dit pour chaque source d'où viennent les données (page et adresse de téléchargement), quel millésime est utilisé, ce que fait le script et combien d'indicateurs il produit.
 
 ## Mise à jour
 
-Un robot (GitHub Actions) relance tous les scripts le 3 de chaque mois et reconstruit la base. Il ne publie la nouvelle version que si toutes les sources ont réussi et qu'aucun indicateur déjà publié n'a disparu ; sinon la base en ligne ne change pas et l'exécution apparaît en échec dans l'onglet Actions, avec le détail par source. Le compte rendu de la dernière exécution est dans `docs/data/derniere_execution.json`.
+Un robot (GitHub Actions) relance tous les scripts le 3 de chaque mois (avec un nouvel essai le 4 et le 5 si GitHub a retardé ou manqué le premier) et reconstruit la base. Il ne publie la nouvelle version que si toutes les sources ont réussi et qu'aucun indicateur déjà publié n'a disparu ; sinon la base en ligne ne change pas et l'exécution apparaît en échec dans l'onglet Actions, avec le détail par source. Le compte rendu de la dernière exécution est dans `docs/data/derniere_execution.json`. En cas d'échec, le robot ouvre un ticket dans l'onglet Issues, que les personnes qui suivent le dépôt reçoivent par courriel ; une vigie vérifie le 10 de chaque mois que la base a été mise à jour depuis moins de 40 jours.
 
 Limite actuelle : la plupart des scripts visent une édition précise de leur source (indiquée dans `COLLECTE.md`). Une nouvelle édition (nouveau recensement, nouveau fichier LOVAC, nouvel inventaire SRU...) demande d'adapter le script.
 
