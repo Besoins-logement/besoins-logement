@@ -516,6 +516,7 @@ vk = ['VAR _niv = SELECTEDVALUE(Territoires[niveau])', 'VAR _b = [Besoin]', 'VAR
       'VAR _cmp = SWITCH(_niv, "France", _fc, "Région", "France " & ' + pct('_cf') + ', '
       'IF(LEN(_np) > 22, LEFT(_np, 21) & "…", _np) & " " & ' + pct('_cp') + ' & " · France " & ' + pct('_cf') + ')',
       'VAR _fa = IF([Facteur besoin] = 10, "en 10 ans", "par an")']
+ROUGE_MANQUE = '#C8102E'   # logements manquants de la page En synthèse en rouge profond (demande du 21 décembre 2026) ; ailleurs, « non couvert » reste rose
 lw = W / 4
 kp = ''
 for i in range(1, 4):
@@ -523,17 +524,17 @@ for i in range(1, 4):
 cols = [("⟦" + fr10('_b') + "⟧", 'logements à construire ⟦_fa⟧', '⟦_fb⟧', GRIS, 33),
         ("⟦" + fr10('_c') + "⟧", 'mises en chantier estimées ⟦_fa⟧', 'moyenne 2023-2025 (SDES)', GRIS, 33),
         ("⟦" + pct('_cv') + "⟧", 'du besoin couvert', '⟦_cmp⟧', GRIS, 33),
-        ("⟦" + fr10('_m') + "⟧", '⟦IF(_m > 0, "logements manquants " & _fa, "logement manquant : besoin couvert")⟧', '', NON_COUVERT, 40)]
+        ("⟦" + fr10('_m') + "⟧", '⟦IF(_m > 0, "logements manquants " & _fa, "logement manquant : besoin couvert")⟧', '', ROUGE_MANQUE, 40)]
 for i, (val, lib, sous, coul, t) in enumerate(cols):
     x = i * lw + 28
-    c = f"⟦IF(_m > 0, \"{NON_COUVERT}\", \"{GRIS}\")⟧" if i == 3 else coul
+    c = f"⟦IF(_m > 0, \"{ROUGE_MANQUE}\", \"{GRIS}\")⟧" if i == 3 else coul
     kp += (f"<text x='{x:.0f}' y='{48 if t < 40 else 52}' font-size='{t}' font-weight='700' fill='{c}'>{val}</text>"
            + (f"<circle cx='⟦{n(f'{x:.0f} + LEN({pct(chr(95) + chr(99) + chr(118))}) * 19 + 16')}⟧' cy='36' r='9' fill='⟦_kc⟧'/>" if i == 2 else '')
-           + texte(x, 74, lib, 14, i == 3, GRIS if i != 3 else f"⟦IF(_m > 0, \"{NON_COUVERT}\", \"{GRIS}\")⟧")
+           + texte(x, 74, lib, 14, i == 3, GRIS if i != 3 else f"⟦IF(_m > 0, \"{ROUGE_MANQUE}\", \"{GRIS}\")⟧")
            + (texte(x, 94, sous, 12, False, GRIS_TXT) if sous else ''))
 m(D_IMG, 'Image chiffres clés', uri('\n'.join(vk), S(ouvre(W, H) + kp + '</svg>'), 'NOT ISBLANK(_b)'), None,
   "Bande des chiffres clés de la page En synthèse : besoin (fourchette des scénarios), rythme actuel, couverture (pastille de la "
-  "classe ; parent et France), logements manquants en rose, un cran plus grand.")
+  "classe ; parent et France), logements manquants en rouge profond, un cran plus grand.")
 
 # ================================================================== V1. jauges de la page Aujourd'hui : couleur de la classe
 W, H = V.TAILLES['jauges']
