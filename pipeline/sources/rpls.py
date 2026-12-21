@@ -1,5 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Parc locatif social par commune (RPLS, SDES) : nombre de logements des bailleurs sociaux, mises en service récentes, type, taille, financement et étiquette énergie."""
+"""Parc locatif social par commune (RPLS, SDES) : nombre de logements des bailleurs sociaux, mises en service récentes, type, taille, financement et étiquette énergie.
+
+Mises en service sur trois ans : les logements mis en service une année N sont comptés dans le répertoire au 1er janvier N+1
+(année de première mise en location = N), comme dans les publications du SDES. L'année 2024 vient du RPLS au 1er janvier 2025
+(fichiers par département) ; 2022 et 2023 viennent des RPLS au 1er janvier 2023 et 2024 (un fichier national par année,
+filtré sur l'année de première mise en location). La moyenne annuelle 2022-2024 est additive (somme des communes)."""
 import time, urllib.request
 from pathlib import Path
 import pandas as pd
@@ -11,13 +16,19 @@ RID = 'f3c2f2cb-8fb1-40fd-8733-964247744c9a'
 COLONNES = 'DEPCOM,TYPECONST_CODE,NBPIECE,FINAN_CODE,LOCAT,DPEENERGIE'
 URL = ('https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/' + RID +
        '/csv?millesime={m}&withColumnName=true&withColumnDescription=false&withColumnUnit=false&columns={c}&DEP_CODE=eq:{d}')
+# Mises en service des années précédentes : année de mise en service -> millésime du RPLS au 1er janvier suivant. Dans ces
+# millésimes, la commune s'appelle DEPCOM_CODE (DEPCOM depuis 2025).
+MES_ANCIENNES = {'2022': '2023-01', '2023': '2024-01'}
+URL_MES = ('https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/' + RID +
+           '/csv?millesime={m}&withColumnName=true&withColumnDescription=false&withColumnUnit=false&columns=DEPCOM_CODE,LOCAT&LOCAT=eq:{a}')
 
 SOURCE = {'ref': 'B2-rpls',
           'nom': 'Répertoire des logements locatifs des bailleurs sociaux (RPLS), données détaillées au logement agrégées à la commune',
           'producteur': 'SDES (ministère chargé du logement)',
           'url': 'https://www.data.gouv.fr/datasets/donnees-detaillees-au-logement-du-repertoire-des-logements-locatifs-des-bailleurs-sociaux-rpls',
-          'telechargement': URL.format(m=MILLESIME, c=COLONNES, d='<departement>'),
-          'millesime': 'RPLS au 1er janvier 2025',
+          'telechargement': URL.format(m=MILLESIME, c=COLONNES, d='<departement>') + ' ; mises en service 2022 et 2023 : '
+                            + URL_MES.format(m='<2023-01 ou 2024-01>', a='<2022 ou 2023>'),
+          'millesime': 'RPLS au 1er janvier 2025 ; mises en service 2022 et 2023 : RPLS au 1er janvier 2023 et 2024',
           'licence': 'Licence ouverte 2.0'}
 
 # Regroupement des codes de financement initial (FINAN_CODE) du RPLS
@@ -56,6 +67,28 @@ def telecharger(cache: Path):
     return [d / f'rpls_{dep}.csv' for dep in deps]
 
 
+def mises_en_service(cache: Path, annee: str) -> pd.Series:
+    """Logements mis en service l'année donnée, par commune 2026 : RPLS au 1er janvier suivant, logements dont l'année de
+    première mise en location est cette année (un fichier national filtré, téléchargé une seule fois)."""
+    m = MES_ANCIENNES[annee]
+    d = cache / 'rpls' / 'mises_en_service'
+    d.mkdir(parents=True, exist_ok=True)
+    p = d / f'rpls_{m}_locat_{annee}.csv'
+    if not p.exists():
+        _get(URL_MES.format(m=m, a=annee), p)
+    x = pd.read_csv(p, sep=';', dtype=str)
+    com = 'DEPCOM_CODE' if 'DEPCOM_CODE' in x.columns else 'DEPCOM'
+    if com not in x.columns or 'LOCAT' not in x.columns or len(x) < 10000:
+        raise ValueError(f'RPLS {m} : fichier des mises en service {annee} inattendu ({list(x.columns)}, {len(x)} lignes)')
+    if (x.LOCAT.str[:4] != annee).any():
+        raise ValueError(f'RPLS {m} : années de première mise en location autres que {annee} dans le fichier filtré')
+    x['CODGEO'] = geo.vers_cog2026(x[com]).values
+    perdus = x.CODGEO.isna().sum()
+    if perdus > 0.001 * len(x):
+        raise ValueError(f'RPLS {m} : {perdus} logements sans commune 2026')
+    return x.dropna(subset=['CODGEO']).groupby('CODGEO').size()
+
+
 def charger(cache: Path) -> list:
     fichiers = telecharger(cache)
     lg = pd.concat([pd.read_csv(f, sep=';', dtype=str) for f in fichiers], ignore_index=True)
@@ -86,8 +119,13 @@ def charger(cache: Path) -> list:
     # communes sans logement social : 0 (le répertoire est exhaustif)
     ref = geo.referentiel()[['CODGEO']]
     df = ref.merge(df, on='CODGEO', how='left')
+    for a in MES_ANCIENNES:
+        df[f'{p}mises_service_en_{a}'] = df.CODGEO.map(mises_en_service(cache, a))
     cols = [c for c in df.columns if c != 'CODGEO']
     df[cols] = df[cols].fillna(0).astype('int64')
+    ans_mes = sorted(MES_ANCIENNES) + [an_prec]
+    moy = f'{p}mises_service_moy_{ans_mes[0]}_{ans_mes[-1]}'
+    df[moy] = (df[[f'{p}mises_service_en_{a}' for a in MES_ANCIENNES]].sum(axis=1) + df[f'{p}mises_service_{AN}']) / len(ans_mes)
     df[f'{p}part_mises_service_{AN}'] = df[f'{p}mises_service_{AN}'] / df[f'{p}logements_{AN}'].where(df[f'{p}logements_{AN}'] > 0) * 100
     df[f'{p}part_dpe_fg_{AN}'] = df[f'{p}dpe_fg_{AN}'] / df[f'{p}dpe_connu_{AN}'].where(df[f'{p}dpe_connu_{AN}'] > 0) * 100
 
@@ -110,6 +148,20 @@ def charger(cache: Path) -> list:
             f'Nombre de logements du parc social {dat} dont la première mise en location date de {an_prec} (constructions neuves et acquisitions mises en location pour la première fois).'),
         ind(f'{p}part_mises_service_{AN}', f'Part des logements sociaux mis en service en {an_prec}', f'Logements mis en service en {an_prec} rapportés au parc social {dat}.',
             unite='%', agr='ratio', num=f'{p}mises_service_{AN}', den=f'{p}logements_{AN}', facteur=100),
+    ]
+    for a, m in MES_ANCIENNES.items():
+        suiv = str(int(a) + 1)
+        inds.append(ind(f'{p}mises_service_en_{a}', f'Logements sociaux mis en service en {a}',
+                        f'Nombre de logements du parc social au 1er janvier {suiv} dont la première mise en location date de {a} '
+                        f'(constructions neuves et acquisitions mises en location pour la première fois), RPLS au 1er janvier {suiv}. '
+                        'Communes sans mise en service : 0.', annee=a))
+    inds += [
+        ind(moy, f'Logements sociaux mis en service par an, moyenne {ans_mes[0]}-{ans_mes[-1]}',
+            f'Moyenne annuelle des logements sociaux mis en service de {ans_mes[0]} à {ans_mes[-1]} : somme des mises en service '
+            f'de chaque année divisée par {len(ans_mes)}. Les mises en service d\'une année N sont comptées dans le RPLS au '
+            '1er janvier N+1 (logements dont la première mise en location date de N) : RPLS au 1er janvier 2023, 2024 et 2025. '
+            'Valeur décimale à la commune ; additive (la somme des communes donne la moyenne du territoire).',
+            unite='logements par an', annee=f'{ans_mes[0]}-{ans_mes[-1]}'),
         ind(f'{p}collectifs_{AN}', f'Logements sociaux en immeuble collectif {dat}', 'Nombre de logements du parc social situés dans un immeuble collectif.'),
         ind(f'{p}individuels_{AN}', f'Logements sociaux individuels {dat}', 'Nombre de logements du parc social de type maison individuelle.'),
         ind(f'{p}etudiants_{AN}', f'Logements sociaux étudiants {dat}', 'Nombre de logements du parc social classés en logement étudiant.'),

@@ -1,9 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Zonage ABC des communes (tension du marché du logement), en texte et en colonnes 0/1 par zone."""
+"""Zonage ABC des communes (tension du marché du logement), en texte et en colonnes 0/1 par zone, et nombre de logements
+des communes de chaque zone (logements du recensement 2023, lus dans le jeu Insee Melodi DS_RP_LOGEMENT_PRINC, le même que
+le module rp_logement) : additionnés sur un territoire, ils donnent la zone où se trouve la majorité de son parc."""
 import shutil, time, urllib.request
 from pathlib import Path
 import pandas as pd
 import geo
+from sources import _melodi_commun as mc
+
+LOG_DS, LOG_AN = 'DS_RP_LOGEMENT_PRINC', '2023'     # logements du recensement (toutes catégories, colonne log_2023 de la base)
 
 SOURCE = {'ref': 'P2-029',
           'nom': 'Liste des communes selon le zonage ABC',
@@ -53,6 +58,15 @@ def charger(cache: Path) -> list:
     df = brut.sort_values('rang').drop_duplicates('CODGEO')[['CODGEO', 'zone']].rename(columns={'zone': 'abc_zone_2026'})
     for _, lib, col in ZONES:
         df[col] = (df.abc_zone_2026 == lib).astype('int64')
+    # Logements (recensement 2023) des communes de chaque zone : additionnés sur un territoire, ils donnent la répartition
+    # de son parc entre les zones (zone majoritaire du parc). Commune sans zone ou sans recensement (Mayotte) : vide.
+    log = mc.somme_cellules(LOG_DS, cache, {'RP_MEASURE': ['DWELLINGS']}, annee=LOG_AN)
+    if log is None:
+        raise RuntimeError(f'{LOG_DS} : fichier Melodi non disponible (téléchargement en cours par un autre processus ?)')
+    nb = df.CODGEO.map(log)
+    for _, lib, col in ZONES:
+        df[col.replace('abc_', 'abc_logements_')] = nb * df[col]
+    mc.lire.cache_clear()          # libère la mémoire avant les modules suivants
     df = df.sort_values('CODGEO').reset_index(drop=True)
 
     texte_zone = ("Le zonage ABC classe les communes selon la tension du marché du logement, de la plus tendue "
@@ -66,5 +80,15 @@ def charger(cache: Path) -> list:
         inds.append({'col': col, 'libelle': f'Commune en zone {lib} du zonage ABC (2026)', 'unite': 'communes',
                      'definition': (f"Vaut 1 si la commune est classée en zone {lib} du zonage ABC, 0 sinon. "
                                     f"Additionnée sur un territoire, donne le nombre de communes en zone {lib}. ") + texte_zone,
+                     'agregation': 'somme', 'annee': '2026'})
+    for _, lib, col in ZONES:
+        inds.append({'col': col.replace('abc_', 'abc_logements_'), 'libelle': f'Logements des communes en zone {lib} du zonage ABC (2026)',
+                     'unite': 'logements',
+                     'definition': (f"Nombre de logements (résidences principales, résidences secondaires, logements occasionnels et "
+                                    f"logements vacants, recensement de la population {LOG_AN}) des communes classées en zone {lib} ; "
+                                    "0 pour une commune d'une autre zone. Additionné sur un territoire, donne le nombre de ses "
+                                    f"logements situés en zone {lib}, et avec les autres zones la zone où se trouve la majorité de son "
+                                    "parc. Vide pour Mayotte (pas de recensement). Logements : Insee, recensement de la population "
+                                    f"{LOG_AN}, logements, principaux indicateurs (dossier complet, jeu {LOG_DS}). ") + texte_zone,
                      'agregation': 'somme', 'annee': '2026'})
     return [{'theme': 'territoire', 'data': df, 'indicateurs': inds}]

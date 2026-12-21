@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """Construction neuve (Sitadel, SDES) : logements autorisés et commencés par commune et par année, par type,
-et construction actuelle (moyenne 2023-2025 du département, série estimée, répartie selon les communes en 2021-2023)."""
+et construction actuelle (moyenne 2023-2025 du département, série estimée, répartie selon les communes en 2021-2023).
+La série estimée est aussi donnée année par année (sit_commences_estimes_<année>, années complètes du fichier départemental),
+avec la même clé de répartition : sa moyenne 2023-2025 redonne la construction actuelle à tous les niveaux."""
 import gzip, shutil, time, urllib.request
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -77,4 +79,23 @@ def charger(cache):
     inds += [{'col': 'sit_commences_moy_2021_2023', 'libelle': 'Logements commencés par an, moyenne 2021-2023', 'unite': 'logements par an', 'definition': 'Moyenne annuelle des mises en chantier 2021-2023, données communales brutes.', 'agregation': 'somme', 'annee': '2021-2023'},
              {'col': 'sit_construction_actuelle', 'libelle': 'Construction actuelle (mises en chantier par an, 2023-2025)', 'unite': 'logements par an',
               'definition': "Moyenne 2023-2025 des mises en chantier du département (série estimée du SDES), répartie entre les communes selon leurs mises en chantier 2021-2023. Mayotte : données communales 2021-2023.", 'agregation': 'somme', 'annee': '2023-2025'}]
+    # Série estimée année par année (rythme actuel, même source et même clé de répartition que la construction actuelle) :
+    # années complètes du fichier départemental (12 mois pour chaque département). Le fichier n'a pas Mayotte : vide, jamais 0,
+    # et la France est donc la France sans Mayotte, comme la construction actuelle du besoin.
+    mois = d.groupby(['ANNEE', 'DEPARTEMENT_CODE']).MOIS.nunique().groupby(level=0).min()
+    completes = [int(a) for a in mois.index if mois[a] == 12 and int(a) >= 2012]
+    if not completes or completes != list(range(completes[0], completes[-1] + 1)) or not {2023, 2024, 2025} <= set(completes):
+        raise ValueError(f'Sitadel, série départementale estimée : années complètes inattendues {completes}')
+    part = w / sw.where(sw > 0)                     # part de la commune dans les mises en chantier 2021-2023 du département
+    est_an = d.groupby(['ANNEE', 'DEPARTEMENT_CODE']).LOG_COM.sum(min_count=1)
+    for a in completes:
+        out[f'sit_commences_estimes_{a}'] = part * dep.map(est_an.loc[a])
+        inds.append({'col': f'sit_commences_estimes_{a}', 'libelle': f'Logements commencés en {a}, série estimée du SDES', 'unite': 'logements',
+                     'definition': (f"Mises en chantier de l'année {a} du département dans la série mensuelle estimée du SDES (somme des douze mois), "
+                                    "répartie entre les communes selon leurs mises en chantier 2021-2023, comme la construction actuelle. "
+                                    "Au département, c'est la valeur estimée du SDES ; aux niveaux plus larges, la somme des départements. "
+                                    "Les mises en chantier 2023-2025 de cette série donnent en moyenne la construction actuelle. Mayotte n'est pas "
+                                    "dans la série estimée : vide, et la France est la France sans Mayotte. Source : SDES, Sitadel, séries "
+                                    "mensuelles départementales estimées."),
+                     'agregation': 'somme', 'annee': str(a)})
     return [{'theme': 'construction', 'data': out, 'indicateurs': inds}]
