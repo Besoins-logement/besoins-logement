@@ -1,0 +1,1516 @@
+niveau,code,dep,nom_source,departement_source,appariement,periode,donnees_du,demandes_debut,nouvelles_demandes,attributions,demandes_fin
+FRANCE,FR,,France,,,janvier 2025 - décembre 2025,27/03/26,2776751.0,1382210.0,398716.0,2889536.0
+DEP,67,67,Bas-Rhin,Bas-Rhin,,janvier 2025 - décembre 2025,27/03/26,38228.0,18700.0,5258.0,39429.0
+EPCI,200067874,67,CA de Haguenau,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,2098.0,1343.0,357.0,2228.0
+EPCI,200067783,67,CC de Hanau-La Petite Pierre,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,100.0,85.0,17.0,115.0
+EPCI,246700843,67,CC de la Basse-Zorn,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,147.0,62.0,24.0,124.0
+EPCI,200067841,67,CC de l'Alsace Bossue,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,69.0,45.0,6.0,61.0
+EPCI,200068864,67,CC de la Mossig et du Vignoble,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,208.0,127.0,42.0,194.0
+EPCI,200041283,67,CC de la Plaine du Rhin,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,93.0,64.0,14.0,96.0
+EPCI,246701064,67,CC de la Région de Molsheim-Mutzig,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,746.0,490.0,129.0,765.0
+EPCI,246700306,67,CC de la Vallée de la Bruche,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,125.0,113.0,23.0,143.0
+EPCI,246700777,67,CC de la Vallée de Villé,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,55.0,33.0,8.0,48.0
+EPCI,200040178,67,CC de l'Outre-Forêt,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,71.0,36.0,14.0,54.0
+EPCI,246700967,67,CC de Sélestat,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,864.0,522.0,116.0,895.0
+EPCI,246700744,67,CC des Portes de Rosheim,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,120.0,115.0,16.0,161.0
+EPCI,200067924,67,CC du Canton d'Erstein,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,507.0,329.0,62.0,546.0
+EPCI,200034635,67,CC du Kochersberg,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,132.0,110.0,28.0,166.0
+EPCI,200034270,67,CC du Pays de Barr,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,218.0,138.0,50.0,194.0
+EPCI,246700959,67,CC du Pays de la Zorn,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,119.0,79.0,26.0,120.0
+EPCI,246701098,67,CC du Pays de Niederbronn-les-Bains,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,170.0,140.0,43.0,191.0
+EPCI,246701080,67,CC du Pays de Sainte-Odile,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,465.0,222.0,55.0,427.0
+EPCI,200068112,67,CC du Pays de Saverne,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,482.0,310.0,99.0,480.0
+EPCI,246700926,67,CC du Pays de Wissembourg,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,194.0,178.0,92.0,205.0
+EPCI,200041325,67,CC du Pays Rhénan,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,337.0,212.0,70.0,326.0
+EPCI,200030526,67,CC du Ried de Marckolsheim,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,158.0,109.0,28.0,145.0
+EPCI,200013050,67,CC Sauer-Pechelbronn,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,43.0,30.0,8.0,44.0
+EPCI,246700488,67,Eurométropole de Strasbourg,Bas-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,30706.0,13808.0,3931.0,31701.0
+EPCI,,67,Autres,Bas-Rhin,,janvier 2025 - décembre 2025,27/03/26,1.0,,,
+DEP,68,68,Haut-Rhin,Haut-Rhin,,janvier 2025 - décembre 2025,27/03/26,18328.0,13809.0,4505.0,18899.0
+EPCI,246800726,68,CA Colmar Agglomération,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,4232.0,3081.0,1037.0,4350.0
+EPCI,200066009,68,CA Mulhouse Alsace Agglomération,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,9314.0,6815.0,2137.0,9598.0
+EPCI,200066058,68,CA Saint-Louis Agglomération,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,1939.0,1353.0,431.0,1977.0
+EPCI,200066025,68,CC Alsace Rhin Brisach,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,299.0,248.0,67.0,312.0
+EPCI,246800569,68,CC de la Région de Guebwiller,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,670.0,554.0,226.0,666.0
+EPCI,246800551,68,CC de la Vallée de Kaysersberg,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,109.0,95.0,31.0,104.0
+EPCI,246800676,68,CC de la Vallée de la Doller et du Soultzbach,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,94.0,63.0,28.0,73.0
+EPCI,246800585,68,CC de la Vallée de Munster,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,116.0,114.0,38.0,134.0
+EPCI,246800205,68,CC de la Vallée de Saint-Amarin,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,41.0,47.0,28.0,36.0
+EPCI,200036465,68,CC de Thann-Cernay,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,612.0,542.0,217.0,618.0
+EPCI,246800445,68,CC du Centre du Haut-Rhin,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,205.0,226.0,54.0,267.0
+EPCI,246800577,68,CC du Pays de Ribeauvillé,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,177.0,184.0,38.0,222.0
+EPCI,246800494,68,"CC du Pays de Rouffach, Vignobles et Châteaux",Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,80.0,59.0,21.0,81.0
+EPCI,246800395,68,CC du Val d'Argent,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,74.0,110.0,43.0,106.0
+EPCI,200066033,68,CC Sud Alsace Largue,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,68.0,69.0,24.0,66.0
+EPCI,200066041,68,CC Sundgau,Haut-Rhin,exact,janvier 2025 - décembre 2025,27/03/26,296.0,249.0,85.0,287.0
+EPCI,,68,Autres,Haut-Rhin,,janvier 2025 - décembre 2025,27/03/26,2.0,,,2.0
+DEP,24,24,Dordogne,Dordogne,,janvier 2025 - décembre 2025,27/03/26,8173.0,5429.0,1546.0,7854.0
+EPCI,200070647,24,CA Bergeracoise,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,1974.0,1099.0,262.0,1745.0
+EPCI,200040392,24,CA Le Grand Périgueux,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,3340.0,2285.0,720.0,3319.0
+EPCI,200041440,24,CC de Domme- Villefranche du Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,70.0,47.0,13.0,63.0
+EPCI,200041168,24,CC de la Vallée de l'Homme,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,173.0,118.0,29.0,172.0
+EPCI,200034197,24,CC de Montaigne Montravel et Gurson,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,64.0,36.0,11.0,60.0
+EPCI,200040889,24,CC de Portes Sud Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,30.0,31.0,8.0,34.0
+EPCI,200034833,24,CC des Bastides Dordogne-Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,129.0,104.0,34.0,138.0
+EPCI,200041572,24,CC Dronne et Belle,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,73.0,59.0,13.0,67.0
+EPCI,200040830,24,CC du Pays de Fénelon,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,75.0,83.0,26.0,93.0
+EPCI,242400935,24,CC du Pays de Saint Aulaye,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,66.0,34.0,6.0,65.0
+EPCI,243301371,24,CC du Pays Foyen,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,49.0,22.0,3.0,41.0
+EPCI,200071819,24,CC du Périgord Nontronnais,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,126.0,113.0,27.0,123.0
+EPCI,200040400,24,CC du Périgord Ribéracois,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,214.0,138.0,42.0,194.0
+EPCI,200040384,24,CC Isle Double Landais,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,253.0,196.0,52.0,276.0
+EPCI,200069094,24,CC Isle et Crempse en Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,157.0,128.0,19.0,177.0
+EPCI,242401024,24,CC Isle-Loue-Auvézère en Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,103.0,57.0,14.0,78.0
+EPCI,200040095,24,CC Isle Vern Salembre en Périgord,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,281.0,190.0,69.0,273.0
+EPCI,242400752,24,CC Périgord-Limousin,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,164.0,81.0,32.0,109.0
+EPCI,200027217,24,CC Sarlat-Périgord Noir,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,383.0,242.0,75.0,361.0
+EPCI,200041150,24,CC Terrassonnais Haut Périgord Noir,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,328.0,289.0,73.0,352.0
+EPCI,200041051,24,CC Vallée de la Dordogne et Forêt Bessède,Dordogne,exact,janvier 2025 - décembre 2025,27/03/26,121.0,77.0,18.0,114.0
+EPCI,,24,Autres,Dordogne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,33,33,Gironde,Gironde,,janvier 2025 - décembre 2025,27/03/26,71377.0,35256.0,9505.0,74174.0
+EPCI,243300316,33,Bordeaux Métropole,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,51725.0,24720.0,6973.0,53293.0
+EPCI,243300563,33,CA Bassin d'Arcachon Sud (COBAS),Gironde,exact,janvier 2025 - décembre 2025,27/03/26,3307.0,1539.0,418.0,3443.0
+EPCI,243301504,33,CA du Bassin d'Arcachon Nord (COBAN),Gironde,exact,janvier 2025 - décembre 2025,27/03/26,2417.0,1231.0,348.0,2604.0
+EPCI,200070092,33,CA du Libournais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,2829.0,1504.0,407.0,2886.0
+EPCI,243301454,33,CC Castillon/Pujols,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,199.0,147.0,43.0,229.0
+EPCI,200069581,33,CC Convergence Garonne,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,412.0,228.0,30.0,462.0
+EPCI,200023794,33,CC de Blaye,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,419.0,589.0,31.0,807.0
+EPCI,243300811,33,CC de l'Estuaire,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,189.0,128.0,17.0,213.0
+EPCI,243301264,33,CC de Montesquieu,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,902.0,499.0,85.0,1001.0
+EPCI,243301439,33,CC des Portes de l'Entre-Deux-Mers,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,238.0,144.0,28.0,270.0
+EPCI,200043982,33,CC du Bazadais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,207.0,126.0,19.0,229.0
+EPCI,243301215,33,CC du Créonnais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,384.0,176.0,25.0,402.0
+EPCI,243301397,33,CC du Fronsadais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,100.0,45.0,6.0,104.0
+EPCI,243301223,33,CC du Grand Cubzaguais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,1025.0,503.0,97.0,1039.0
+EPCI,200035533,33,CC du Grand Saint Emilionnais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,89.0,43.0,14.0,85.0
+EPCI,243301371,33,CC du Pays Foyen,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,269.0,181.0,43.0,283.0
+EPCI,200044394,33,CC du Réolais en Sud Gironde,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,278.0,170.0,22.0,289.0
+EPCI,200043974,33,CC du Sud Gironde,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,974.0,548.0,132.0,1011.0
+EPCI,243301405,33,CC du Val de l'Eyre,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,470.0,331.0,116.0,524.0
+EPCI,243301165,33,CC Jalle-Eau-Bourde,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,1211.0,549.0,142.0,1226.0
+EPCI,243301181,33,CC Latitude Nord Gironde,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,298.0,180.0,30.0,325.0
+EPCI,243301355,33,CC les Coteaux Bordelais,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,576.0,256.0,77.0,563.0
+EPCI,243301249,33,CC Les Rives de la Laurence,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,820.0,430.0,145.0,836.0
+EPCI,200070720,33,CC Médoc Atlantique,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,462.0,203.0,40.0,458.0
+EPCI,200069995,33,CC Médoc Coeur de Presqu'île,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,626.0,296.0,63.0,629.0
+EPCI,243301447,33,CC Médoc Estuaire,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,404.0,209.0,82.0,405.0
+EPCI,243301389,33,CC Médullienne,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,385.0,196.0,50.0,404.0
+EPCI,200069599,33,CC Rurales de l'Entre-Deux-Mers,Gironde,exact,janvier 2025 - décembre 2025,27/03/26,162.0,85.0,22.0,154.0
+EPCI,,33,Autres,Gironde,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,40,40,Landes,Landes,,janvier 2025 - décembre 2025,27/03/26,12645.0,7257.0,1520.0,13440.0
+EPCI,244000675,40,CA du Grand Dax,Landes,exact,janvier 2025 - décembre 2025,27/03/26,2650.0,1571.0,390.0,2799.0
+EPCI,244000808,40,CA Mont de Marsan Agglomération,Landes,exact,janvier 2025 - décembre 2025,27/03/26,2108.0,1354.0,387.0,2134.0
+EPCI,200069649,40,CC Chalosse Tursan,Landes,exact,janvier 2025 - décembre 2025,27/03/26,216.0,154.0,18.0,252.0
+EPCI,200069656,40,CC Coeur Haute Lande,Landes,exact,janvier 2025 - décembre 2025,27/03/26,226.0,155.0,38.0,256.0
+EPCI,244000881,40,CC Coteaux et Vallées des Luys,Landes,exact,janvier 2025 - décembre 2025,27/03/26,48.0,20.0,1.0,43.0
+EPCI,244000857,40,CC Côte Landes Nature,Landes,exact,janvier 2025 - décembre 2025,27/03/26,213.0,154.0,30.0,254.0
+EPCI,200030435,40,CC d'Aire-sur-l'Adour,Landes,exact,janvier 2025 - décembre 2025,27/03/26,160.0,136.0,33.0,188.0
+EPCI,244000543,40,CC de Mimizan,Landes,exact,janvier 2025 - décembre 2025,27/03/26,416.0,206.0,41.0,410.0
+EPCI,244000873,40,CC des Grands Lacs,Landes,exact,janvier 2025 - décembre 2025,27/03/26,1003.0,521.0,122.0,1009.0
+EPCI,200035541,40,CC des Landes d'Armagnac,Landes,exact,janvier 2025 - décembre 2025,27/03/26,69.0,47.0,5.0,75.0
+EPCI,244000774,40,CC du Pays de Villeneuve en Armagnac Landais,Landes,exact,janvier 2025 - décembre 2025,27/03/26,49.0,26.0,7.0,46.0
+EPCI,244000824,40,CC du Pays Grenadois,Landes,exact,janvier 2025 - décembre 2025,27/03/26,35.0,17.0,1.0,38.0
+EPCI,244000691,40,CC du Pays Morcenais,Landes,exact,janvier 2025 - décembre 2025,27/03/26,145.0,118.0,30.0,177.0
+EPCI,244000766,40,CC du Pays Tarusate,Landes,exact,janvier 2025 - décembre 2025,27/03/26,214.0,126.0,25.0,213.0
+EPCI,244000659,40,CC du Seignanx,Landes,exact,janvier 2025 - décembre 2025,27/03/26,2180.0,1041.0,144.0,2265.0
+EPCI,244000865,40,CC Maremne Adour Côte Sud,Landes,exact,janvier 2025 - décembre 2025,27/03/26,2541.0,1387.0,207.0,2890.0
+EPCI,200069417,40,CC Pays d'Orthe et Arrigans,Landes,exact,janvier 2025 - décembre 2025,27/03/26,304.0,165.0,32.0,303.0
+EPCI,200069631,40,CC Terres de Chalosse,Landes,exact,janvier 2025 - décembre 2025,27/03/26,68.0,59.0,9.0,88.0
+EPCI,,40,Autres,Landes,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,47,47,Lot-et-Garonne,Lot-et-Garonne,,janvier 2025 - décembre 2025,27/03/26,5401.0,4259.0,928.0,6025.0
+EPCI,200096956,47,CA Agglomération d'Agen,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,2997.0,2132.0,489.0,3225.0
+EPCI,200023307,47,CA du Grand Villeneuvois,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,812.0,675.0,114.0,976.0
+EPCI,200030674,47,CA Val de Garonne Agglomération,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,923.0,907.0,229.0,1097.0
+EPCI,200068948,47,CC Albret Communauté,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,163.0,109.0,14.0,164.0
+EPCI,200036523,47,CC des Bastides en Haut Agenais Périgord,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,65.0,31.0,3.0,53.0
+EPCI,244701355,47,CC des Coteaux et Landes de Gascogne,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,127.0,125.0,22.0,156.0
+EPCI,200068922,47,CC du Confluent et des Coteaux de Prayssas,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,85.0,69.0,10.0,92.0
+EPCI,244700449,47,CC du Pays de Duras,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,17.0,6.0,2.0,13.0
+EPCI,244700464,47,CC du Pays de Lauzun,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,43.0,43.0,16.0,44.0
+EPCI,200068930,47,CC Fumel Vallée du Lot,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,149.0,135.0,23.0,174.0
+EPCI,244701405,47,CC Lot et Tolzac,Lot-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,20.0,27.0,6.0,31.0
+EPCI,,47,Autres,Lot-et-Garonne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,64,64,Pyrénées-Atlantiques,Pyrénées-Atlantiques,,janvier 2025 - décembre 2025,27/03/26,24798.0,12267.0,2477.0,25909.0
+EPCI,200067106,64,CA du Pays Basque,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,15276.0,6576.0,1246.0,16279.0
+EPCI,200067254,64,CA Pau Béarn Pyrénées,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,7105.0,4023.0,844.0,7078.0
+EPCI,200039204,64,CC de Lacq-Orthez,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,979.0,739.0,194.0,1055.0
+EPCI,246400337,64,CC de la Vallée d'Ossau,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,67.0,40.0,13.0,63.0
+EPCI,200067239,64,CC des Luys en Béarn,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,335.0,226.0,63.0,331.0
+EPCI,200067288,64,CC du Béarn des Gaves,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,163.0,101.0,22.0,161.0
+EPCI,200067262,64,CC du Haut Béarn,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,407.0,277.0,43.0,446.0
+EPCI,200067296,64,CC du Nord Est Béarn,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,261.0,171.0,30.0,295.0
+EPCI,246401756,64,CC Pays de Nay,Pyrénées-Atlantiques,exact,janvier 2025 - décembre 2025,27/03/26,204.0,114.0,22.0,201.0
+EPCI,,64,Autres,Pyrénées-Atlantiques,,janvier 2025 - décembre 2025,27/03/26,1.0,,,
+DEP,03,03,Allier,Allier,,janvier 2025 - décembre 2025,27/03/26,7047.0,6238.0,2052.0,7052.0
+EPCI,200071082,03,CA Montluçon Communauté,Allier,exact,janvier 2025 - décembre 2025,27/03/26,1598.0,1469.0,603.0,1533.0
+EPCI,200071140,03,CA Moulins Communauté,Allier,exact,janvier 2025 - décembre 2025,27/03/26,1685.0,1492.0,501.0,1734.0
+EPCI,200071363,03,CA Vichy Communauté,Allier,exact,janvier 2025 - décembre 2025,27/03/26,2577.0,2062.0,563.0,2538.0
+EPCI,200071512,03,CC Commentry Montmarault Néris Communauté,Allier,exact,janvier 2025 - décembre 2025,27/03/26,255.0,314.0,141.0,277.0
+EPCI,200071496,03,CC du Bocage Bourbonnais,Allier,exact,janvier 2025 - décembre 2025,27/03/26,101.0,102.0,33.0,105.0
+EPCI,240300491,03,CC du Pays de Lapalisse,Allier,exact,janvier 2025 - décembre 2025,27/03/26,64.0,57.0,8.0,70.0
+EPCI,240300558,03,CC du Pays de Tronçais,Allier,exact,janvier 2025 - décembre 2025,27/03/26,47.0,63.0,25.0,59.0
+EPCI,240300657,03,CC du Pays d'Huriel,Allier,exact,janvier 2025 - décembre 2025,27/03/26,47.0,47.0,13.0,51.0
+EPCI,240300566,03,CC du Val de Cher,Allier,exact,janvier 2025 - décembre 2025,27/03/26,42.0,33.0,8.0,31.0
+EPCI,200071470,03,CC Entr'Allier Besbre et Loire,Allier,exact,janvier 2025 - décembre 2025,27/03/26,212.0,245.0,76.0,245.0
+EPCI,200071884,03,CC Le Grand Charolais,Allier,exact,janvier 2025 - décembre 2025,27/03/26,37.0,37.0,10.0,37.0
+EPCI,200071389,03,CC Saint-Pourçain Sioule Limagne,Allier,exact,janvier 2025 - décembre 2025,27/03/26,382.0,317.0,71.0,372.0
+EPCI,,03,Autres,Allier,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,15,15,Cantal,Cantal,,janvier 2025 - décembre 2025,27/03/26,2271.0,2236.0,893.0,2207.0
+EPCI,,15,CA du Bassin d'Aurillac,Cantal,,janvier 2025 - décembre 2025,27/03/26,1476.0,1356.0,601.0,1352.0
+EPCI,241501089,15,CC Cère et Goul en Carladès,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,54.0,31.0,7.0,41.0
+EPCI,200066678,15,CC de la Châtaigneraie Cantalienne,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,159.0,173.0,58.0,168.0
+EPCI,200066660,15,CC de Saint-Flour,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,222.0,237.0,82.0,233.0
+EPCI,241500271,15,CC du Pays de Mauriac,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,97.0,131.0,51.0,111.0
+EPCI,241501139,15,CC du Pays de Salers,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,42.0,54.0,16.0,58.0
+EPCI,241500255,15,CC du Pays Gentiane,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,45.0,46.0,19.0,42.0
+EPCI,200066637,15,CC Hautes Terres,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,80.0,150.0,38.0,138.0
+EPCI,241501055,15,CC Sumène - Artense,Cantal,exact,janvier 2025 - décembre 2025,27/03/26,96.0,58.0,21.0,64.0
+EPCI,,15,Autres,Cantal,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,43,43,Haute-Loire,Haute-Loire,,janvier 2025 - décembre 2025,27/03/26,3213.0,2958.0,871.0,3058.0
+EPCI,200073419,43,CA du Puy-en-Velay,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,1528.0,1257.0,332.0,1403.0
+EPCI,244301099,43,CC Auzon Communauté,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,163.0,126.0,32.0,134.0
+EPCI,200085728,43,CC Brioude Sud Auvergne,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,365.0,344.0,61.0,397.0
+EPCI,244301123,43,CC des Pays de Cayres et de Pradelles,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,29.0,17.0,3.0,23.0
+EPCI,200073393,43,CC des Rives du Haut Allier,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,119.0,123.0,41.0,119.0
+EPCI,244301016,43,CC des Sucs,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,212.0,234.0,85.0,211.0
+EPCI,244301107,43,CC du Haut Lignon,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,64.0,51.0,22.0,49.0
+EPCI,244301131,43,CC Loire et Semène,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,234.0,332.0,131.0,277.0
+EPCI,200073427,43,CC Marches du Velay-Rochebaron,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,334.0,366.0,125.0,352.0
+EPCI,200073401,43,CC Mézenc-Loire-Meygal,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,73.0,38.0,16.0,44.0
+EPCI,244300307,43,HAUT PAYS DU VELAY COMMUNAUTÉ,Haute-Loire,exact,janvier 2025 - décembre 2025,27/03/26,92.0,70.0,23.0,49.0
+EPCI,,43,Autres,Haute-Loire,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,63,63,Puy-de-Dôme,Puy-de-Dôme,,janvier 2025 - décembre 2025,27/03/26,17083.0,13308.0,4426.0,17205.0
+EPCI,200070407,63,CA Agglo Pays d'Issoire,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,1161.0,874.0,243.0,1104.0
+EPCI,200070753,63,CA Riom Limagne et Volcans,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,1178.0,1033.0,327.0,1214.0
+EPCI,200070761,63,CC Ambert Livradois Forez,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,130.0,118.0,52.0,112.0
+EPCI,200067627,63,CC Billom Communauté,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,189.0,182.0,57.0,210.0
+EPCI,200071215,63,CC Chavanon Combrailles et Volcans,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,83.0,63.0,18.0,76.0
+EPCI,200072098,63,CC Combrailles Sioule et Morge,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,138.0,161.0,45.0,171.0
+EPCI,200069169,63,CC Dômes Sancy Artense,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,36.0,32.0,7.0,38.0
+EPCI,246300966,63,CC du Massif du Sancy,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,84.0,86.0,30.0,90.0
+EPCI,200072080,63,CC du Pays de Saint-Eloy,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,155.0,163.0,64.0,146.0
+EPCI,246301097,63,CC Entre Dore et Allier,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,148.0,139.0,55.0,140.0
+EPCI,200069177,63,CC Mond'Arverne Communauté,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,386.0,276.0,77.0,373.0
+EPCI,200071199,63,CC Plaine Limagne,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,132.0,128.0,22.0,141.0
+EPCI,200070712,63,CC Thiers Dore et Montagne,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,513.0,472.0,191.0,493.0
+EPCI,246300701,63,Clermont Auvergne Métropole,Puy-de-Dôme,exact,janvier 2025 - décembre 2025,27/03/26,12750.0,9581.0,3238.0,12897.0
+EPCI,,63,Autres,Puy-de-Dôme,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,14,14,Calvados,Calvados,,janvier 2025 - décembre 2025,27/03/26,29999.0,15720.0,4811.0,29931.0
+EPCI,200069532,14,CA Lisieux Normandie,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,2294.0,1286.0,417.0,2201.0
+EPCI,200066710,14,CC Cingal-Suisse Normande,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,266.0,150.0,41.0,253.0
+EPCI,241400415,14,CC Coeur Côte Fleurie,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,1294.0,628.0,188.0,1292.0
+EPCI,241400860,14,CC Coeur de Nacre,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,803.0,355.0,94.0,800.0
+EPCI,241400555,14,CC de Bayeux Intercom,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,1253.0,726.0,224.0,1272.0
+EPCI,241400514,14,CC du Pays de Falaise,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,449.0,339.0,91.0,473.0
+EPCI,200066827,14,CC du Pays de Honfleur-Beuzeville,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,681.0,414.0,113.0,672.0
+EPCI,200068799,14,CC Intercom de la Vire au Noireau,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,1028.0,863.0,214.0,1097.0
+EPCI,200066801,14,CC Isigny-Omaha Intercom,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,366.0,269.0,77.0,373.0
+EPCI,200065563,14,CC Normandie-Cabourg-Pays d'Auge,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,1043.0,476.0,153.0,1041.0
+EPCI,200069524,14,CC Pré-Bocage Intercom,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,450.0,288.0,86.0,459.0
+EPCI,200069516,14,CC Seulles Terre et Mer,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,146.0,90.0,16.0,150.0
+EPCI,241400878,14,CC Terre d'Auge,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,441.0,237.0,69.0,419.0
+EPCI,200065589,14,CC Val ès Dunes,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,555.0,282.0,98.0,530.0
+EPCI,200066728,14,CC Vallées de l'Orne et de l'Odon,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,287.0,140.0,42.0,293.0
+EPCI,200065597,14,CU Caen la Mer,Calvados,exact,janvier 2025 - décembre 2025,27/03/26,18641.0,9170.0,2888.0,18599.0
+EPCI,,14,Autres,Calvados,,janvier 2025 - décembre 2025,27/03/26,2.0,7.0,,7.0
+DEP,50,50,Manche,Manche,,janvier 2025 - décembre 2025,27/03/26,14287.0,9591.0,3375.0,14195.0
+EPCI,200067205,50,CA du Cotentin,Manche,exact,janvier 2025 - décembre 2025,27/03/26,6052.0,4285.0,1743.0,6086.0
+EPCI,200069425,50,CA Mont-Saint-Michel-Normandie,Manche,exact,janvier 2025 - décembre 2025,27/03/26,1781.0,1231.0,380.0,1756.0
+EPCI,200066389,50,CA Saint-Lô Agglo,Manche,exact,janvier 2025 - décembre 2025,27/03/26,2695.0,1713.0,571.0,2559.0
+EPCI,200067031,50,CC Côte Ouest Centre Manche,Manche,exact,janvier 2025 - décembre 2025,27/03/26,462.0,252.0,86.0,407.0
+EPCI,200067023,50,CC Coutances Mer et Bocage,Manche,exact,janvier 2025 - décembre 2025,27/03/26,1008.0,694.0,208.0,1049.0
+EPCI,200042604,50,"CC de Granville, Terre et Mer",Manche,exact,janvier 2025 - décembre 2025,27/03/26,1387.0,765.0,185.0,1391.0
+EPCI,200042729,50,CC de la Baie du Cotentin,Manche,exact,janvier 2025 - décembre 2025,27/03/26,649.0,433.0,141.0,661.0
+EPCI,200043354,50,CC de Villedieu Intercom,Manche,exact,janvier 2025 - décembre 2025,27/03/26,253.0,218.0,61.0,286.0
+EPCI,,50,Autres,Manche,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,61,61,Orne,Orne,,janvier 2025 - décembre 2025,27/03/26,7487.0,6189.0,2174.0,7431.0
+EPCI,200035814,61,CA Flers Agglo,Orne,exact,janvier 2025 - décembre 2025,27/03/26,1322.0,949.0,331.0,1309.0
+EPCI,200068443,61,CC Andaine - Passais,Orne,exact,janvier 2025 - décembre 2025,27/03/26,148.0,91.0,25.0,129.0
+EPCI,200068435,61,CC Coeur du Perche,Orne,exact,janvier 2025 - décembre 2025,27/03/26,189.0,150.0,52.0,172.0
+EPCI,200035103,61,CC de la Vallée de la Haute Sarthe,Orne,exact,janvier 2025 - décembre 2025,27/03/26,90.0,111.0,24.0,125.0
+EPCI,200071504,61,CC des Collines du Perche Normand,Orne,exact,janvier 2025 - décembre 2025,27/03/26,234.0,272.0,59.0,295.0
+EPCI,200068856,61,CC des Hauts du Perche,Orne,exact,janvier 2025 - décembre 2025,27/03/26,112.0,128.0,34.0,136.0
+EPCI,200068468,61,CC des Pays de L'Aigle,Orne,exact,janvier 2025 - décembre 2025,27/03/26,780.0,677.0,215.0,820.0
+EPCI,200035111,61,CC des Sources de l'Orne,Orne,exact,janvier 2025 - décembre 2025,27/03/26,180.0,178.0,94.0,157.0
+EPCI,200069458,61,CC des Vallées d'Auge et du Merlerault,Orne,exact,janvier 2025 - décembre 2025,27/03/26,282.0,258.0,88.0,268.0
+EPCI,200071520,61,CC Domfront Tinchebray Interco,Orne,exact,janvier 2025 - décembre 2025,27/03/26,248.0,209.0,69.0,256.0
+EPCI,200036069,61,CC du Pays de Mortagne-au-Perche,Orne,exact,janvier 2025 - décembre 2025,27/03/26,313.0,310.0,99.0,338.0
+EPCI,200071652,61,CC du Pays Fertois et du Bocage Carrougien,Orne,exact,janvier 2025 - décembre 2025,27/03/26,19.0,7.0,3.0,13.0
+EPCI,246100390,61,CC du Val d'Orne,Orne,exact,janvier 2025 - décembre 2025,27/03/26,50.0,37.0,10.0,50.0
+EPCI,246100663,61,CU d'Alençon,Orne,exact,janvier 2025 - décembre 2025,27/03/26,2490.0,1935.0,696.0,2386.0
+EPCI,200068450,61,Terres d'Argentan Interco,Orne,exact,janvier 2025 - décembre 2025,27/03/26,1030.0,877.0,375.0,977.0
+EPCI,,61,Autres,Orne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,21,21,Côte-d'Or,Côte-d'Or,,janvier 2025 - décembre 2025,27/03/26,15184.0,10877.0,3825.0,15123.0
+EPCI,200006682,21,"CA Beaune, Côte et Sud - Communauté Beaune-Chagny-Nolay",Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,929.0,699.0,293.0,855.0
+EPCI,200070902,21,CC Auxonne Pontailler Val de Saône,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,341.0,309.0,86.0,366.0
+EPCI,200070894,21,CC de Gevrey-Chambertin et de Nuits-Saint-Georges,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,338.0,256.0,89.0,321.0
+EPCI,200000925,21,CC de la Plaine Dijonnaise,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,223.0,175.0,60.0,206.0
+EPCI,200071207,21,CC de Pouilly-en-Auxois / Bligny-sur-Ouche,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,75.0,54.0,15.0,62.0
+EPCI,242101442,21,CC de Saulieu-Morvan,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,91.0,82.0,36.0,71.0
+EPCI,200071017,21,CC des Terres d'Auxois,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,253.0,294.0,128.0,270.0
+EPCI,242100154,21,CC des Vallées de la Tille et de l'Ignon,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,136.0,133.0,49.0,153.0
+EPCI,242101491,21,CC du Montbardois,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,185.0,197.0,77.0,183.0
+EPCI,200071173,21,CC du Pays Arnay Liernais,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,53.0,44.0,22.0,40.0
+EPCI,242101434,21,CC du Pays Châtillonnais,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,187.0,184.0,94.0,169.0
+EPCI,242101459,21,CC du Pays d'Alésia et de la Seine,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,107.0,137.0,84.0,95.0
+EPCI,200039063,21,"CC Forêts, Seine et Suzon",Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,26.0,12.0,3.0,19.0
+EPCI,200072825,21,CC Mirebellois et Fontenois,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,84.0,68.0,20.0,91.0
+EPCI,200069540,21,CC Norge et Tille,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,85.0,95.0,20.0,110.0
+EPCI,200039055,21,CC Ouche et Montagne,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,54.0,40.0,7.0,61.0
+EPCI,242101509,21,CC Rives de Saône,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,151.0,152.0,58.0,159.0
+EPCI,200070910,21,CC Tille et Venelle,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,29.0,31.0,11.0,30.0
+EPCI,242100410,21,Dijon Métropole,Côte-d'Or,exact,janvier 2025 - décembre 2025,27/03/26,11837.0,7915.0,2673.0,11862.0
+EPCI,,21,Autres,Côte-d'Or,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,58,58,Nièvre,Nièvre,,janvier 2025 - décembre 2025,27/03/26,3364.0,3111.0,1284.0,3250.0
+EPCI,245804406,58,CA de Nevers,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,2288.0,1988.0,808.0,2221.0
+EPCI,200067908,58,CC Amognes Coeur du Nivernais,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,20.0,18.0,7.0,16.0
+EPCI,200067882,58,CC Bazois Loire Morvan,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,70.0,84.0,34.0,69.0
+EPCI,200067916,58,CC Coeur de Loire,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,313.0,331.0,132.0,320.0
+EPCI,200067130,58,CC de Puisaye-Forterre,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,15.0,23.0,7.0,19.0
+EPCI,245804497,58,CC du Nivernais Bourbonnais,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,23.0,30.0,15.0,25.0
+EPCI,200067429,58,CC Haut Nivernais - Val d'Yonne,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,138.0,158.0,83.0,134.0
+EPCI,200068088,58,CC Les Bertranges,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,189.0,162.0,70.0,160.0
+EPCI,245801063,58,CC Loire et Allier,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,23.0,25.0,11.0,22.0
+EPCI,200067890,58,CC Morvan Sommets et Grands Lacs,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,56.0,73.0,25.0,59.0
+EPCI,200067700,58,CC Sud Nivernais,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,211.0,201.0,88.0,188.0
+EPCI,200067692,58,CC Tannay-Brinon-Corbigny,Nièvre,exact,janvier 2025 - décembre 2025,27/03/26,15.0,14.0,2.0,13.0
+EPCI,,58,Autres,Nièvre,,janvier 2025 - décembre 2025,27/03/26,3.0,4.0,2.0,4.0
+DEP,71,71,Saône-et-Loire,Saône-et-Loire,,janvier 2025 - décembre 2025,27/03/26,9969.0,10016.0,3954.0,10661.0
+EPCI,200006682,71,"CA Beaune, Côte et Sud - Communauté Beaune-Chagny-Nolay",Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,190.0,172.0,63.0,185.0
+EPCI,247100589,71,CA Le Grand Chalon,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,3089.0,2920.0,1034.0,3396.0
+EPCI,200070308,71,CA Mâconnais Beaujolais Agglomération,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,2951.0,2188.0,615.0,3024.0
+EPCI,200071579,71,CC Bresse Louhannaise Intercom',Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,344.0,376.0,127.0,380.0
+EPCI,247100647,71,CC Bresse Nord Intercom',Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,34.0,19.0,6.0,25.0
+EPCI,200042414,71,CC Bresse Revermont 71,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,63.0,83.0,35.0,75.0
+EPCI,200070548,71,CC Brionnais Sud Bourgogne,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,101.0,140.0,58.0,113.0
+EPCI,247100639,71,CC de Marcigny,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,27.0,59.0,19.0,48.0
+EPCI,247103864,71,CC de Semur en Brionnais,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,14.0,12.0,7.0,9.0
+EPCI,200040293,71,CC du Clunisois,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,147.0,172.0,83.0,153.0
+EPCI,200070530,71,CC du Grand Autunois Morvan,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,344.0,544.0,294.0,391.0
+EPCI,200070316,71,"CC Entre Arroux, Loire et Somme",Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,158.0,267.0,137.0,196.0
+EPCI,247103765,71,CC Entre Saône et Grosne,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,79.0,72.0,17.0,93.0
+EPCI,200071884,71,CC Le Grand Charolais,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,387.0,602.0,316.0,427.0
+EPCI,200069698,71,CC Mâconnais - Tournugeois,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,219.0,217.0,67.0,247.0
+EPCI,200071645,71,CC Saint Cyr Mère Boitier entre Charolais et Mâconnais,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,65.0,66.0,22.0,60.0
+EPCI,200040038,71,CC Saône Doubs Bresse,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,50.0,57.0,11.0,65.0
+EPCI,247104094,71,CC Sud Côte Chalonnaise,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,73.0,77.0,25.0,75.0
+EPCI,200071538,71,CC Terres de Bresse,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,101.0,128.0,35.0,130.0
+EPCI,247100290,71,CU Le Creusot Montceau-les-Mines,Saône-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,1533.0,1845.0,983.0,1569.0
+EPCI,,71,Autres,Saône-et-Loire,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,89,89,Yonne,Yonne,,janvier 2025 - décembre 2025,27/03/26,7090.0,5715.0,1960.0,7110.0
+EPCI,200067114,89,CA de l'Auxerrois,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,2461.0,1868.0,677.0,2423.0
+EPCI,248900334,89,CA du Grand Sénonais,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,2306.0,1781.0,519.0,2482.0
+EPCI,200039758,89,"CC Avallon, Vézelay, Morvan",Yonne,exact,janvier 2025 - décembre 2025,27/03/26,241.0,276.0,127.0,226.0
+EPCI,200067080,89,CC Chablis Villages et Terroirs,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,100.0,95.0,34.0,100.0
+EPCI,248900383,89,CC de l'Agglomération Migennoise,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,329.0,273.0,104.0,317.0
+EPCI,248900524,89,CC de l'Aillantais en Bourgogne,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,35.0,39.0,12.0,38.0
+EPCI,248900664,89,CC de la Vanne et du Pays d'Othe,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,23.0,24.0,4.0,26.0
+EPCI,200067130,89,CC de Puisaye-Forterre,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,289.0,277.0,91.0,281.0
+EPCI,248900748,89,CC du Gâtinais en Bourgogne,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,86.0,53.0,12.0,78.0
+EPCI,248900938,89,CC du Jovinien,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,429.0,358.0,144.0,414.0
+EPCI,200039709,89,CC du Serein,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,23.0,27.0,10.0,23.0
+EPCI,200067429,89,CC Haut Nivernais - Val d'Yonne,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,15.0,7.0,1.0,11.0
+EPCI,200039642,89,CC Le Tonnerrois en Bourgogne,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,140.0,186.0,101.0,137.0
+EPCI,200067304,89,CC Serein et Armance,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,211.0,227.0,79.0,234.0
+EPCI,248900896,89,CC Yonne Nord,Yonne,exact,janvier 2025 - décembre 2025,27/03/26,402.0,224.0,45.0,320.0
+EPCI,,89,Autres,Yonne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,22,22,Côtes-d'Armor,Côtes-d'Armor,,janvier 2025 - décembre 2025,27/03/26,14289.0,7641.0,2269.0,14088.0
+EPCI,200068989,22,CA Dinan Agglomération,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,2685.0,1362.0,350.0,2688.0
+EPCI,200067981,22,CA Guingamp-Paimpol Agglomération de l'Armor à l'Argoat,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,1590.0,896.0,291.0,1570.0
+EPCI,200069391,22,CA Lamballe Terre et Mer,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,1184.0,637.0,189.0,1177.0
+EPCI,200065928,22,CA Lannion-Trégor Communauté,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,2183.0,1082.0,397.0,1949.0
+EPCI,200069409,22,CA Saint-Brieuc Armor Agglomération,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,5147.0,2647.0,862.0,5079.0
+EPCI,243500725,22,CC Côte d'Emeraude,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,79.0,25.0,3.0,67.0
+EPCI,242200715,22,CC du Kreiz-Breizh (CCKB),Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,188.0,139.0,29.0,202.0
+EPCI,200069086,22,CC Leff Armor Communauté,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,240.0,190.0,30.0,310.0
+EPCI,200067460,22,CC Loudéac Communauté - Bretagne Centre,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,958.0,635.0,106.0,1006.0
+EPCI,242900744,22,CC Poher Communauté,Côtes-d'Armor,exact,janvier 2025 - décembre 2025,27/03/26,23.0,13.0,6.0,22.0
+EPCI,,22,Commune sans epci,Côtes-d'Armor,,janvier 2025 - décembre 2025,27/03/26,12.0,15.0,6.0,18.0
+EPCI,,22,Autres,Côtes-d'Armor,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,29,29,Finistère,Finistère,,janvier 2025 - décembre 2025,27/03/26,22556.0,12869.0,4478.0,22421.0
+EPCI,242900314,29,Brest Métropole,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,7609.0,4330.0,1494.0,7718.0
+EPCI,242900769,29,CA Concarneau Cornouaille Agglomération,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,1367.0,765.0,317.0,1362.0
+EPCI,242900801,29,CA du Pays de Landerneau-Daoulas,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,826.0,501.0,178.0,809.0
+EPCI,242900835,29,CA Morlaix Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,1354.0,915.0,242.0,1475.0
+EPCI,200068120,29,CA Quimper Bretagne Occidentale,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,3926.0,2077.0,799.0,3762.0
+EPCI,242900694,29,CA Quimperlé Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,1286.0,612.0,187.0,1173.0
+EPCI,242900629,29,CC Cap Sizun - Pointe du Raz,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,198.0,136.0,40.0,209.0
+EPCI,242900793,29,CC Communauté Lesneven Côte des Légendes,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,407.0,187.0,43.0,395.0
+EPCI,242900561,29,CC de Haute Cornouaille,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,182.0,136.0,46.0,176.0
+EPCI,242900645,29,CC Douarnenez Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,599.0,386.0,174.0,585.0
+EPCI,242900710,29,CC du Haut Pays Bigouden,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,221.0,138.0,51.0,231.0
+EPCI,242900702,29,CC du Pays Bigouden Sud,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,747.0,413.0,156.0,756.0
+EPCI,242900751,29,CC du Pays de Landivisiau,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,412.0,269.0,62.0,438.0
+EPCI,242900553,29,CC du Pays des Abers,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,547.0,292.0,117.0,530.0
+EPCI,242900074,29,CC du Pays d'Iroise,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,748.0,376.0,158.0,671.0
+EPCI,242900660,29,CC du Pays Fouesnantais,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,561.0,282.0,117.0,516.0
+EPCI,200067072,29,CC Haut-Léon Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,495.0,289.0,59.0,506.0
+EPCI,200067197,29,CC Monts d'Arrée Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,76.0,38.0,9.0,74.0
+EPCI,200067247,29,CC Pleyben-Châteaulin-Porzay,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,351.0,257.0,113.0,335.0
+EPCI,242900744,29,CC Poher Communauté,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,341.0,226.0,56.0,330.0
+EPCI,200066868,29,CC Presqu'île de Crozon-Aulne maritime,Finistère,exact,janvier 2025 - décembre 2025,27/03/26,298.0,231.0,58.0,355.0
+EPCI,,29,Autres,Finistère,,janvier 2025 - décembre 2025,27/03/26,5.0,13.0,2.0,15.0
+DEP,35,35,Ille-et-Vilaine,Ille-et-Vilaine,,janvier 2025 - décembre 2025,27/03/26,42527.0,20512.0,7318.0,42202.0
+EPCI,243500782,35,CA du Pays de Saint Malo Agglomération,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,4211.0,1979.0,772.0,3977.0
+EPCI,200072452,35,CA Fougères Agglomération,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,1336.0,950.0,416.0,1313.0
+EPCI,243500741,35,CA Redon Agglomération,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,774.0,460.0,90.0,795.0
+EPCI,200039022,35,CA Vitré Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,1781.0,1022.0,357.0,1732.0
+EPCI,200070662,35,CC Bretagne Porte de Loire Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,423.0,258.0,70.0,418.0
+EPCI,243500733,35,CC Bretagne Romantique,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,606.0,338.0,111.0,591.0
+EPCI,243500618,35,CC Brocéliande Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,278.0,147.0,41.0,277.0
+EPCI,243500725,35,CC Côte d'Emeraude,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,1080.0,510.0,151.0,1018.0
+EPCI,200070688,35,CC Couesnon Marches de Bretagne,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,188.0,179.0,63.0,205.0
+EPCI,200038990,35,CC de Saint-Méen Montauban,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,397.0,257.0,67.0,414.0
+EPCI,200070670,35,CC du Pays de Dol et de la Baie du Mont Saint-Michel,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,552.0,344.0,91.0,595.0
+EPCI,243500774,35,CC Liffré-Cormier Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,548.0,345.0,209.0,488.0
+EPCI,243500550,35,CC Montfort Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,451.0,279.0,130.0,426.0
+EPCI,243500659,35,CC Pays de Châteaugiron Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,473.0,290.0,138.0,468.0
+EPCI,243500667,35,CC Val d'Ille-Aubigné,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,545.0,284.0,119.0,508.0
+EPCI,200043990,35,CC Vallons de Haute-Bretagne Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,512.0,321.0,90.0,525.0
+EPCI,243500139,35,Rennes Métropole,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,27970.0,12314.0,4345.0,28056.0
+EPCI,243500634,35,Roche aux Fées Communauté,Ille-et-Vilaine,exact,janvier 2025 - décembre 2025,27/03/26,402.0,235.0,58.0,396.0
+EPCI,,35,Autres,Ille-et-Vilaine,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,56,56,Morbihan,Morbihan,,janvier 2025 - décembre 2025,27/03/26,21262.0,11264.0,3142.0,21735.0
+EPCI,244400610,56,CA de la Presqu'île de Guérande Atlantique (Cap Atlantique),Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,138.0,61.0,21.0,128.0
+EPCI,200067932,56,CA Golfe du Morbihan - Vannes Agglomération,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,6520.0,3355.0,1023.0,6578.0
+EPCI,200042174,56,CA Lorient Agglomération,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,8364.0,4204.0,1328.0,8505.0
+EPCI,243500741,56,CA Redon Agglomération,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,177.0,130.0,31.0,182.0
+EPCI,200027027,56,CC Arc Sud Bretagne,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,510.0,273.0,46.0,523.0
+EPCI,200043123,56,CC Auray Quiberon Terre Atlantique,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,2245.0,1226.0,302.0,2319.0
+EPCI,200096675,56,CC Baud Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,124.0,108.0,20.0,156.0
+EPCI,245600440,56,CC Blavet Bellevue Océan,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,237.0,137.0,43.0,242.0
+EPCI,200096683,56,CC Centre Morbihan Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,327.0,169.0,28.0,330.0
+EPCI,245600465,56,CC de Belle Ile en Mer,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,94.0,44.0,22.0,90.0
+EPCI,200066785,56,CC de l'Oust à Brocéliande,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,392.0,310.0,44.0,463.0
+EPCI,245614433,56,CC Pontivy Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,922.0,486.0,83.0,934.0
+EPCI,245614383,56,CC Questembert Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,328.0,198.0,56.0,334.0
+EPCI,245614417,56,CC Roi Morvan Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,215.0,143.0,24.0,226.0
+EPCI,200066777,56,Ploërmel Communauté,Morbihan,exact,janvier 2025 - décembre 2025,27/03/26,669.0,420.0,71.0,725.0
+EPCI,,56,Autres,Morbihan,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,18,18,Cher,Cher,,janvier 2025 - décembre 2025,27/03/26,6183.0,5564.0,1746.0,6655.0
+EPCI,241800507,18,CA Bourges Plus,Cher,exact,janvier 2025 - décembre 2025,27/03/26,3647.0,3146.0,913.0,4120.0
+EPCI,200027076,18,CC Arnon Boischaut Cher,Cher,exact,janvier 2025 - décembre 2025,27/03/26,61.0,49.0,13.0,52.0
+EPCI,200049484,18,CC Berry Grand Sud,Cher,exact,janvier 2025 - décembre 2025,27/03/26,61.0,71.0,22.0,63.0
+EPCI,200032514,18,CC Berry-Loire-Vauvise,Cher,exact,janvier 2025 - décembre 2025,27/03/26,48.0,45.0,20.0,37.0
+EPCI,200070571,18,CC Coeur de Berry,Cher,exact,janvier 2025 - décembre 2025,27/03/26,12.0,9.0,4.0,7.0
+EPCI,200036135,18,CC Coeur de France,Cher,exact,janvier 2025 - décembre 2025,27/03/26,375.0,389.0,150.0,382.0
+EPCI,243600236,18,CC du Pays d'Issoudun,Cher,exact,janvier 2025 - décembre 2025,27/03/26,26.0,16.0,2.0,24.0
+EPCI,241800457,18,CC FerCher,Cher,exact,janvier 2025 - décembre 2025,27/03/26,168.0,134.0,39.0,168.0
+EPCI,241800374,18,CC la Septaine,Cher,exact,janvier 2025 - décembre 2025,27/03/26,151.0,152.0,60.0,139.0
+EPCI,241800424,18,CC le Dunois,Cher,exact,janvier 2025 - décembre 2025,27/03/26,51.0,44.0,23.0,50.0
+EPCI,241800432,18,CC les Trois Provinces,Cher,exact,janvier 2025 - décembre 2025,27/03/26,70.0,74.0,24.0,77.0
+EPCI,200007177,18,CC Pays de Nérondes,Cher,exact,janvier 2025 - décembre 2025,27/03/26,42.0,49.0,12.0,44.0
+EPCI,200069227,18,CC Pays Fort Sancerrois Val de Loire,Cher,exact,janvier 2025 - décembre 2025,27/03/26,176.0,182.0,48.0,183.0
+EPCI,200011781,18,CC Portes du Berry entre Loire et Val d'Aubois,Cher,exact,janvier 2025 - décembre 2025,27/03/26,73.0,92.0,31.0,87.0
+EPCI,200000933,18,CC Sauldre et Sologne,Cher,exact,janvier 2025 - décembre 2025,27/03/26,304.0,274.0,81.0,302.0
+EPCI,200066330,18,CC Terres du Haut Berry,Cher,exact,janvier 2025 - décembre 2025,27/03/26,154.0,126.0,35.0,140.0
+EPCI,200090561,18,CC Vierzon-Sologne-Berry,Cher,exact,janvier 2025 - décembre 2025,27/03/26,763.0,711.0,269.0,778.0
+EPCI,,18,Autres,Cher,,janvier 2025 - décembre 2025,27/03/26,1.0,1.0,,2.0
+DEP,28,28,Eure-et-Loir,Eure-et-Loir,,janvier 2025 - décembre 2025,27/03/26,12746.0,8789.0,2961.0,13293.0
+EPCI,200040277,28,CA Agglo du Pays de Dreux,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,3840.0,2035.0,653.0,3859.0
+EPCI,200033181,28,CA Chartres Métropole,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,6096.0,4243.0,1463.0,6405.0
+EPCI,200070159,28,CC Coeur de Beauce,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,260.0,249.0,93.0,263.0
+EPCI,200069912,28,CC des Forêts du Perche,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,92.0,81.0,28.0,92.0
+EPCI,200069953,28,CC des Portes Euréliennes d'Ile de France,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,867.0,648.0,170.0,973.0
+EPCI,242852465,28,CC du Bonnevalais,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,146.0,142.0,69.0,152.0
+EPCI,200069961,28,CC du Grand Châteaudun,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,740.0,746.0,283.0,791.0
+EPCI,200006971,28,CC du Perche,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,298.0,264.0,89.0,298.0
+EPCI,200058360,28,CC Entre Beauce et Perche,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,245.0,191.0,61.0,258.0
+EPCI,200070167,28,CC Terres de Perche,Eure-et-Loir,exact,janvier 2025 - décembre 2025,27/03/26,153.0,188.0,52.0,197.0
+EPCI,,28,Autres,Eure-et-Loir,,janvier 2025 - décembre 2025,27/03/26,9.0,2.0,,5.0
+DEP,36,36,Indre,Indre,,janvier 2025 - décembre 2025,27/03/26,4180.0,4667.0,2038.0,4244.0
+EPCI,243600327,36,CA Châteauroux Métropole,Indre,exact,janvier 2025 - décembre 2025,27/03/26,2557.0,2392.0,1072.0,2436.0
+EPCI,243600319,36,CC Brenne - Val de Creuse,Indre,exact,janvier 2025 - décembre 2025,27/03/26,192.0,250.0,121.0,187.0
+EPCI,243600202,36,CC Chabris - Pays de Bazelle,Indre,exact,janvier 2025 - décembre 2025,27/03/26,37.0,73.0,17.0,62.0
+EPCI,200068880,36,CC Champagne Boischauts,Indre,exact,janvier 2025 - décembre 2025,27/03/26,41.0,50.0,18.0,41.0
+EPCI,243600343,36,CC Coeur de Brenne,Indre,exact,janvier 2025 - décembre 2025,27/03/26,36.0,41.0,20.0,33.0
+EPCI,243600350,36,CC de la Châtre et Sainte-Sévère,Indre,exact,janvier 2025 - décembre 2025,27/03/26,211.0,275.0,120.0,232.0
+EPCI,200007052,36,CC de la Marche Berrichonne,Indre,exact,janvier 2025 - décembre 2025,27/03/26,38.0,53.0,22.0,43.0
+EPCI,200035848,36,CC du Châtillonnais en Berry,Indre,exact,janvier 2025 - décembre 2025,27/03/26,76.0,112.0,40.0,99.0
+EPCI,243600236,36,CC du Pays d'Issoudun,Indre,exact,janvier 2025 - décembre 2025,27/03/26,368.0,561.0,273.0,402.0
+EPCI,200018521,36,CC du Val de Bouzanne,Indre,exact,janvier 2025 - décembre 2025,27/03/26,35.0,52.0,20.0,44.0
+EPCI,200040558,36,CC Écueillé-Valençay,Indre,exact,janvier 2025 - décembre 2025,27/03/26,115.0,157.0,55.0,132.0
+EPCI,200068872,36,CC Éguzon - Argenton - Vallée de la Creuse,Indre,exact,janvier 2025 - décembre 2025,27/03/26,241.0,321.0,128.0,271.0
+EPCI,243600293,36,CC Levroux Boischaut Champagne,Indre,exact,janvier 2025 - décembre 2025,27/03/26,58.0,85.0,30.0,69.0
+EPCI,200035137,36,CC Marche Occitane - Val d'Anglin,Indre,exact,janvier 2025 - décembre 2025,27/03/26,33.0,50.0,25.0,31.0
+EPCI,243600301,36,CC Val de l'Indre - Brenne,Indre,exact,janvier 2025 - décembre 2025,27/03/26,142.0,195.0,77.0,162.0
+EPCI,,36,Autres,Indre,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,37,37,Indre-et-Loire,Indre-et-Loire,,janvier 2025 - décembre 2025,27/03/26,20536.0,14443.0,4790.0,20462.0
+EPCI,243700820,37,CC Autour de Chenonceaux Bléré-Val de Cher,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,277.0,213.0,53.0,278.0
+EPCI,200043081,37,"CC Chinon, Vienne et Loire",Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,527.0,393.0,133.0,490.0
+EPCI,200073237,37,CC de Gâtine-Racan,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,168.0,139.0,47.0,175.0
+EPCI,243700499,37,CC du Castelrenaudais,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,187.0,175.0,61.0,191.0
+EPCI,200043065,37,CC du Val d'Amboise,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,759.0,521.0,198.0,675.0
+EPCI,200071587,37,CC Loches Sud Touraine,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,726.0,618.0,183.0,735.0
+EPCI,200073161,37,CC Touraine-Est Vallées,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,932.0,644.0,226.0,899.0
+EPCI,200072981,37,CC Touraine Ouest Val de Loire,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,509.0,418.0,134.0,498.0
+EPCI,200072668,37,CC Touraine Val de Vienne,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,318.0,314.0,101.0,347.0
+EPCI,200072650,37,CC Touraine Vallée de l'Indre,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,807.0,646.0,233.0,824.0
+EPCI,243700754,37,Tours Métropole Val de Loire,Indre-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,15326.0,10362.0,3421.0,15350.0
+EPCI,,37,Autres,Indre-et-Loire,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,45,45,Loiret,Loiret,,janvier 2025 - décembre 2025,27/03/26,21842.0,14862.0,4663.0,22723.0
+EPCI,244500203,45,CA Montargoise et Rives du Loing (AME),Loiret,exact,janvier 2025 - décembre 2025,27/03/26,2648.0,2100.0,870.0,2711.0
+EPCI,200068278,45,CC Berry Loire Puisaye,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,233.0,272.0,81.0,274.0
+EPCI,200067676,45,CC Canaux et Forêts en Gâtinais,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,314.0,329.0,128.0,334.0
+EPCI,200035764,45,CC de la Beauce Loirétaine,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,189.0,147.0,46.0,177.0
+EPCI,200067668,45,"CC de la Cléry, du Betz et de l'Ouanne",Loiret,exact,janvier 2025 - décembre 2025,27/03/26,207.0,198.0,65.0,221.0
+EPCI,244500484,45,CC de la Forêt,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,206.0,157.0,52.0,200.0
+EPCI,244500542,45,CC de la Plaine du Nord Loiret,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,35.0,49.0,14.0,47.0
+EPCI,244500427,45,CC des Loges,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,475.0,439.0,132.0,518.0
+EPCI,200005932,45,CC des Portes de Sologne,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,254.0,173.0,61.0,232.0
+EPCI,244500419,45,CC des Quatre Vallées,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,244.0,182.0,63.0,250.0
+EPCI,200070183,45,CC des Terres du Val de Loire,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,613.0,469.0,124.0,654.0
+EPCI,200066280,45,CC du Pithiverais,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,583.0,492.0,170.0,627.0
+EPCI,200071850,45,CC du Pithiverais-Gâtinais,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,424.0,337.0,115.0,443.0
+EPCI,200070100,45,CC du Val de Sully,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,290.0,248.0,100.0,269.0
+EPCI,244500211,45,CC Giennoises,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,437.0,398.0,130.0,475.0
+EPCI,244500468,45,Orléans Métropole,Loiret,exact,janvier 2025 - décembre 2025,27/03/26,14690.0,8872.0,2512.0,15291.0
+EPCI,,45,Autres,Loiret,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,41,41,Loir-et-Cher,Loir-et-Cher,,janvier 2025 - décembre 2025,27/03/26,7000.0,5606.0,1996.0,7196.0
+EPCI,200030385,41,CA de Blois ''Agglopolys'',Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,3770.0,2556.0,854.0,3910.0
+EPCI,200072072,41,CA Territoires Vendômois,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,940.0,904.0,361.0,998.0
+EPCI,200055481,41,CC Beauce Val de Loire,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,243.0,200.0,73.0,251.0
+EPCI,200000800,41,CC Coeur de Sologne,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,209.0,247.0,95.0,218.0
+EPCI,244100780,41,CC de la Sologne des Etangs,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,56.0,45.0,20.0,54.0
+EPCI,244100806,41,CC de la Sologne des Rivières,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,153.0,229.0,110.0,169.0
+EPCI,244100293,41,CC des Collines du Perche,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,43.0,47.0,17.0,39.0
+EPCI,200070183,41,CC des Terres du Val de Loire,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,44.0,47.0,15.0,51.0
+EPCI,244100798,41,CC du Grand Chambord,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,225.0,171.0,63.0,238.0
+EPCI,200040772,41,CC du Perche et Haut Vendômois,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,40.0,45.0,12.0,53.0
+EPCI,200018406,41,CC du Romorantinais et du Monestois,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,643.0,540.0,198.0,582.0
+EPCI,200072064,41,CC Val-de-Cher-Controis,Loir-et-Cher,exact,janvier 2025 - décembre 2025,27/03/26,634.0,575.0,178.0,633.0
+EPCI,,41,Autres,Loir-et-Cher,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,08,08,Ardennes,Ardennes,,janvier 2025 - décembre 2025,27/03/26,5411.0,6184.0,2598.0,5841.0
+EPCI,200041630,08,Ardenne Métropole,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,3819.0,4298.0,1822.0,4105.0
+EPCI,240800821,08,"CC Ardenne, Rives de Meuse",Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,357.0,476.0,169.0,417.0
+EPCI,200041622,08,CC Ardennes Thiérache,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,52.0,68.0,17.0,62.0
+EPCI,240800920,08,CC de l'Argonne Ardennaise,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,95.0,140.0,63.0,108.0
+EPCI,240800862,08,CC des Crêtes Préardennaises,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,46.0,66.0,18.0,61.0
+EPCI,240800847,08,CC des Portes du Luxembourg,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,207.0,260.0,87.0,240.0
+EPCI,200043156,08,CC du Pays Rethélois,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,627.0,615.0,302.0,632.0
+EPCI,200067759,08,CC Vallées et Plateau d'Ardenne,Ardennes,exact,janvier 2025 - décembre 2025,27/03/26,208.0,261.0,120.0,216.0
+EPCI,,08,Autres,Ardennes,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,10,10,Aube,Aube,,janvier 2025 - décembre 2025,27/03/26,9273.0,8797.0,3461.0,9444.0
+EPCI,200069250,10,CA Troyes Champagne Métropole,Aube,exact,janvier 2025 - décembre 2025,27/03/26,7181.0,6589.0,2555.0,7275.0
+EPCI,200071777,10,"CC d'Arcis, Mailly, Ramerupt",Aube,exact,janvier 2025 - décembre 2025,27/03/26,165.0,143.0,48.0,149.0
+EPCI,241000405,10,CC de la Région de Bar sur Aube,Aube,exact,janvier 2025 - décembre 2025,27/03/26,197.0,244.0,175.0,164.0
+EPCI,241000488,10,CC de l'Orvin et de l'Ardusson,Aube,exact,janvier 2025 - décembre 2025,27/03/26,65.0,81.0,31.0,85.0
+EPCI,200040137,10,CC des Lacs de Champagne,Aube,exact,janvier 2025 - décembre 2025,27/03/26,78.0,108.0,62.0,66.0
+EPCI,200000545,10,CC des Portes de Romilly sur Seine,Aube,exact,janvier 2025 - décembre 2025,27/03/26,702.0,612.0,204.0,714.0
+EPCI,200066892,10,CC de Vendeuvre-Soulaines,Aube,exact,janvier 2025 - décembre 2025,27/03/26,58.0,109.0,36.0,99.0
+EPCI,200069003,10,CC du Barséquanais en Champagne,Aube,exact,janvier 2025 - décembre 2025,27/03/26,142.0,164.0,75.0,150.0
+EPCI,200071041,10,CC du Chaourçois et du Val d'Armance,Aube,exact,janvier 2025 - décembre 2025,27/03/26,76.0,106.0,40.0,90.0
+EPCI,200006716,10,CC du Nogentais,Aube,exact,janvier 2025 - décembre 2025,27/03/26,380.0,414.0,140.0,419.0
+EPCI,241000447,10,CC du Pays d'Othe,Aube,exact,janvier 2025 - décembre 2025,27/03/26,64.0,61.0,23.0,65.0
+EPCI,241000223,10,"CC Forêts, Lacs, Terres en Champagne",Aube,exact,janvier 2025 - décembre 2025,27/03/26,43.0,37.0,15.0,40.0
+EPCI,200070126,10,CC Seine et Aube,Aube,exact,janvier 2025 - décembre 2025,27/03/26,122.0,129.0,57.0,128.0
+EPCI,,10,Autres,Aube,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,52,52,Haute-Marne,Haute-Marne,,janvier 2025 - décembre 2025,27/03/26,2642.0,3423.0,1641.0,2654.0
+EPCI,200068658,52,CA de Chaumont,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1102.0,1297.0,623.0,962.0
+EPCI,200068666,52,CA du Grand Saint-Dizier Der et Vallées,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,850.0,1128.0,536.0,919.0
+EPCI,200027308,52,CC d'Auberive Vingeanne et Montsaugeonnais,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,60.0,69.0,36.0,59.0
+EPCI,200070332,52,CC des Savoir-Faire,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,101.0,157.0,76.0,126.0
+EPCI,245200597,52,CC des Trois Forêts,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,25.0,68.0,31.0,44.0
+EPCI,200044253,52,CC du Bassin de Joinville en Champagne,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,127.0,164.0,81.0,135.0
+EPCI,200072999,52,CC du Grand Langres,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,283.0,430.0,192.0,343.0
+EPCI,200069664,52,CC Meuse Rognon,Haute-Marne,exact,janvier 2025 - décembre 2025,27/03/26,90.0,108.0,66.0,64.0
+EPCI,,52,Autres,Haute-Marne,,janvier 2025 - décembre 2025,27/03/26,4.0,2.0,,2.0
+DEP,51,51,Marne,Marne,,janvier 2025 - décembre 2025,27/03/26,19583.0,16687.0,6327.0,19861.0
+EPCI,200066876,51,CA de Châlons-en-Champagne,Marne,exact,janvier 2025 - décembre 2025,27/03/26,2875.0,2791.0,1258.0,2769.0
+EPCI,200067684,51,"CA Epernay, Coteaux et Plaine de Champagne",Marne,exact,janvier 2025 - décembre 2025,27/03/26,1138.0,1131.0,500.0,1182.0
+EPCI,200067379,51,CC Côtes de Champagne et Val de Saulx,Marne,exact,janvier 2025 - décembre 2025,27/03/26,55.0,66.0,27.0,59.0
+EPCI,245100888,51,CC de la Brie Champenoise,Marne,exact,janvier 2025 - décembre 2025,27/03/26,99.0,70.0,19.0,89.0
+EPCI,245100615,51,CC de la Grande Vallée de la Marne,Marne,exact,janvier 2025 - décembre 2025,27/03/26,115.0,157.0,58.0,152.0
+EPCI,200043438,51,CC de la Moivre à la Coole,Marne,exact,janvier 2025 - décembre 2025,27/03/26,26.0,22.0,12.0,20.0
+EPCI,200042620,51,CC de la Région de Suippes,Marne,exact,janvier 2025 - décembre 2025,27/03/26,75.0,99.0,48.0,72.0
+EPCI,200042703,51,CC de l'Argonne Champenoise,Marne,exact,janvier 2025 - décembre 2025,27/03/26,62.0,120.0,45.0,97.0
+EPCI,200066835,51,CC de Sézanne-Sud Ouest Marnais,Marne,exact,janvier 2025 - décembre 2025,27/03/26,353.0,433.0,113.0,417.0
+EPCI,200066850,51,CC des Paysages de la Champagne,Marne,exact,janvier 2025 - décembre 2025,27/03/26,89.0,96.0,28.0,98.0
+EPCI,200034718,51,"CC de Vitry, Champagne et Der",Marne,exact,janvier 2025 - décembre 2025,27/03/26,617.0,652.0,308.0,613.0
+EPCI,245100979,51,CC du Sud Marnais,Marne,exact,janvier 2025 - décembre 2025,27/03/26,88.0,107.0,34.0,102.0
+EPCI,200042992,51,CC Perthois-Bocage et Der,Marne,exact,janvier 2025 - décembre 2025,27/03/26,11.0,10.0,4.0,11.0
+EPCI,200067213,51,CU du Grand Reims,Marne,exact,janvier 2025 - décembre 2025,27/03/26,13977.0,10933.0,3873.0,14180.0
+EPCI,,51,Autres,Marne,,janvier 2025 - décembre 2025,27/03/26,3.0,,,
+DEP,2A,2A,Corse-du-Sud,Corse-du-Sud,,janvier 2025 - décembre 2025,27/03/26,4034.0,1758.0,274.0,4180.0
+EPCI,242010056,2A,CA du Pays Ajaccien,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,3040.0,1283.0,227.0,3096.0
+EPCI,242000503,2A,CC Celavu-Prunelli,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,16.0,7.0,1.0,14.0
+EPCI,242000495,2A,CC de l'Alta Rocca,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,53.0,42.0,,65.0
+EPCI,200038958,2A,CC de la Pieve de l'Ornano et du Taravo,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,30.0,15.0,,31.0
+EPCI,242010130,2A,CC du Sartenais Valinco Taravo,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,163.0,108.0,26.0,180.0
+EPCI,200040764,2A,CC du Sud Corse,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,710.0,281.0,17.0,768.0
+EPCI,200067049,2A,CC Spelunca-Liamone,Corse-du-Sud,exact,janvier 2025 - décembre 2025,27/03/26,22.0,22.0,3.0,26.0
+EPCI,,2A,Autres,Corse-du-Sud,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,2B,2B,Haute-Corse,Haute-Corse,,janvier 2025 - décembre 2025,27/03/26,4047.0,2276.0,634.0,4186.0
+EPCI,242000354,2B,CA de Bastia,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,1924.0,1082.0,340.0,2017.0
+EPCI,242020105,2B,CC de Calvi Balagne,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,306.0,154.0,36.0,302.0
+EPCI,200033827,2B,CC de Fium'Orbu Castellu,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,181.0,128.0,28.0,191.0
+EPCI,200073252,2B,CC de la Castagniccia-Casinca,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,299.0,193.0,49.0,342.0
+EPCI,200034205,2B,CC de la Costa Verde,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,97.0,54.0,12.0,106.0
+EPCI,200073104,2B,CC de l'Ile-Rousse - Balagne,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,145.0,78.0,10.0,161.0
+EPCI,200015162,2B,CC de l'Oriente,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,28.0,18.0,9.0,23.0
+EPCI,200036499,2B,CC de Marana-Golo,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,902.0,469.0,128.0,885.0
+EPCI,200042943,2B,CC du Cap Corse,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,13.0,9.0,,14.0
+EPCI,242020071,2B,CC du Centre Corse,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,63.0,41.0,12.0,54.0
+EPCI,200073120,2B,CC Nebbiu - Conca d'Oro,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,54.0,35.0,5.0,62.0
+EPCI,200073138,2B,CC Pasquale Paoli,Haute-Corse,exact,janvier 2025 - décembre 2025,27/03/26,35.0,15.0,5.0,29.0
+EPCI,,2B,Autres,Haute-Corse,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,25,25,Doubs,Doubs,,janvier 2025 - décembre 2025,27/03/26,12113.0,10473.0,4028.0,12235.0
+EPCI,200065647,25,CA Pays de Montbéliard Agglomération,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,3347.0,3263.0,1402.0,3332.0
+EPCI,242504488,25,CC Altitude 800,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,38.0,34.0,13.0,44.0
+EPCI,200068294,25,CC des Deux Vallées Vertes,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,104.0,142.0,48.0,131.0
+EPCI,200069565,25,CC des Lacs et Montagnes du Haut-Doubs,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,76.0,89.0,4.0,98.0
+EPCI,242504181,25,CC des Portes du Haut-Doubs,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,208.0,238.0,45.0,274.0
+EPCI,242504447,25,CC du Doubs Baumois,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,119.0,152.0,50.0,149.0
+EPCI,242500338,25,CC du Grand Pontarlier,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,918.0,691.0,146.0,982.0
+EPCI,200023075,25,CC du Pays de Maîche,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,125.0,157.0,60.0,115.0
+EPCI,242504496,25,CC du Plateau de Frasne et du Val de Drugeon,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,25.0,28.0,4.0,32.0
+EPCI,242504355,25,CC du Plateau de Russey,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,29.0,19.0,6.0,16.0
+EPCI,242504116,25,CC du Val de Morteau,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,317.0,300.0,75.0,323.0
+EPCI,200041887,25,CC du Val Marnaysien,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,17.0,13.0,1.0,16.0
+EPCI,242500320,25,CC Entre Doubs et Loue,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,13.0,6.0,,9.0
+EPCI,200068070,25,CC Loue-Lison,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,157.0,121.0,42.0,133.0
+EPCI,242500361,25,CU Grand Besançon Métropole,Doubs,exact,janvier 2025 - décembre 2025,27/03/26,6610.0,5199.0,2125.0,6562.0
+EPCI,,25,Autres,Doubs,,janvier 2025 - décembre 2025,27/03/26,10.0,21.0,7.0,19.0
+DEP,70,70,Haute-Saône,Haute-Saône,,janvier 2025 - décembre 2025,27/03/26,3453.0,3345.0,1155.0,3504.0
+EPCI,247000011,70,CA de Vesoul,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,1280.0,1037.0,372.0,1276.0
+EPCI,200041721,70,CC de la Haute Comté,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,136.0,163.0,71.0,121.0
+EPCI,247000854,70,CC des 1000 étangs,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,71.0,60.0,18.0,61.0
+EPCI,247000367,70,CC des Combes,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,37.0,26.0,4.0,31.0
+EPCI,200036150,70,CC des Hauts du Val de Saône,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,40.0,31.0,12.0,36.0
+EPCI,247000698,70,CC des Monts de Gy,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,38.0,54.0,10.0,57.0
+EPCI,247000623,70,CC des Quatre Rivières,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,45.0,46.0,12.0,50.0
+EPCI,247000664,70,CC du Pays de Lure,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,326.0,346.0,115.0,334.0
+EPCI,247000755,70,CC du Pays de Luxeuil,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,208.0,251.0,84.0,245.0
+EPCI,200041853,70,CC du Pays de Montbozon et du Chanois,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,22.0,37.0,9.0,35.0
+EPCI,247000714,70,CC du Pays de Villersexel,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,43.0,45.0,8.0,49.0
+EPCI,247000722,70,CC du Pays d'Héricourt,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,465.0,451.0,178.0,411.0
+EPCI,247000706,70,CC du Pays Riolais,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,231.0,231.0,51.0,265.0
+EPCI,200041861,70,CC du Triangle Vert,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,25.0,19.0,6.0,21.0
+EPCI,200041887,70,CC du Val Marnaysien,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,59.0,86.0,26.0,78.0
+EPCI,247000821,70,CC Rahin et Chérimont,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,93.0,92.0,29.0,96.0
+EPCI,200041879,70,CC Terres de Saône,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,93.0,114.0,56.0,90.0
+EPCI,200036549,70,CC Val de Gray,Haute-Saône,exact,janvier 2025 - décembre 2025,27/03/26,239.0,256.0,94.0,247.0
+EPCI,,70,Autres,Haute-Saône,,janvier 2025 - décembre 2025,27/03/26,2.0,,,1.0
+DEP,39,39,Jura,Jura,,janvier 2025 - décembre 2025,27/03/26,4182.0,3802.0,1357.0,4219.0
+EPCI,200010650,39,CA du Grand Dole,Jura,exact,janvier 2025 - décembre 2025,27/03/26,1511.0,1324.0,483.0,1583.0
+EPCI,200071116,39,CA ECLA  (Espace Communautaire Lons Agglomération),Jura,exact,janvier 2025 - décembre 2025,27/03/26,1052.0,900.0,307.0,1074.0
+EPCI,200071595,39,"CC Arbois, Poligny, Salins, Coeur du Jura",Jura,exact,janvier 2025 - décembre 2025,27/03/26,206.0,218.0,90.0,211.0
+EPCI,200069615,39,CC Bresse Haute Seille,Jura,exact,janvier 2025 - décembre 2025,27/03/26,99.0,90.0,25.0,102.0
+EPCI,200069623,39,CC Champagnole Nozeroy Jura,Jura,exact,janvier 2025 - décembre 2025,27/03/26,309.0,279.0,101.0,293.0
+EPCI,243901089,39,CC de la Plaine Jurassienne,Jura,exact,janvier 2025 - décembre 2025,27/03/26,44.0,38.0,7.0,44.0
+EPCI,243900354,39,CC de la Station des Rousses-Haut Jura,Jura,exact,janvier 2025 - décembre 2025,27/03/26,103.0,82.0,27.0,87.0
+EPCI,243900420,39,CC du Val d'Amour,Jura,exact,janvier 2025 - décembre 2025,27/03/26,54.0,37.0,12.0,40.0
+EPCI,243900479,39,CC Haut-Jura Arcade Communauté,Jura,exact,janvier 2025 - décembre 2025,27/03/26,156.0,178.0,64.0,147.0
+EPCI,200026573,39,CC Haut-Jura Saint-Claude,Jura,exact,janvier 2025 - décembre 2025,27/03/26,300.0,273.0,120.0,277.0
+EPCI,243900560,39,CC Jura Nord,Jura,exact,janvier 2025 - décembre 2025,27/03/26,70.0,67.0,25.0,64.0
+EPCI,243900610,39,CC la Grandvallière,Jura,exact,janvier 2025 - décembre 2025,27/03/26,41.0,34.0,12.0,36.0
+EPCI,200072056,39,CC Porte du Jura,Jura,exact,janvier 2025 - décembre 2025,27/03/26,72.0,72.0,17.0,72.0
+EPCI,200090579,39,CC Terre d'Émeraude Communauté,Jura,exact,janvier 2025 - décembre 2025,27/03/26,165.0,210.0,67.0,189.0
+EPCI,,39,Autres,Jura,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,90,90,Territoire de Belfort,Territoire de Belfort,,janvier 2025 - décembre 2025,27/03/26,3412.0,3578.0,1651.0,3467.0
+EPCI,200069052,90,CA Grand Belfort,Territoire de Belfort,exact,janvier 2025 - décembre 2025,27/03/26,3010.0,3109.0,1455.0,3038.0
+EPCI,200069060,90,CC des Vosges du Sud,Territoire de Belfort,exact,janvier 2025 - décembre 2025,27/03/26,116.0,119.0,50.0,113.0
+EPCI,249000241,90,CC du Sud Territoire,Territoire de Belfort,exact,janvier 2025 - décembre 2025,27/03/26,286.0,350.0,146.0,316.0
+EPCI,,90,Autres,Territoire de Belfort,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,971,971,Guadeloupe,Guadeloupe,,janvier 2025 - décembre 2025,27/03/26,15978.0,9138.0,2572.0,16521.0
+EPCI,200018653,971,CA CAP Excellence,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,8192.0,4333.0,1262.0,8357.0
+EPCI,249710062,971,CA du Nord Basse-Terre,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,2496.0,1572.0,442.0,2623.0
+EPCI,200044691,971,CA du Nord Grande Terre,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,1499.0,885.0,236.0,1564.0
+EPCI,249710070,971,CA Grand Sud Caraïbe,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,1663.0,1169.0,377.0,1780.0
+EPCI,200041507,971,CA La Riviéra du Levant,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,1948.0,1063.0,220.0,2019.0
+EPCI,249710047,971,CC de Marie-Galante,Guadeloupe,exact,janvier 2025 - décembre 2025,27/03/26,180.0,116.0,35.0,178.0
+EPCI,,971,Autres,Guadeloupe,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,973,973,Guyane,Guyane,,janvier 2025 - décembre 2025,27/03/26,14709.0,8188.0,2403.0,16450.0
+EPCI,249730045,973,CA du Centre Littoral,Guyane,exact,janvier 2025 - décembre 2025,27/03/26,9571.0,5349.0,1386.0,10776.0
+EPCI,249730052,973,CC de l'Est Guyanais,Guyane,exact,janvier 2025 - décembre 2025,27/03/26,121.0,123.0,25.0,152.0
+EPCI,249730037,973,CC de l'Ouest Guyanais,Guyane,exact,janvier 2025 - décembre 2025,27/03/26,3606.0,1821.0,784.0,3797.0
+EPCI,200027548,973,CC des Savanes,Guyane,exact,janvier 2025 - décembre 2025,27/03/26,1411.0,895.0,208.0,1725.0
+EPCI,,973,Autres,Guyane,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,27,27,Eure,Eure,,janvier 2025 - décembre 2025,27/03/26,17432.0,12183.0,3941.0,17988.0
+EPCI,200040277,27,CA Agglo du Pays de Dreux,Eure,exact,janvier 2025 - décembre 2025,27/03/26,277.0,242.0,63.0,313.0
+EPCI,200071454,27,CA Evreux Portes de Normandie,Eure,exact,janvier 2025 - décembre 2025,27/03/26,4889.0,3263.0,1126.0,5006.0
+EPCI,200089456,27,CA Seine-Eure,Eure,exact,janvier 2025 - décembre 2025,27/03/26,4060.0,2823.0,1005.0,4144.0
+EPCI,200072312,27,CA Seine Normandie Agglomération,Eure,exact,janvier 2025 - décembre 2025,27/03/26,2699.0,1606.0,439.0,2878.0
+EPCI,200065787,27,CC de Pont-Audemer / Val de Risle,Eure,exact,janvier 2025 - décembre 2025,27/03/26,911.0,748.0,265.0,941.0
+EPCI,242700276,27,CC du Pays de Conches,Eure,exact,janvier 2025 - décembre 2025,27/03/26,277.0,244.0,71.0,320.0
+EPCI,200066827,27,CC du Pays de Honfleur-Beuzeville,Eure,exact,janvier 2025 - décembre 2025,27/03/26,287.0,236.0,70.0,284.0
+EPCI,242700607,27,CC du Pays du Neubourg,Eure,exact,janvier 2025 - décembre 2025,27/03/26,306.0,180.0,54.0,272.0
+EPCI,200071843,27,CC du Vexin Normand,Eure,exact,janvier 2025 - décembre 2025,27/03/26,981.0,651.0,213.0,1006.0
+EPCI,200066413,27,CC Intercom Bernay Terres de Normandie,Eure,exact,janvier 2025 - décembre 2025,27/03/26,1047.0,792.0,246.0,1048.0
+EPCI,200066462,27,CC Interco Normandie Sud Eure,Eure,exact,janvier 2025 - décembre 2025,27/03/26,641.0,579.0,189.0,686.0
+EPCI,200066017,27,CC Lieuvin Pays d'Auge,Eure,exact,janvier 2025 - décembre 2025,27/03/26,189.0,145.0,34.0,182.0
+EPCI,200070142,27,CC Lyons Andelle,Eure,exact,janvier 2025 - décembre 2025,27/03/26,269.0,217.0,54.0,287.0
+EPCI,200066405,27,CC Roumois Seine,Eure,exact,janvier 2025 - décembre 2025,27/03/26,599.0,457.0,112.0,621.0
+EPCI,,27,Autres,Eure,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,76,76,Seine-Maritime,Seine-Maritime,,janvier 2025 - décembre 2025,27/03/26,52006.0,34529.0,11536.0,54223.0
+EPCI,200010700,76,CA Caux Seine Agglo,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,1814.0,1431.0,534.0,1839.0
+EPCI,247600786,76,CA de la Région Dieppoise,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,2851.0,1659.0,548.0,2916.0
+EPCI,200069821,76,CA Fécamp Caux Littoral Agglomération,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,1106.0,742.0,331.0,1012.0
+EPCI,200070068,76,CC Bray-Eawy,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,427.0,361.0,110.0,469.0
+EPCI,247600505,76,CC Campagne-de-Caux,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,98.0,58.0,17.0,99.0
+EPCI,247600646,76,CC Caux - Austreberthe,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,839.0,707.0,315.0,866.0
+EPCI,200069839,76,CC de la Côte d'Albâtre,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,441.0,368.0,130.0,481.0
+EPCI,247600604,76,CC de Londinières,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,41.0,36.0,5.0,45.0
+EPCI,200069730,76,CC des Quatre Rivières en Bray,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,482.0,420.0,101.0,519.0
+EPCI,247600588,76,CC des Villes Soeurs,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,782.0,493.0,92.0,794.0
+EPCI,247600729,76,CC Falaises du Talou,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,413.0,237.0,79.0,410.0
+EPCI,200070449,76,CC Inter-Caux-Vexin,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,412.0,275.0,78.0,419.0
+EPCI,200069722,76,CC Interrégionale Aumale - Blangy-sur-Bresle,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,320.0,298.0,86.0,337.0
+EPCI,200069847,76,CC Plateau de Caux,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,214.0,183.0,58.0,249.0
+EPCI,200068534,76,CC Terroir de Caux,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,422.0,302.0,86.0,433.0
+EPCI,247600620,76,CC Yvetot Normandie,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,792.0,609.0,185.0,834.0
+EPCI,200084952,76,Le Havre Seine Métropole,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,14300.0,8851.0,2849.0,14939.0
+EPCI,200023414,76,Métropole Rouen Normandie,Seine-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,26252.0,17499.0,5932.0,27562.0
+EPCI,,76,Autres,Seine-Maritime,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,91,91,Essonne,Essonne,,janvier 2025 - décembre 2025,27/03/26,71102.0,25138.0,6723.0,74188.0
+EPCI,200057859,91,CA Coeur d'Essonne Agglomération,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,10278.0,3852.0,970.0,10757.0
+EPCI,200056232,91,CA Communauté Paris-Saclay,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,18225.0,6137.0,1553.0,18837.0
+EPCI,200017846,91,CA Étampois Sud Essonne,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,1819.0,763.0,216.0,1884.0
+EPCI,200059228,91,CA Grand Paris Sud Seine Essonne Sénart,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,18078.0,6468.0,1757.0,18990.0
+EPCI,200058477,91,CA Val d'Yerres Val de Seine,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,7253.0,2404.0,619.0,7646.0
+EPCI,247800584,91,CA Versailles Grand Parc (CAVGP),Essonne,exact,janvier 2025 - décembre 2025,27/03/26,200.0,70.0,20.0,204.0
+EPCI,249100157,91,CC des 2 Vallées,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,174.0,86.0,10.0,182.0
+EPCI,249100074,91,CC du Pays de Limours (CCPL),Essonne,exact,janvier 2025 - décembre 2025,27/03/26,287.0,127.0,12.0,306.0
+EPCI,249100546,91,CC du Val d'Essonne (CCVE),Essonne,exact,janvier 2025 - décembre 2025,27/03/26,2190.0,1051.0,326.0,2343.0
+EPCI,249100553,91,CC Entre Juine et Renarde (CCEJR),Essonne,exact,janvier 2025 - décembre 2025,27/03/26,392.0,186.0,41.0,403.0
+EPCI,249100595,91,CC le Dourdannais en Hurepoix (CCDH),Essonne,exact,janvier 2025 - décembre 2025,27/03/26,708.0,294.0,72.0,738.0
+EPCI,247700644,91,CC l'Orée de la Brie,Essonne,exact,janvier 2025 - décembre 2025,27/03/26,91.0,40.0,20.0,95.0
+EPCI,200054781,91,Grand-Orly Seine Bièvre,Essonne,Grand Paris,janvier 2025 - décembre 2025,27/03/26,11407.0,3660.0,1107.0,11803.0
+EPCI,,91,Autres,Essonne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,92,92,Hauts-de-Seine,Hauts-de-Seine,,janvier 2025 - décembre 2025,27/03/26,129189.0,37491.0,10317.0,134059.0
+EPCI,200054781,92,Boucle Nord de Seine,Hauts-de-Seine,Grand Paris,janvier 2025 - décembre 2025,27/03/26,32930.0,8891.0,2373.0,34429.0
+EPCI,200054781,92,Grand Paris Seine Ouest,Hauts-de-Seine,Grand Paris,janvier 2025 - décembre 2025,27/03/26,20458.0,5990.0,1538.0,20840.0
+EPCI,200054781,92,Paris Ouest La Défense,Hauts-de-Seine,Grand Paris,janvier 2025 - décembre 2025,27/03/26,45118.0,13288.0,3572.0,46702.0
+EPCI,200054781,92,Vallée Sud-Grand Paris,Hauts-de-Seine,Grand Paris,janvier 2025 - décembre 2025,27/03/26,30683.0,9322.0,2834.0,32088.0
+EPCI,,92,Autres,Hauts-de-Seine,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,75,75,Paris,Paris,,janvier 2025 - décembre 2025,27/03/26,194739.0,58478.0,11629.0,205297.0
+EPCI,200054781,75,Paris,Paris,Grand Paris,janvier 2025 - décembre 2025,27/03/26,194739.0,58478.0,11629.0,205297.0
+EPCI,,75,Autres,Paris,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,77,77,Seine-et-Marne,Seine-et-Marne,,janvier 2025 - décembre 2025,27/03/26,74437.0,27972.0,6742.0,78421.0
+EPCI,200090504,77,CA Coulommiers Pays de Brie,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1895.0,881.0,218.0,2004.0
+EPCI,200072346,77,CA du Pays de Fontainebleau,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1789.0,816.0,160.0,1933.0
+EPCI,200072130,77,CA du Pays de Meaux,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,7524.0,2701.0,709.0,7882.0
+EPCI,200059228,77,CA Grand Paris Sud Seine Essonne Sénart,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,7336.0,2616.0,709.0,7687.0
+EPCI,247700594,77,CA Marne et Gondoire,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,7666.0,2611.0,609.0,8056.0
+EPCI,247700057,77,CA Melun Val de Seine,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,9986.0,3815.0,986.0,10340.0
+EPCI,200057958,77,CA Paris - Vallée de la Marne,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,17116.0,5821.0,1401.0,18318.0
+EPCI,200055655,77,CA Roissy Pays de France,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,6888.0,2289.0,547.0,7192.0
+EPCI,247700339,77,CA Val d'Europe Agglomération,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,4587.0,1769.0,378.0,4803.0
+EPCI,200040251,77,CC Bassée-Montois,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,157.0,97.0,23.0,164.0
+EPCI,200070779,77,CC Brie des Rivières et Châteaux,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,393.0,162.0,28.0,372.0
+EPCI,247700701,77,CC Brie Nangissienne,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,616.0,312.0,62.0,677.0
+EPCI,200072544,77,CC des Deux Morin,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,270.0,154.0,33.0,301.0
+EPCI,247700065,77,CC du Pays de l'Ourcq,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,203.0,92.0,22.0,201.0
+EPCI,200037133,77,CC du Provinois,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,876.0,458.0,108.0,940.0
+EPCI,200023919,77,CC Gâtinais Val de Loing,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,203.0,109.0,26.0,198.0
+EPCI,200023125,77,CC Les Portes Briardes Entre Villes et Forêts,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1601.0,681.0,136.0,1719.0
+EPCI,247700644,77,CC l'Orée de la Brie,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1270.0,475.0,93.0,1286.0
+EPCI,247700032,77,CC Moret Seine et Loing,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,682.0,384.0,112.0,732.0
+EPCI,247700107,77,CC Pays de Montereau,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1778.0,952.0,210.0,1955.0
+EPCI,200023240,77,CC Pays de Nemours,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,1015.0,511.0,126.0,1037.0
+EPCI,200033090,77,CC Plaines et Monts de France,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,298.0,135.0,27.0,310.0
+EPCI,200072874,77,CC Val Briard,Seine-et-Marne,exact,janvier 2025 - décembre 2025,27/03/26,288.0,131.0,19.0,314.0
+EPCI,,77,Autres,Seine-et-Marne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,93,93,Seine-Saint-Denis,Seine-Saint-Denis,,janvier 2025 - décembre 2025,27/03/26,144103.0,39621.0,10068.0,151118.0
+EPCI,200054781,93,Est Ensemble,Seine-Saint-Denis,Grand Paris,janvier 2025 - décembre 2025,27/03/26,43181.0,11025.0,3106.0,44850.0
+EPCI,200054781,93,Grand Paris Grand Est,Seine-Saint-Denis,Grand Paris,janvier 2025 - décembre 2025,27/03/26,28618.0,8398.0,1916.0,29930.0
+EPCI,200054781,93,Paris Terres d'Envol,Seine-Saint-Denis,Grand Paris,janvier 2025 - décembre 2025,27/03/26,29059.0,8738.0,2034.0,31114.0
+EPCI,200054781,93,Plaine Commune,Seine-Saint-Denis,Grand Paris,janvier 2025 - décembre 2025,27/03/26,43245.0,11460.0,3012.0,45224.0
+EPCI,,93,Autres,Seine-Saint-Denis,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,94,94,Val-de-Marne,Val-de-Marne,,janvier 2025 - décembre 2025,27/03/26,114549.0,33632.0,8205.0,120784.0
+EPCI,200054781,94,Grand-Orly Seine Bièvre,Val-de-Marne,Grand Paris,janvier 2025 - décembre 2025,27/03/26,51397.0,14335.0,3658.0,54392.0
+EPCI,200054781,94,Grand Paris Sud Est Avenir,Val-de-Marne,Grand Paris,janvier 2025 - décembre 2025,27/03/26,27138.0,8882.0,2113.0,28911.0
+EPCI,200054781,94,Paris Est Marne et Bois,Val-de-Marne,Grand Paris,janvier 2025 - décembre 2025,27/03/26,36014.0,10415.0,2434.0,37481.0
+EPCI,,94,Autres,Val-de-Marne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,95,95,Val-d'Oise,Val-d'Oise,,janvier 2025 - décembre 2025,27/03/26,87299.0,25819.0,5944.0,91299.0
+EPCI,200054781,95,Boucle Nord de Seine,Val-d'Oise,Grand Paris,janvier 2025 - décembre 2025,27/03/26,8635.0,2404.0,566.0,9272.0
+EPCI,249500109,95,CA de Cergy-Pontoise,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,16520.0,5262.0,1265.0,17237.0
+EPCI,200056380,95,CA Plaine Vallée,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,11553.0,3264.0,800.0,11922.0
+EPCI,200055655,95,CA Roissy Pays de France,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,21876.0,6326.0,1494.0,22919.0
+EPCI,200058519,95,CA Saint Germain Boucles de Seine,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,3705.0,953.0,248.0,3834.0
+EPCI,200058485,95,CA Val Parisis,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,19261.0,5350.0,1191.0,19966.0
+EPCI,200073013,95,CC Carnelle Pays-de-France,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,786.0,324.0,46.0,824.0
+EPCI,249500455,95,CC de la Vallée de l'Oise et des Trois Forêts,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,1652.0,600.0,103.0,1755.0
+EPCI,249500489,95,CC du Haut Val d'Oise,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,2365.0,911.0,165.0,2573.0
+EPCI,249500513,95,CC du Vexin-Val de Seine,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,361.0,195.0,35.0,390.0
+EPCI,249500430,95,CC Sausseron Impressionnistes,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,295.0,105.0,17.0,292.0
+EPCI,200035970,95,CC Vexin Centre,Val-d'Oise,exact,janvier 2025 - décembre 2025,27/03/26,290.0,125.0,14.0,315.0
+EPCI,,95,Autres,Val-d'Oise,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,78,78,Yvelines,Yvelines,,janvier 2025 - décembre 2025,27/03/26,75928.0,26434.0,7634.0,78827.0
+EPCI,249500109,78,CA de Cergy-Pontoise,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,129.0,52.0,14.0,145.0
+EPCI,200058782,78,CA de Saint Quentin en Yvelines,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,15473.0,5039.0,1523.0,15984.0
+EPCI,200073344,78,CA Rambouillet Territoires,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,2053.0,1033.0,274.0,2183.0
+EPCI,200058519,78,CA Saint Germain Boucles de Seine,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,15781.0,4807.0,1411.0,16103.0
+EPCI,247800584,78,CA Versailles Grand Parc (CAVGP),Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,14699.0,5483.0,1312.0,15381.0
+EPCI,247800618,78,CC Coeur d'Yvelines,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,646.0,253.0,65.0,653.0
+EPCI,200033173,78,CC de la Haute Vallée de Chevreuse,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,598.0,220.0,79.0,599.0
+EPCI,247800550,78,CC du Pays Houdanais (CCPH),Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,384.0,168.0,29.0,391.0
+EPCI,200034130,78,CC Gally Mauldre,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,268.0,90.0,39.0,244.0
+EPCI,200071074,78,CC Les Portes de l'Ile de France,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,554.0,302.0,71.0,613.0
+EPCI,200059889,78,CU Grand Paris Seine et Oise,Yvelines,exact,janvier 2025 - décembre 2025,27/03/26,25343.0,8987.0,2817.0,26531.0
+EPCI,,78,Autres,Yvelines,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,11,11,Aude,Aude,,janvier 2025 - décembre 2025,27/03/26,11693.0,7112.0,1730.0,12150.0
+EPCI,200035715,11,CA Carcassonne Agglo,Aude,exact,janvier 2025 - décembre 2025,27/03/26,3481.0,2216.0,606.0,3542.0
+EPCI,241100593,11,CA Le Grand Narbonne,Aude,exact,janvier 2025 - décembre 2025,27/03/26,6099.0,3250.0,737.0,6325.0
+EPCI,200035855,11,CC Castelnaudary Lauragais Audois,Aude,exact,janvier 2025 - décembre 2025,27/03/26,696.0,507.0,119.0,735.0
+EPCI,200070365,11,CC Corbières Salanque Méditerranée,Aude,exact,janvier 2025 - décembre 2025,27/03/26,49.0,34.0,9.0,50.0
+EPCI,200042463,11,CC de la Montagne Noire,Aude,exact,janvier 2025 - décembre 2025,27/03/26,61.0,43.0,11.0,59.0
+EPCI,200071926,11,CC du Limouxin,Aude,exact,janvier 2025 - décembre 2025,27/03/26,410.0,405.0,112.0,504.0
+EPCI,200035707,11,CC Piège Lauragais Malepère,Aude,exact,janvier 2025 - décembre 2025,27/03/26,218.0,190.0,46.0,249.0
+EPCI,200043776,11,CC Pyrénées audoises,Aude,exact,janvier 2025 - décembre 2025,27/03/26,136.0,105.0,35.0,128.0
+EPCI,200035863,11,"CC Région Lézignanaise, Corbières et Minervois",Aude,exact,janvier 2025 - décembre 2025,27/03/26,543.0,362.0,55.0,558.0
+EPCI,,11,Autres,Aude,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,30,30,Gard,Gard,,janvier 2025 - décembre 2025,27/03/26,24000.0,14137.0,3800.0,25249.0
+EPCI,200066918,30,CA Alès Agglomération,Gard,exact,janvier 2025 - décembre 2025,27/03/26,3856.0,2764.0,901.0,4026.0
+EPCI,243000643,30,CA de Nîmes Métropole,Gard,exact,janvier 2025 - décembre 2025,27/03/26,11661.0,6255.0,1642.0,12246.0
+EPCI,200034692,30,CA du Gard Rhodanien,Gard,exact,janvier 2025 - décembre 2025,27/03/26,1638.0,1160.0,360.0,1687.0
+EPCI,248400251,30,CA du Grand Avignon (COGA),Gard,exact,janvier 2025 - décembre 2025,27/03/26,1551.0,998.0,173.0,1692.0
+EPCI,243000585,30,CC Beaucaire Terre d'Argence,Gard,exact,janvier 2025 - décembre 2025,27/03/26,1064.0,550.0,161.0,1113.0
+EPCI,200034601,30,CC Causses Aigoual Cévennes,Gard,exact,janvier 2025 - décembre 2025,27/03/26,24.0,22.0,3.0,31.0
+EPCI,200035129,30,CC de Cèze Cévennes,Gard,exact,janvier 2025 - décembre 2025,27/03/26,258.0,219.0,82.0,273.0
+EPCI,243000593,30,CC de Petite Camargue,Gard,exact,janvier 2025 - décembre 2025,27/03/26,876.0,460.0,155.0,876.0
+EPCI,243000296,30,CC du Pays de Sommières,Gard,exact,janvier 2025 - décembre 2025,27/03/26,544.0,264.0,53.0,560.0
+EPCI,243000270,30,CC du Pays Viganais,Gard,exact,janvier 2025 - décembre 2025,27/03/26,135.0,111.0,20.0,153.0
+EPCI,200034411,30,CC du Piémont Cévenol,Gard,exact,janvier 2025 - décembre 2025,27/03/26,219.0,127.0,29.0,216.0
+EPCI,243000684,30,CC du Pont du Gard,Gard,exact,janvier 2025 - décembre 2025,27/03/26,326.0,192.0,70.0,325.0
+EPCI,200034379,30,CC Pays d'Uzès,Gard,exact,janvier 2025 - décembre 2025,27/03/26,389.0,237.0,47.0,428.0
+EPCI,243000569,30,"CC Rhony, Vistre, Vidourle",Gard,exact,janvier 2025 - décembre 2025,27/03/26,643.0,354.0,52.0,690.0
+EPCI,243000650,30,CC Terre de Camargue,Gard,exact,janvier 2025 - décembre 2025,27/03/26,811.0,420.0,52.0,929.0
+EPCI,,30,Autres,Gard,,janvier 2025 - décembre 2025,27/03/26,5.0,4.0,,4.0
+DEP,34,34,Hérault,Hérault,,janvier 2025 - décembre 2025,27/03/26,61140.0,28844.0,6255.0,65469.0
+EPCI,243400769,34,CA de Béziers-Méditerranée,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,6681.0,4028.0,1104.0,7187.0
+EPCI,243400470,34,CA du Pays de l'Or,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,2179.0,870.0,183.0,2275.0
+EPCI,243400819,34,CA Hérault-Méditerranée,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,2997.0,1696.0,362.0,3306.0
+EPCI,243400520,34,CA Lunel Agglo,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,1999.0,807.0,113.0,2100.0
+EPCI,200066355,34,CA Sète Agglopôle Méditerranée,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,6424.0,2760.0,669.0,6766.0
+EPCI,243400736,34,CC des Cévennes Gangeoises et Suménoises,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,191.0,101.0,17.0,195.0
+EPCI,243400355,34,CC du Clermontais,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,690.0,432.0,56.0,816.0
+EPCI,200022986,34,CC du Grand Pic Saint-Loup,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,846.0,391.0,74.0,922.0
+EPCI,200066553,34,CC du Haut-Languedoc,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,18.0,5.0,3.0,10.0
+EPCI,200066348,34,CC du Minervois au Caroux,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,100.0,76.0,14.0,108.0
+EPCI,200042646,34,CC Grand Orb Communauté de Communes en Languedoc,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,270.0,158.0,38.0,268.0
+EPCI,243400488,34,CC la Domitienne,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,671.0,429.0,95.0,741.0
+EPCI,200071058,34,CC Les Avant-Monts,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,316.0,153.0,31.0,304.0
+EPCI,200017341,34,CC Lodévois et Larzac,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,266.0,112.0,23.0,258.0
+EPCI,200042653,34,CC Sud-Hérault,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,232.0,126.0,16.0,220.0
+EPCI,243400694,34,CC Vallée de l'Hérault,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,762.0,351.0,47.0,817.0
+EPCI,243400017,34,Montpellier Méditerranée Métropole,Hérault,exact,janvier 2025 - décembre 2025,27/03/26,36498.0,16349.0,3410.0,39176.0
+EPCI,,34,Autres,Hérault,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,48,48,Lozère,Lozère,,janvier 2025 - décembre 2025,27/03/26,1215.0,1166.0,336.0,1183.0
+EPCI,200069268,48,CC Aubrac Lot Causses Tarn,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,71.0,70.0,22.0,70.0
+EPCI,244800405,48,CC Coeur de Lozère,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,669.0,567.0,176.0,593.0
+EPCI,200069136,48,CC des Cévennes au Mont Lozère,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,42.0,21.0,3.0,31.0
+EPCI,200069144,48,CC des Hautes Terres de l'Aubrac,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,21.0,34.0,9.0,27.0
+EPCI,200069185,48,CC des Terres d'Apcher-Margeride-Aubrac,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,110.0,143.0,43.0,129.0
+EPCI,244800470,48,CC du Gévaudan,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,106.0,109.0,27.0,122.0
+EPCI,200006930,48,CC du Haut Allier Margeride,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,47.0,51.0,11.0,47.0
+EPCI,200069151,48,CC Gorges Causses Cévennes,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,93.0,104.0,25.0,107.0
+EPCI,200069128,48,CC Mont Lozère,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,34.0,34.0,13.0,32.0
+EPCI,200069102,48,CC Randon - Margeride,Lozère,exact,janvier 2025 - décembre 2025,27/03/26,15.0,26.0,7.0,21.0
+EPCI,,48,Autres,Lozère,,janvier 2025 - décembre 2025,27/03/26,7.0,7.0,,4.0
+DEP,66,66,Pyrénées Orientales,Pyrénées Orientales,,janvier 2025 - décembre 2025,27/03/26,18864.0,11112.0,2290.0,20326.0
+EPCI,246600423,66,CC Agly Fenouillèdes,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,55.0,47.0,14.0,51.0
+EPCI,200049211,66,CC Conflent-Canigó,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,325.0,222.0,48.0,332.0
+EPCI,200070365,66,CC Corbières Salanque Méditerranée,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,708.0,481.0,92.0,825.0
+EPCI,200043602,66,"CC des Albères, de la Côte Vermeille et de l'Illibéris",Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,1945.0,1117.0,224.0,2124.0
+EPCI,246600449,66,CC des Aspres,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,689.0,459.0,168.0,670.0
+EPCI,246600548,66,CC du Haut Vallespir,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,160.0,80.0,17.0,146.0
+EPCI,246600373,66,CC du Vallespir,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,563.0,331.0,56.0,589.0
+EPCI,246600464,66,CC Pyrénées Catalanes,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,136.0,124.0,28.0,140.0
+EPCI,246600399,66,CC Pyrénées Cerdagne,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,173.0,132.0,29.0,195.0
+EPCI,246600415,66,CC Roussillon-Conflent,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,282.0,152.0,34.0,286.0
+EPCI,246600282,66,CC Sud-Roussillon,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,638.0,336.0,48.0,681.0
+EPCI,200027183,66,CU Perpignan Méditerranée Métropole,Pyrénées Orientales,exact,janvier 2025 - décembre 2025,27/03/26,13190.0,7631.0,1532.0,14287.0
+EPCI,,66,Autres,Pyrénées Orientales,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,19,19,Corrèze,Corrèze,,janvier 2025 - décembre 2025,27/03/26,4056.0,3556.0,1062.0,4285.0
+EPCI,200043172,19,CA du Bassin de Brive,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,2461.0,2088.0,569.0,2699.0
+EPCI,241927201,19,CA Tulle Agglo,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,615.0,533.0,179.0,569.0
+EPCI,241900133,19,CC de Ventadour - Egletons - Monédières,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,119.0,125.0,62.0,113.0
+EPCI,200066603,19,CC du Pays de Lubersac-Pompadour,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,83.0,88.0,31.0,92.0
+EPCI,241927243,19,CC du Pays d'Uzerche,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,113.0,122.0,42.0,122.0
+EPCI,200066744,19,CC Haute-Corrèze Communauté,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,432.0,381.0,116.0,460.0
+EPCI,200066769,19,CC Midi Corrézien,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,88.0,80.0,23.0,87.0
+EPCI,200066645,19,CC Vézère-Monédières-Millesources,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,52.0,48.0,25.0,33.0
+EPCI,200066751,19,CC Xaintrie Val'Dordogne,Corrèze,exact,janvier 2025 - décembre 2025,27/03/26,93.0,91.0,15.0,110.0
+EPCI,,19,Autres,Corrèze,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,23,23,Creuse,Creuse,,janvier 2025 - décembre 2025,27/03/26,1334.0,1509.0,559.0,1448.0
+EPCI,200034825,23,CA du Grand Guéret,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,616.0,640.0,220.0,671.0
+EPCI,200067544,23,CC Creuse Confluence,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,109.0,139.0,53.0,125.0
+EPCI,200044014,23,CC Creuse Grand Sud,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,163.0,185.0,86.0,162.0
+EPCI,200067189,23,CC Creuse Sud Ouest,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,72.0,111.0,51.0,77.0
+EPCI,242320000,23,CC de Bénévent Grand Bourg,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,36.0,53.0,20.0,44.0
+EPCI,242320109,23,CC du Pays Dunois,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,40.0,49.0,16.0,45.0
+EPCI,242300135,23,CC du Pays Sostranien,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,201.0,210.0,65.0,219.0
+EPCI,200067593,23,CC Marche et Combraille en Aquitaine,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,58.0,54.0,26.0,50.0
+EPCI,200041556,23,CC Portes de la Creuse en Marche,Creuse,exact,janvier 2025 - décembre 2025,27/03/26,33.0,39.0,14.0,33.0
+EPCI,,23,Autres,Creuse,,janvier 2025 - décembre 2025,27/03/26,6.0,29.0,8.0,22.0
+DEP,87,87,Haute-Vienne,Haute-Vienne,,janvier 2025 - décembre 2025,27/03/26,8559.0,6361.0,2339.0,8375.0
+EPCI,248719338,87,CC Briance-Combade,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,26.0,26.0,8.0,26.0
+EPCI,200040814,87,CC Briance Sud Haute Vienne,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,50.0,66.0,28.0,63.0
+EPCI,248719361,87,CC de Noblat,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,80.0,69.0,31.0,69.0
+EPCI,248719353,87,CC des Portes de Vassivière,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,30.0,21.0,13.0,18.0
+EPCI,248700189,87,CC du Pays de Saint Yrieix,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,144.0,116.0,33.0,141.0
+EPCI,248719288,87,CC du Val de Vienne,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,210.0,142.0,50.0,196.0
+EPCI,200066512,87,CC Élan Limousin Avenir Nature,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,209.0,207.0,81.0,212.0
+EPCI,248719262,87,CC Gartempe - Saint Pardoux,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,27.0,19.0,2.0,26.0
+EPCI,200071942,87,CC Haut Limousin en Marche,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,168.0,199.0,73.0,191.0
+EPCI,200066520,87,CC Ouest Limousin,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,35.0,45.0,10.0,51.0
+EPCI,200070506,87,CC Pays de Nexon Monts de Chalus,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,70.0,60.0,15.0,66.0
+EPCI,200059400,87,CC Porte Océane du Limousin,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,445.0,394.0,146.0,439.0
+EPCI,248719312,87,CU Limoges Métropole,Haute-Vienne,exact,janvier 2025 - décembre 2025,27/03/26,7065.0,4997.0,1849.0,6877.0
+EPCI,,87,Autres,Haute-Vienne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,54,54,Meurthe-et-Moselle,Meurthe-et-Moselle,,janvier 2025 - décembre 2025,27/03/26,16460.0,13012.0,4435.0,17373.0
+EPCI,200070290,54,CC Coeur du Pays Haut,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,180.0,167.0,30.0,210.0
+EPCI,200070589,54,CC de Seille et Grand Couronné,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,47.0,34.0,16.0,40.0
+EPCI,245400189,54,CC des Pays du Sel et du Vermois,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,313.0,294.0,104.0,345.0
+EPCI,200069433,54,CC de Vezouze en Piémont,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,42.0,36.0,10.0,40.0
+EPCI,245400601,54,CC du Bassin de Pompey,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,791.0,659.0,294.0,776.0
+EPCI,200041515,54,CC du Bassin de Pont-à-Mousson,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,697.0,655.0,201.0,767.0
+EPCI,245400510,54,CC du Pays de Colombey et du Sud Toulois,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,30.0,33.0,6.0,37.0
+EPCI,200035772,54,CC du Pays du Saintois,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,41.0,26.0,11.0,28.0
+EPCI,245701404,54,CC du Pays Haut Val d'Alzette,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,299.0,272.0,94.0,321.0
+EPCI,200070324,54,CC du Territoire de Lunéville à Baccarat,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,480.0,566.0,199.0,529.0
+EPCI,200070738,54,CC Mad et Moselle,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,10.0,14.0,2.0,15.0
+EPCI,200067643,54,CC Meurthe Mortagne Moselle,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,175.0,192.0,59.0,210.0
+EPCI,245400171,54,CC Moselle et Madon,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,347.0,205.0,75.0,282.0
+EPCI,200070845,54,CC Orne Lorraine Confluences,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,967.0,795.0,229.0,1000.0
+EPCI,200043693,54,CC Terre Lorraine du Longuyonnais,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,83.0,65.0,20.0,85.0
+EPCI,200070563,54,CC Terres Touloises,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,704.0,640.0,207.0,790.0
+EPCI,245400262,54,Grand Longwy Agglomération,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,1978.0,1400.0,576.0,2012.0
+EPCI,245400676,54,Métropole du Grand Nancy,Meurthe-et-Moselle,exact,janvier 2025 - décembre 2025,27/03/26,9269.0,6955.0,2299.0,9880.0
+EPCI,,54,Autres,Meurthe-et-Moselle,,janvier 2025 - décembre 2025,27/03/26,7.0,4.0,3.0,6.0
+DEP,55,55,Meuse,Meuse,,janvier 2025 - décembre 2025,27/03/26,2400.0,2637.0,1018.0,2558.0
+EPCI,200033025,55,CA de Bar-le-Duc - Sud Meuse,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,775.0,894.0,432.0,766.0
+EPCI,200049187,55,CA du Grand Verdun,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,726.0,758.0,250.0,841.0
+EPCI,200066116,55,CC Argonne-Meuse,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,71.0,36.0,14.0,47.0
+EPCI,200066157,55,CC de Commercy - Void - Vaucouleurs,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,284.0,318.0,141.0,285.0
+EPCI,200066173,55,CC de Damvillers Spincourt,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,36.0,43.0,7.0,52.0
+EPCI,200066108,55,CC des Portes de Meuse,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,82.0,87.0,29.0,78.0
+EPCI,245501259,55,CC du Pays de Montmédy,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,66.0,92.0,36.0,72.0
+EPCI,245501184,55,CC du Pays de Revigny-sur-Ornain,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,61.0,90.0,29.0,78.0
+EPCI,200066132,55,CC du Pays de Stenay et du Val Dunois,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,39.0,61.0,15.0,53.0
+EPCI,245501242,55,CC du Pays d'Étain,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,81.0,79.0,18.0,94.0
+EPCI,245500327,55,CC du Sammiellois,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,84.0,92.0,30.0,93.0
+EPCI,200066165,55,CC Val de Meuse - Voie Sacrée,Meuse,exact,janvier 2025 - décembre 2025,27/03/26,65.0,60.0,13.0,71.0
+EPCI,,55,Autres,Meuse,,janvier 2025 - décembre 2025,27/03/26,30.0,27.0,4.0,28.0
+DEP,57,57,Moselle,Moselle,,janvier 2025 - décembre 2025,27/03/26,24753.0,17967.0,5285.0,26659.0
+EPCI,245700372,57,CA de Forbach Porte de France,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,943.0,894.0,285.0,1019.0
+EPCI,,57,CA du Val de Fensch,Moselle,,janvier 2025 - décembre 2025,27/03/26,1884.0,1394.0,490.0,2087.0
+EPCI,,57,CA Portes de France-Thionville,Moselle,,janvier 2025 - décembre 2025,27/03/26,3753.0,2526.0,773.0,4034.0
+EPCI,200067502,57,CA Saint-Avold Synergie,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,640.0,578.0,194.0,648.0
+EPCI,200070746,57,CA Sarreguemines Confluences,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,617.0,580.0,180.0,655.0
+EPCI,200067486,57,CC Bouzonvillois-Trois Frontières,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,103.0,79.0,12.0,137.0
+EPCI,245700695,57,CC de Cattenom et Environs,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,168.0,98.0,21.0,167.0
+EPCI,245700398,57,CC de Freyming-Merlebach,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,288.0,240.0,60.0,291.0
+EPCI,245701354,57,CC de l'Arc Mosellan,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,228.0,170.0,50.0,258.0
+EPCI,245700133,57,CC du District Urbain de Faulquemont (DUF),Moselle,exact,janvier 2025 - décembre 2025,27/03/26,184.0,173.0,54.0,200.0
+EPCI,200069441,57,CC du Pays de Bitche,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,70.0,78.0,22.0,71.0
+EPCI,245700950,57,CC du Pays de Phalsbourg,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,92.0,77.0,23.0,84.0
+EPCI,245701404,57,CC du Pays Haut Val d'Alzette,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,273.0,228.0,47.0,326.0
+EPCI,245701271,57,CC du Pays Orne Moselle,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,1293.0,934.0,337.0,1342.0
+EPCI,245701206,57,CC du Saulnois,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,93.0,126.0,27.0,123.0
+EPCI,200039907,57,CC du Sud Messin,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,117.0,90.0,21.0,126.0
+EPCI,245701164,57,CC du Warndt,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,302.0,312.0,90.0,329.0
+EPCI,200067957,57,CC Haut Chemin - Pays de Pange,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,41.0,35.0,7.0,53.0
+EPCI,200067650,57,CC Houve - Pays Boulageois,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,181.0,168.0,57.0,190.0
+EPCI,200070738,57,CC Mad et Moselle,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,85.0,73.0,17.0,105.0
+EPCI,200039949,57,CC Rives de Moselle,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,1472.0,1043.0,313.0,1595.0
+EPCI,200068146,57,CC Sarrebourg Moselle Sud,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,309.0,310.0,64.0,359.0
+EPCI,200039865,57,Metz Métropole,Moselle,exact,janvier 2025 - décembre 2025,27/03/26,11617.0,7761.0,2141.0,12460.0
+EPCI,,57,Autres,Moselle,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,88,88,Vosges,Vosges,,janvier 2025 - décembre 2025,27/03/26,5460.0,5386.0,2486.0,5312.0
+EPCI,200068757,88,CA d'Epinal,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,2461.0,2362.0,1099.0,2429.0
+EPCI,200071066,88,CA de Saint-Dié-des-Vosges,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,1119.0,1006.0,447.0,1064.0
+EPCI,200042000,88,CC Bruyères-Vallons des Vosges,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,99.0,122.0,48.0,119.0
+EPCI,200068377,88,CC de la Porte des Vosges Méridionales,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,507.0,457.0,184.0,507.0
+EPCI,200005957,88,CC de la Région de Rambervillers,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,53.0,66.0,35.0,60.0
+EPCI,200068559,88,CC de l'Ouest Vosgien,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,269.0,316.0,149.0,273.0
+EPCI,200068369,88,CC de Mirecourt Dompaire,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,174.0,260.0,144.0,156.0
+EPCI,200033868,88,CC des Ballons des Hautes-Vosges,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,89.0,148.0,84.0,96.0
+EPCI,200096634,88,CC des Hautes Vosges,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,169.0,158.0,80.0,149.0
+EPCI,200068773,88,CC des Vosges côté Sud Ouest,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,42.0,64.0,37.0,35.0
+EPCI,200096642,88,CC Gérardmer Hautes Vosges,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,226.0,198.0,74.0,206.0
+EPCI,200068682,88,CC Terre d'Eau,Vosges,exact,janvier 2025 - décembre 2025,27/03/26,252.0,229.0,105.0,218.0
+EPCI,,88,Autres,Vosges,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,972,972,Martinique,Martinique,,janvier 2025 - décembre 2025,27/03/26,14987.0,7431.0,1940.0,15767.0
+EPCI,249720053,972,CA de l'Espace Sud de la Martinique,Martinique,exact,janvier 2025 - décembre 2025,27/03/26,3799.0,1851.0,448.0,4009.0
+EPCI,249720061,972,CA du Centre de la Martinique,Martinique,exact,janvier 2025 - décembre 2025,27/03/26,8181.0,3980.0,1086.0,8526.0
+EPCI,200041788,972,CA du Pays Nord Martinique,Martinique,exact,janvier 2025 - décembre 2025,27/03/26,3007.0,1600.0,406.0,3232.0
+EPCI,,972,Autres,Martinique,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,976,976,Mayotte,Mayotte,,janvier 2025 - décembre 2025,27/03/26,3327.0,1410.0,192.0,3881.0
+EPCI,200060457,976,CA de Dembeni / Mamoudzou,Mayotte,exact,janvier 2025 - décembre 2025,27/03/26,1938.0,806.0,121.0,2246.0
+EPCI,200060465,976,CA du Grand Nord de Mayotte,Mayotte,exact,janvier 2025 - décembre 2025,27/03/26,305.0,102.0,8.0,365.0
+EPCI,200050532,976,CC de Petite-Terre,Mayotte,exact,janvier 2025 - décembre 2025,27/03/26,653.0,219.0,7.0,723.0
+EPCI,200059871,976,CC du Centre-Ouest,Mayotte,exact,janvier 2025 - décembre 2025,27/03/26,295.0,192.0,47.0,371.0
+EPCI,200060473,976,CC du Sud,Mayotte,exact,janvier 2025 - décembre 2025,27/03/26,136.0,91.0,9.0,176.0
+EPCI,,976,Autres,Mayotte,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,09,09,Ariège,Ariège,,janvier 2025 - décembre 2025,27/03/26,2337.0,1888.0,351.0,2607.0
+EPCI,200067791,09,CA L'Agglo Foix-Varilhes,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,710.0,452.0,99.0,676.0
+EPCI,200066223,09,CC Arize Lèze,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,55.0,43.0,4.0,59.0
+EPCI,200067940,09,CC Couserans-Pyrénées,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,262.0,248.0,33.0,321.0
+EPCI,200066363,09,CC de la Haute Ariège,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,109.0,98.0,25.0,121.0
+EPCI,200066231,09,CC des Portes d'Ariège Pyrénées,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,871.0,680.0,124.0,995.0
+EPCI,200044469,09,CC du Pays de Mirepoix,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,105.0,136.0,11.0,165.0
+EPCI,240900431,09,CC du Pays de Tarascon,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,97.0,97.0,27.0,120.0
+EPCI,240900464,09,CC du Pays d'Olmes,Ariège,exact,janvier 2025 - décembre 2025,27/03/26,128.0,134.0,28.0,150.0
+EPCI,,09,Autres,Ariège,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,12,12,Aveyron,Aveyron,,janvier 2025 - décembre 2025,27/03/26,3361.0,3287.0,903.0,3867.0
+EPCI,241200187,12,CA Rodez Agglomération,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,1473.0,1279.0,397.0,1591.0
+EPCI,200067171,12,"CC Aubrac, Carladez et Viadène",Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,30.0,60.0,13.0,53.0
+EPCI,241200807,12,CC Aveyron Bas Ségala Viaur,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,33.0,29.0,15.0,31.0
+EPCI,200067478,12,CC Comtal Lot et Truyère,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,112.0,86.0,26.0,100.0
+EPCI,241200641,12,CC Conques-Marcillac,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,34.0,27.0,7.0,36.0
+EPCI,200067064,12,CC Decazeville Communauté,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,205.0,260.0,92.0,234.0
+EPCI,241200914,12,CC de la Muse et des Raspes du Tarn,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,15.0,48.0,6.0,41.0
+EPCI,,12,CC de Lévézou Pareloup,Aveyron,,janvier 2025 - décembre 2025,27/03/26,22.0,25.0,10.0,22.0
+EPCI,241200567,12,CC de Millau Grands Causses,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,652.0,689.0,122.0,893.0
+EPCI,200068484,12,CC des Causses à l'Aubrac,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,69.0,62.0,6.0,75.0
+EPCI,,12,CC du Pays de Salars,Aveyron,,janvier 2025 - décembre 2025,27/03/26,24.0,36.0,20.0,27.0
+EPCI,241200625,12,CC du Pays Rignacois,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,25.0,23.0,10.0,21.0
+EPCI,241200674,12,CC du Plateau de Montbazens,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,29.0,24.0,10.0,22.0
+EPCI,200067361,12,CC Grand-Figeac,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,60.0,42.0,11.0,54.0
+EPCI,241200906,12,CC Larzac et Vallées,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,60.0,44.0,13.0,56.0
+EPCI,200067163,12,"CC Monts, Rance et Rougier",Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,24.0,30.0,10.0,23.0
+EPCI,200067155,12,"CC Saint Affricain, Roquefort, Sept Vallons",Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,131.0,182.0,61.0,160.0
+EPCI,200069383,12,Ouest Aveyron Communauté,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,275.0,257.0,42.0,336.0
+EPCI,200068831,12,Pays Ségali Communauté,Aveyron,exact,janvier 2025 - décembre 2025,27/03/26,78.0,66.0,27.0,75.0
+EPCI,,12,Autres,Aveyron,,janvier 2025 - décembre 2025,27/03/26,10.0,18.0,5.0,17.0
+DEP,32,32,Gers,Gers,,janvier 2025 - décembre 2025,27/03/26,3059.0,2423.0,691.0,3286.0
+EPCI,200066926,32,CA Grand Auch Coeur de Gascogne,Gers,exact,janvier 2025 - décembre 2025,27/03/26,1222.0,880.0,243.0,1282.0
+EPCI,200035632,32,CC Armagnac Adour,Gers,exact,janvier 2025 - décembre 2025,27/03/26,61.0,63.0,23.0,68.0
+EPCI,243200607,32,CC Artagnan de Fezensac,Gers,exact,janvier 2025 - décembre 2025,27/03/26,46.0,51.0,12.0,67.0
+EPCI,200035756,32,CC Astarac Arros en Gascogne,Gers,exact,janvier 2025 - décembre 2025,27/03/26,43.0,47.0,12.0,51.0
+EPCI,200034726,32,CC Bastides de Lomagne,Gers,exact,janvier 2025 - décembre 2025,27/03/26,74.0,70.0,24.0,77.0
+EPCI,243200508,32,CC Bastides et Vallons du Gers,Gers,exact,janvier 2025 - décembre 2025,27/03/26,81.0,62.0,15.0,89.0
+EPCI,243200425,32,CC Coeur d'Astarac en Gascogne,Gers,exact,janvier 2025 - décembre 2025,27/03/26,111.0,127.0,34.0,145.0
+EPCI,200030435,32,CC d'Aire-sur-l'Adour,Gers,exact,janvier 2025 - décembre 2025,27/03/26,26.0,18.0,5.0,28.0
+EPCI,200023620,32,CC de la Gascogne Toulousaine,Gers,exact,janvier 2025 - décembre 2025,27/03/26,328.0,251.0,66.0,368.0
+EPCI,243200391,32,CC de la Lomagne Gersoise,Gers,exact,janvier 2025 - décembre 2025,27/03/26,237.0,202.0,52.0,266.0
+EPCI,243200417,32,CC de la Tenarèze,Gers,exact,janvier 2025 - décembre 2025,27/03/26,270.0,160.0,79.0,225.0
+EPCI,200042372,32,CC des Coteaux Arrats Gimone,Gers,exact,janvier 2025 - décembre 2025,27/03/26,152.0,157.0,58.0,172.0
+EPCI,243200409,32,CC du Bas Armagnac,Gers,exact,janvier 2025 - décembre 2025,27/03/26,129.0,74.0,19.0,99.0
+EPCI,243200458,32,CC du Grand Armagnac,Gers,exact,janvier 2025 - décembre 2025,27/03/26,119.0,129.0,17.0,166.0
+EPCI,243200599,32,CC du Saves,Gers,exact,janvier 2025 - décembre 2025,27/03/26,91.0,77.0,10.0,113.0
+EPCI,200072320,32,CC Val de Gers,Gers,exact,janvier 2025 - décembre 2025,27/03/26,68.0,55.0,22.0,70.0
+EPCI,,32,Autres,Gers,,janvier 2025 - décembre 2025,27/03/26,1.0,,,
+DEP,31,31,Haute-Garonne,Haute-Garonne,,janvier 2025 - décembre 2025,27/03/26,60727.0,35030.0,10402.0,62644.0
+EPCI,243100633,31,CA du Sicoval,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,3394.0,2250.0,908.0,3450.0
+EPCI,200068641,31,CA Le Muretain Agglo,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,4112.0,2502.0,692.0,4349.0
+EPCI,243100567,31,CC Aux sources du Canal du Midi,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,272.0,251.0,61.0,338.0
+EPCI,200073146,31,CC Cagire Garonne Salat,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,147.0,110.0,24.0,148.0
+EPCI,200068815,31,CC Coeur de Garonne,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,435.0,284.0,53.0,465.0
+EPCI,200072643,31,CC Coeur et Coteaux du Comminges,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,774.0,569.0,105.0,864.0
+EPCI,243100815,31,CC des Coteaux Bellevue,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,269.0,202.0,54.0,312.0
+EPCI,243100732,31,CC des Coteaux du Girou,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,221.0,169.0,63.0,210.0
+EPCI,200071314,31,CC des Hauts-Tolosans,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,558.0,346.0,129.0,549.0
+EPCI,200071298,31,CC des Terres du Lauragais,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,503.0,281.0,70.0,465.0
+EPCI,200068807,31,CC du Bassin Auterivain Haut-Garonnais,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,561.0,314.0,78.0,571.0
+EPCI,200034957,31,CC du Frontonnais,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,493.0,378.0,96.0,543.0
+EPCI,200066819,31,CC du Volvestre,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,471.0,301.0,79.0,480.0
+EPCI,200072635,31,CC Pyrénées Haut Garonnaises,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,123.0,111.0,23.0,147.0
+EPCI,243100773,31,CC Val'Aïgo,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,378.0,210.0,58.0,360.0
+EPCI,243100781,31,Le Grand Ouest Toulousain,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,1264.0,696.0,227.0,1285.0
+EPCI,243100518,31,Toulouse Métropole,Haute-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,46749.0,26055.0,7681.0,48107.0
+EPCI,,31,Autres,Haute-Garonne,,janvier 2025 - décembre 2025,27/03/26,3.0,1.0,1.0,1.0
+DEP,65,65,Hautes-Pyrénées,Hautes-Pyrénées,,janvier 2025 - décembre 2025,27/03/26,4769.0,4005.0,1110.0,5046.0
+EPCI,200069300,65,CA Tarbes-Lourdes-Pyrénées,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,3715.0,3149.0,920.0,3986.0
+EPCI,200072106,65,CC Adour Madiran,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,195.0,130.0,35.0,175.0
+EPCI,246500573,65,CC Aure Louron,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,59.0,60.0,16.0,61.0
+EPCI,246500482,65,CC de la Haute-Bigorre,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,264.0,243.0,55.0,297.0
+EPCI,200070803,65,CC des Coteaux du Val d'Arros,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,23.0,25.0,4.0,28.0
+EPCI,200070795,65,CC du Pays de Trie et du Magnoac,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,23.0,29.0,5.0,34.0
+EPCI,200070787,65,CC du Plateau de Lannemezan,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,246.0,179.0,37.0,221.0
+EPCI,200070811,65,CC Pyrénées Vallées des Gaves,Hautes-Pyrénées,exact,janvier 2025 - décembre 2025,27/03/26,235.0,180.0,38.0,228.0
+EPCI,,65,Autres,Hautes-Pyrénées,,janvier 2025 - décembre 2025,27/03/26,9.0,10.0,,16.0
+DEP,46,46,Lot,Lot,,janvier 2025 - décembre 2025,27/03/26,2428.0,2080.0,493.0,2640.0
+EPCI,200023737,46,CA du Grand Cahors,Lot,exact,janvier 2025 - décembre 2025,27/03/26,1129.0,907.0,256.0,1180.0
+EPCI,200066371,46,CC Causses et Vallée de la Dordogne,Lot,exact,janvier 2025 - décembre 2025,27/03/26,467.0,399.0,78.0,512.0
+EPCI,200035327,46,CC Cazals-Salviac,Lot,exact,janvier 2025 - décembre 2025,27/03/26,18.0,20.0,2.0,25.0
+EPCI,244600433,46,CC de la Vallée du Lot et du Vignoble,Lot,exact,janvier 2025 - décembre 2025,27/03/26,115.0,98.0,13.0,137.0
+EPCI,244600573,46,CC du Causse de Labastide Murat,Lot,exact,janvier 2025 - décembre 2025,27/03/26,17.0,16.0,4.0,20.0
+EPCI,244600532,46,CC du Pays de Lalbenque-Limogne,Lot,exact,janvier 2025 - décembre 2025,27/03/26,39.0,31.0,1.0,44.0
+EPCI,200039519,46,CC du Quercy Blanc,Lot,exact,janvier 2025 - décembre 2025,27/03/26,37.0,32.0,2.0,43.0
+EPCI,200067361,46,CC Grand-Figeac,Lot,exact,janvier 2025 - décembre 2025,27/03/26,484.0,492.0,117.0,561.0
+EPCI,244600482,46,CC Quercy - Bouriane,Lot,exact,janvier 2025 - décembre 2025,27/03/26,122.0,85.0,20.0,118.0
+EPCI,,46,Autres,Lot,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,81,81,Tarn,Tarn,,janvier 2025 - décembre 2025,27/03/26,6709.0,6004.0,1967.0,7559.0
+EPCI,248100430,81,CA de Castres Mazamet,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,1646.0,1337.0,384.0,1770.0
+EPCI,248100737,81,CA de l'Albigeois (C2A),Tarn,exact,janvier 2025 - décembre 2025,27/03/26,2552.0,2225.0,891.0,2713.0
+EPCI,200066124,81,CA Gaillac-Graulhet,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,1079.0,975.0,286.0,1293.0
+EPCI,243100567,81,CC Aux sources du Canal du Midi,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,35.0,29.0,4.0,39.0
+EPCI,200040905,81,CC Carmausin-Ségala,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,415.0,406.0,198.0,419.0
+EPCI,200034049,81,CC Centre Tarn,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,96.0,280.0,23.0,314.0
+EPCI,200034031,81,CC des Monts d'Alban et du Villefranchois,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,11.0,8.0,4.0,10.0
+EPCI,200066553,81,CC du Haut-Languedoc,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,14.0,14.0,5.0,12.0
+EPCI,200034056,81,CC du Lautrécois et du Pays d'Agout,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,26.0,16.0,3.0,27.0
+EPCI,248100158,81,CC du Sor et de l'Agout,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,165.0,123.0,23.0,177.0
+EPCI,200066561,81,CC Sidobre Vals et Plateaux,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,40.0,56.0,22.0,45.0
+EPCI,200034023,81,CC Tarn-Agout,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,564.0,481.0,105.0,682.0
+EPCI,248100745,81,CC Thoré Montagne Noire,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,19.0,21.0,9.0,21.0
+EPCI,248100497,81,CC Val 81,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,11.0,8.0,4.0,8.0
+EPCI,200034064,81,Communauté de communes du Cordais et du Causse,Tarn,exact,janvier 2025 - décembre 2025,27/03/26,36.0,25.0,6.0,29.0
+EPCI,,81,Autres,Tarn,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,82,82,Tarn-et-Garonne,Tarn-et-Garonne,,janvier 2025 - décembre 2025,27/03/26,5674.0,3824.0,847.0,6021.0
+EPCI,248200099,82,CA Grand Montauban,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,3368.0,2080.0,442.0,3543.0
+EPCI,248200065,82,CC de la Lomagne Tarn-et-Garonnaise,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,54.0,44.0,9.0,48.0
+EPCI,248200016,82,CC des Deux Rives,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,177.0,142.0,38.0,174.0
+EPCI,200067122,82,CC du Pays de Lafrançaise,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,70.0,44.0,10.0,62.0
+EPCI,200040418,82,CC du Pays de Serres en Quercy,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,32.0,30.0,7.0,34.0
+EPCI,248200057,82,CC du Quercy Caussadais,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,329.0,214.0,74.0,317.0
+EPCI,248200107,82,CC du Quercy Rouergue et des Gorges de l'Aveyron,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,47.0,54.0,11.0,67.0
+EPCI,200066652,82,CC Grand Sud Tarn-et-Garonne,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,672.0,488.0,92.0,745.0
+EPCI,200066884,82,CC Quercy Vert-Aveyron,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,274.0,240.0,56.0,343.0
+EPCI,200066322,82,CC Terres des Confluences,Tarn-et-Garonne,exact,janvier 2025 - décembre 2025,27/03/26,651.0,488.0,108.0,688.0
+EPCI,,82,Autres,Tarn-et-Garonne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,59,59,Nord,Nord,,janvier 2025 - décembre 2025,27/03/26,121649.0,63458.0,20755.0,125765.0
+EPCI,200040947,59,CA Coeur de Flandre,Nord,exact,janvier 2025 - décembre 2025,27/03/26,2488.0,1338.0,353.0,2490.0
+EPCI,245901152,59,CA Coeur d'Ostrevent,Nord,exact,janvier 2025 - décembre 2025,27/03/26,2514.0,1635.0,618.0,2670.0
+EPCI,200068500,59,CA de Cambrai,Nord,exact,janvier 2025 - décembre 2025,27/03/26,2183.0,1521.0,436.0,2238.0
+EPCI,200042190,59,CA de la Porte du Hainaut,Nord,exact,janvier 2025 - décembre 2025,27/03/26,5902.0,3525.0,1358.0,6101.0
+EPCI,200044618,59,CA Douaisis Agglo,Nord,exact,janvier 2025 - décembre 2025,27/03/26,7859.0,4800.0,1760.0,8113.0
+EPCI,200030633,59,CA du Caudrésis et du Catésis,Nord,exact,janvier 2025 - décembre 2025,27/03/26,1074.0,972.0,322.0,1189.0
+EPCI,200043396,59,CA Maubeuge Val de Sambre,Nord,exact,janvier 2025 - décembre 2025,27/03/26,4840.0,3471.0,1470.0,4933.0
+EPCI,245901160,59,CA Valenciennes Métropole,Nord,exact,janvier 2025 - décembre 2025,27/03/26,9054.0,5251.0,1795.0,9253.0
+EPCI,200043263,59,CC Coeur de l'Avesnois,Nord,exact,janvier 2025 - décembre 2025,27/03/26,338.0,364.0,146.0,368.0
+EPCI,200040954,59,CC des Hauts de Flandre,Nord,exact,janvier 2025 - décembre 2025,27/03/26,880.0,502.0,158.0,865.0
+EPCI,200043321,59,CC du Pays de Mormal,Nord,exact,janvier 2025 - décembre 2025,27/03/26,824.0,594.0,214.0,836.0
+EPCI,245901038,59,CC du Pays Solesmois,Nord,exact,janvier 2025 - décembre 2025,27/03/26,131.0,89.0,16.0,143.0
+EPCI,200043404,59,CC du Sud Avesnois,Nord,exact,janvier 2025 - décembre 2025,27/03/26,700.0,672.0,239.0,787.0
+EPCI,245900758,59,CC Flandre Lys,Nord,exact,janvier 2025 - décembre 2025,27/03/26,702.0,497.0,175.0,752.0
+EPCI,200041960,59,CC Pévèle-Carembault,Nord,exact,janvier 2025 - décembre 2025,27/03/26,2093.0,1215.0,331.0,2213.0
+EPCI,245900428,59,CU de Dunkerque,Nord,exact,janvier 2025 - décembre 2025,27/03/26,10766.0,6397.0,2121.0,11313.0
+EPCI,200093201,59,Métropole Européenne de Lille,Nord,exact,janvier 2025 - décembre 2025,27/03/26,69301.0,30615.0,9243.0,71501.0
+EPCI,,59,Autres,Nord,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,62,62,Pas-de-Calais,Pas-de-Calais,,janvier 2025 - décembre 2025,27/03/26,54181.0,36579.0,13749.0,56375.0
+EPCI,200072460,62,"CA de Béthune-Bruay, Artois-Lys Romane",Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,9391.0,6576.0,2511.0,9746.0
+EPCI,246200364,62,CA de Lens - Liévin,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,13091.0,8608.0,3821.0,13542.0
+EPCI,200069029,62,CA des Deux Baies en Montreuillois,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,2507.0,1327.0,376.0,2539.0
+EPCI,246200299,62,CA d'Hénin-Carvin,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,7210.0,4704.0,1856.0,7482.0
+EPCI,246200729,62,CA du Boulonnais,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,4946.0,3165.0,1281.0,5032.0
+EPCI,200069037,62,CA du Pays de Saint-Omer,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,3060.0,2137.0,742.0,3164.0
+EPCI,200090751,62,CA Grand Calais Terres et Mers,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,4345.0,2960.0,874.0,4535.0
+EPCI,200018083,62,CC de Desvres-Samer,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,314.0,187.0,58.0,313.0
+EPCI,246200844,62,CC de la Région d'Audruicq,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,483.0,304.0,76.0,476.0
+EPCI,246200380,62,CC de la Terre des Deux Caps,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,522.0,339.0,100.0,593.0
+EPCI,200044030,62,CC des 7 Vallées,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,427.0,285.0,64.0,422.0
+EPCI,200069482,62,CC des Campagnes de l'Artois,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,166.0,107.0,31.0,153.0
+EPCI,200069235,62,CC du Haut Pays du Montreuillois,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,125.0,99.0,20.0,130.0
+EPCI,246201016,62,CC du Pays de Lumbres,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,170.0,119.0,38.0,163.0
+EPCI,200035442,62,CC du Sud Artois,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,333.0,295.0,103.0,371.0
+EPCI,200069672,62,CC du Ternois,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,451.0,352.0,61.0,525.0
+EPCI,245900758,62,CC Flandre Lys,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,370.0,273.0,49.0,397.0
+EPCI,200044048,62,CC Osartis Marquion,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,776.0,576.0,175.0,796.0
+EPCI,200072478,62,CC Pays d'Opale,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,345.0,171.0,39.0,350.0
+EPCI,200033579,62,CU d'Arras,Pas-de-Calais,exact,janvier 2025 - décembre 2025,27/03/26,5149.0,3995.0,1474.0,5646.0
+EPCI,,62,Autres,Pas-de-Calais,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,44,44,Loire-Atlantique,Loire-Atlantique,,janvier 2025 - décembre 2025,27/03/26,59752.0,25504.0,8468.0,58824.0
+EPCI,200067635,44,CA Clisson Sèvre et Maine Agglo,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,927.0,454.0,112.0,893.0
+EPCI,244400610,44,CA de la Presqu'île de Guérande Atlantique (Cap Atlantique),Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,2259.0,1196.0,388.0,2275.0
+EPCI,244400644,44,CA de la Région Nazairienne et de l'Estuaire (CARENE),Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,6702.0,3102.0,1144.0,6645.0
+EPCI,200067346,44,CA Pornic Agglo Pays de Retz,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,1592.0,638.0,159.0,1513.0
+EPCI,243500741,44,CA Redon Agglomération,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,322.0,227.0,53.0,366.0
+EPCI,200072726,44,CC Châteaubriant-Derval,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,863.0,511.0,175.0,827.0
+EPCI,244400537,44,CC de Nozay,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,228.0,129.0,21.0,258.0
+EPCI,244400503,44,CC d'Erdre et Gesvres,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,1138.0,622.0,194.0,1178.0
+EPCI,244400552,44,CC du Pays d'Ancenis,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,1389.0,718.0,249.0,1311.0
+EPCI,244400453,44,CC du Pays de Blain,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,345.0,186.0,43.0,378.0
+EPCI,200000438,44,CC du Pays de Pontchâteau St-Gildas-des-Bois,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,591.0,250.0,90.0,492.0
+EPCI,244400586,44,CC du Sud Estuaire,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,677.0,315.0,82.0,675.0
+EPCI,200072734,44,CC Estuaire et Sillon,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,749.0,401.0,130.0,732.0
+EPCI,200067866,44,CC Sèvre et Loire,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,869.0,444.0,105.0,868.0
+EPCI,200071546,44,CC Sud Retz Atlantique,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,462.0,233.0,34.0,475.0
+EPCI,244400438,44,Grand Lieu Communauté,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,683.0,351.0,84.0,690.0
+EPCI,244400404,44,Nantes Métropole,Loire-Atlantique,exact,janvier 2025 - décembre 2025,27/03/26,39956.0,15727.0,5405.0,39248.0
+EPCI,,44,Autres,Loire-Atlantique,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,49,49,Maine-et-Loire,Maine-et-Loire,,janvier 2025 - décembre 2025,27/03/26,29845.0,17670.0,6029.0,29876.0
+EPCI,200071678,49,CA Cholet Agglomération,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,3191.0,2007.0,738.0,3179.0
+EPCI,200060010,49,CA Mauges Communauté,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,1602.0,1015.0,387.0,1516.0
+EPCI,200071876,49,CA Saumur Val de Loire,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,2719.0,1915.0,796.0,2665.0
+EPCI,244900809,49,CC Anjou Bleu Communauté,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,751.0,494.0,162.0,718.0
+EPCI,200068955,49,CC Anjou Loir et Sarthe,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,506.0,274.0,91.0,478.0
+EPCI,244900882,49,CC Baugeois Vallée,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,679.0,535.0,145.0,779.0
+EPCI,200071868,49,CC des Vallées du Haut-Anjou,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,688.0,422.0,130.0,696.0
+EPCI,244400552,49,CC du Pays d'Ancenis,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,84.0,36.0,10.0,72.0
+EPCI,200071553,49,CC Loire Layon Aubance,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,824.0,517.0,104.0,879.0
+EPCI,,49,Commune sans epci,Maine-et-Loire,,janvier 2025 - décembre 2025,27/03/26,234.0,136.0,47.0,203.0
+EPCI,244900015,49,CU Angers Loire Métropole,Maine-et-Loire,exact,janvier 2025 - décembre 2025,27/03/26,18567.0,10319.0,3419.0,18691.0
+EPCI,,49,Autres,Maine-et-Loire,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,53,53,Mayenne,Mayenne,,janvier 2025 - décembre 2025,27/03/26,6997.0,5196.0,1735.0,6902.0
+EPCI,200083392,53,CA Laval Agglomération,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,4210.0,2850.0,1039.0,4060.0
+EPCI,245300355,53,CC de l'Ernée,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,244.0,208.0,57.0,261.0
+EPCI,200033298,53,CC des Coëvrons,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,344.0,324.0,95.0,386.0
+EPCI,245300389,53,CC du Bocage Mayennais,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,183.0,184.0,47.0,185.0
+EPCI,200042182,53,CC du Mont des Avaloirs,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,211.0,183.0,59.0,191.0
+EPCI,245300447,53,CC du Pays de Château-Gontier,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,646.0,438.0,139.0,605.0
+EPCI,200048551,53,CC du Pays de Craon,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,413.0,291.0,78.0,392.0
+EPCI,245300223,53,CC du Pays de Meslay-Grez,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,163.0,120.0,34.0,155.0
+EPCI,200055887,53,CC Mayenne Communauté,Mayenne,exact,janvier 2025 - décembre 2025,27/03/26,578.0,586.0,186.0,653.0
+EPCI,,53,Autres,Mayenne,,janvier 2025 - décembre 2025,27/03/26,5.0,12.0,1.0,14.0
+DEP,72,72,Sarthe,Sarthe,,janvier 2025 - décembre 2025,27/03/26,14374.0,10190.0,3792.0,14624.0
+EPCI,200072718,72,CC de la Champagne Conlinoise et du Pays de Sillé,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,95.0,94.0,16.0,119.0
+EPCI,200072692,72,CC des Vallées de la Braye et de l'Anille,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,139.0,153.0,46.0,168.0
+EPCI,,72,CC du Pays de l'Huisne Sarthoise,Sarthe,,janvier 2025 - décembre 2025,27/03/26,432.0,365.0,141.0,447.0
+EPCI,247200348,72,CC du Pays Fléchois,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,636.0,486.0,219.0,624.0
+EPCI,247200090,72,CC du Pays Sabolien,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,774.0,614.0,200.0,833.0
+EPCI,247200421,72,CC du Sud Est Manceau,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,228.0,138.0,46.0,217.0
+EPCI,247200629,72,CC du Val de Sarthe,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,323.0,249.0,74.0,327.0
+EPCI,200072700,72,CC Haute Sarthe Alpes Mancelles,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,165.0,136.0,42.0,168.0
+EPCI,200072684,72,CC Le Gesnois Bilurien,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,325.0,216.0,61.0,316.0
+EPCI,200070373,72,CC Loir-Lucé-Bercé,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,313.0,252.0,123.0,295.0
+EPCI,200068963,72,CC Maine Coeur de Sarthe,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,199.0,129.0,44.0,185.0
+EPCI,200072676,72,CC Maine Saosnois,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,302.0,251.0,92.0,312.0
+EPCI,247200447,72,CC Orée de Bercé - Belinois,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,217.0,194.0,76.0,231.0
+EPCI,200073112,72,CC Sud Sarthe,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,165.0,173.0,68.0,180.0
+EPCI,246100663,72,CU d'Alençon,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,77.0,74.0,10.0,95.0
+EPCI,247200132,72,CU Le Mans Métropole,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,9862.0,6541.0,2492.0,9973.0
+EPCI,200040475,72,LBN Communauté,Sarthe,exact,janvier 2025 - décembre 2025,27/03/26,122.0,125.0,42.0,134.0
+EPCI,,72,Autres,Sarthe,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,85,85,Vendée,Vendée,,janvier 2025 - décembre 2025,27/03/26,17949.0,10205.0,2815.0,17466.0
+EPCI,200023778,85,CA du Pays de Saint-Gilles-Croix-de-Vie,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,1251.0,622.0,129.0,1211.0
+EPCI,248500589,85,CA La Roche-sur-Yon - Agglomération,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,4833.0,2596.0,869.0,4624.0
+EPCI,200071165,85,CA Les Sables d'Olonne Agglomération,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,2161.0,1019.0,237.0,2097.0
+EPCI,200070233,85,CA Terres de Montaigu,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,997.0,624.0,129.0,997.0
+EPCI,200071629,85,CC Challans-Gois Communauté,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,1347.0,797.0,182.0,1395.0
+EPCI,248500191,85,CC de l'Ile de Noirmoutier,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,220.0,113.0,15.0,228.0
+EPCI,200072882,85,CC de Vie et Boulogne,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,794.0,549.0,194.0,777.0
+EPCI,200071934,85,CC du Pays de Fontenay-Vendée,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,975.0,565.0,157.0,929.0
+EPCI,248500415,85,CC du Pays de la Châtaigneraie,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,167.0,161.0,42.0,193.0
+EPCI,248500662,85,CC du Pays de Mortagne,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,406.0,313.0,83.0,400.0
+EPCI,248500464,85,CC du Pays de Pouzauges,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,258.0,185.0,45.0,261.0
+EPCI,248500530,85,CC du Pays des Achards,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,327.0,162.0,38.0,282.0
+EPCI,200071918,85,CC du Pays de Saint-Fulgent - Les Essarts,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,431.0,323.0,73.0,463.0
+EPCI,248500621,85,CC du Pays des Herbiers,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,903.0,601.0,197.0,897.0
+EPCI,248500258,85,CC Océan Marais de Monts,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,558.0,262.0,50.0,525.0
+EPCI,248500340,85,CC Pays de Chantonnay,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,393.0,254.0,81.0,399.0
+EPCI,200073260,85,CC Sud Vendée Littoral,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,1100.0,657.0,200.0,1037.0
+EPCI,200071900,85,CC Vendée Grand Littoral,Vendée,exact,janvier 2025 - décembre 2025,27/03/26,547.0,270.0,65.0,507.0
+EPCI,248500563,85,"CC Vendée, Sèvre, Autise",Vendée,exact,janvier 2025 - décembre 2025,27/03/26,211.0,108.0,24.0,178.0
+EPCI,,85,Commune sans epci,Vendée,,janvier 2025 - décembre 2025,27/03/26,70.0,24.0,5.0,66.0
+EPCI,,85,Autres,Vendée,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,02,02,Aisne,Aisne,,janvier 2025 - décembre 2025,27/03/26,12378.0,10558.0,3917.0,12693.0
+EPCI,200071785,02,CA Chauny Tergnier La Fère,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,1195.0,1091.0,428.0,1200.0
+EPCI,200072031,02,CA de la Région de Château-Thierry,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,1705.0,1262.0,295.0,1901.0
+EPCI,200043495,02,CA du Pays de Laon,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,1637.0,1443.0,658.0,1549.0
+EPCI,200071892,02,CA du Saint-Quentinois,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,2894.0,2396.0,849.0,2924.0
+EPCI,240200576,02,CC de la Champagne Picarde,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,146.0,116.0,35.0,137.0
+EPCI,240200444,02,CC de la Thiérache du Centre,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,294.0,359.0,137.0,330.0
+EPCI,240200634,02,CC des Portes de la Thiérache,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,54.0,55.0,16.0,58.0
+EPCI,240200600,02,CC des Trois Rivières,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,383.0,387.0,144.0,389.0
+EPCI,240200584,02,CC du Canton de Charly-sur-Marne,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,121.0,83.0,22.0,133.0
+EPCI,240200519,02,CC du Canton d'Oulchy-le-Château,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,15.0,15.0,2.0,13.0
+EPCI,240200592,02,CC du Chemin des Dames,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,47.0,29.0,7.0,37.0
+EPCI,240200469,02,CC du Pays de la Serre,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,103.0,107.0,37.0,108.0
+EPCI,240200493,02,CC du Pays du Vermandois,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,233.0,251.0,98.0,238.0
+EPCI,240200501,02,CC du Val de l'Aisne,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,176.0,140.0,58.0,168.0
+EPCI,200040426,02,CC du Val de l'Oise,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,113.0,56.0,15.0,86.0
+EPCI,200071769,02,CC Picardie des Châteaux,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,112.0,169.0,71.0,148.0
+EPCI,200071991,02,CC Retz en Valois,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,647.0,548.0,189.0,687.0
+EPCI,200071983,02,CC Thiérache Sambre et Oise,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,195.0,211.0,86.0,206.0
+EPCI,240200477,02,GrandSoissons Agglomération,Aisne,exact,janvier 2025 - décembre 2025,27/03/26,2308.0,1840.0,770.0,2381.0
+EPCI,,02,Autres,Aisne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,60,60,Oise,Oise,,janvier 2025 - décembre 2025,27/03/26,30170.0,18418.0,5363.0,32539.0
+EPCI,200068047,60,CA Creil Sud Oise,Oise,exact,janvier 2025 - décembre 2025,27/03/26,7320.0,3276.0,1037.0,7663.0
+EPCI,200067965,60,CA de la Région de Compiègne et de la Basse Automne,Oise,exact,janvier 2025 - décembre 2025,27/03/26,4147.0,2817.0,840.0,4585.0
+EPCI,200067999,60,CA du Beauvaisis,Oise,exact,janvier 2025 - décembre 2025,27/03/26,4982.0,3048.0,824.0,5390.0
+EPCI,246000764,60,CC de l'Aire Cantilienne,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1612.0,873.0,159.0,1804.0
+EPCI,246000848,60,CC de la Picardie Verte,Oise,exact,janvier 2025 - décembre 2025,27/03/26,453.0,364.0,115.0,453.0
+EPCI,246000897,60,CC de la Plaine d'Estrées,Oise,exact,janvier 2025 - décembre 2025,27/03/26,206.0,149.0,33.0,230.0
+EPCI,200068005,60,CC de l'Oise Picarde,Oise,exact,janvier 2025 - décembre 2025,27/03/26,328.0,221.0,65.0,340.0
+EPCI,246000772,60,CC des Deux Vallées,Oise,exact,janvier 2025 - décembre 2025,27/03/26,541.0,565.0,258.0,578.0
+EPCI,246000749,60,CC des Lisières de l'Oise,Oise,exact,janvier 2025 - décembre 2025,27/03/26,121.0,107.0,28.0,131.0
+EPCI,246000921,60,CC des Pays d'Oise et d'Halatte,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1180.0,742.0,212.0,1290.0
+EPCI,246000582,60,CC des Sablons,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1032.0,617.0,165.0,1130.0
+EPCI,246000376,60,CC du Clermontois,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1155.0,827.0,265.0,1248.0
+EPCI,246000129,60,CC du Liancourtois,Oise,exact,janvier 2025 - décembre 2025,27/03/26,692.0,463.0,144.0,779.0
+EPCI,246000913,60,CC du Pays de Bray,Oise,exact,janvier 2025 - décembre 2025,27/03/26,260.0,285.0,94.0,309.0
+EPCI,246000855,60,CC du Pays des Sources,Oise,exact,janvier 2025 - décembre 2025,27/03/26,180.0,188.0,65.0,191.0
+EPCI,246000871,60,CC du Pays de Valois,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1697.0,994.0,221.0,1797.0
+EPCI,246000756,60,CC du Pays Noyonnais,Oise,exact,janvier 2025 - décembre 2025,27/03/26,640.0,556.0,183.0,683.0
+EPCI,246000566,60,CC du Plateau Picard,Oise,exact,janvier 2025 - décembre 2025,27/03/26,392.0,322.0,133.0,392.0
+EPCI,246000707,60,CC du Vexin-Thelle,Oise,exact,janvier 2025 - décembre 2025,27/03/26,219.0,188.0,56.0,256.0
+EPCI,200066975,60,CC Senlis Sud Oise,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1120.0,756.0,213.0,1261.0
+EPCI,200067973,60,CC Thelloise,Oise,exact,janvier 2025 - décembre 2025,27/03/26,1893.0,1060.0,253.0,2029.0
+EPCI,,60,Autres,Oise,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,80,80,Somme,Somme,,janvier 2025 - décembre 2025,27/03/26,18992.0,12373.0,3547.0,20334.0
+EPCI,248000531,80,CA Amiens Métropole,Somme,exact,janvier 2025 - décembre 2025,27/03/26,11603.0,7044.0,2105.0,12374.0
+EPCI,200070993,80,CA de la Baie de Somme,Somme,exact,janvier 2025 - décembre 2025,27/03/26,1819.0,1206.0,343.0,1907.0
+EPCI,200070969,80,CC Avre Luce Noye,Somme,exact,janvier 2025 - décembre 2025,27/03/26,220.0,158.0,35.0,244.0
+EPCI,200037059,80,CC de la Haute Somme (Combles - Péronne - Roisel),Somme,exact,janvier 2025 - décembre 2025,27/03/26,490.0,455.0,144.0,540.0
+EPCI,200070985,80,CC de l'Est de la Somme,Somme,exact,janvier 2025 - décembre 2025,27/03/26,304.0,299.0,68.0,373.0
+EPCI,247600588,80,CC des Villes Soeurs,Somme,exact,janvier 2025 - décembre 2025,27/03/26,429.0,375.0,83.0,503.0
+EPCI,200070977,80,CC du Grand Roye,Somme,exact,janvier 2025 - décembre 2025,27/03/26,638.0,470.0,131.0,650.0
+EPCI,248000747,80,CC du Pays du Coquelicot,Somme,exact,janvier 2025 - décembre 2025,27/03/26,437.0,329.0,76.0,491.0
+EPCI,200070951,80,CC du Territoire Nord Picardie,Somme,exact,janvier 2025 - décembre 2025,27/03/26,478.0,318.0,108.0,473.0
+EPCI,248000499,80,CC du Val de Somme,Somme,exact,janvier 2025 - décembre 2025,27/03/26,456.0,294.0,94.0,483.0
+EPCI,200070944,80,CC du Vimeu,Somme,exact,janvier 2025 - décembre 2025,27/03/26,473.0,319.0,79.0,517.0
+EPCI,200071223,80,CC Nièvre et Somme,Somme,exact,janvier 2025 - décembre 2025,27/03/26,562.0,303.0,93.0,570.0
+EPCI,200070936,80,CC Ponthieu-Marquenterre,Somme,exact,janvier 2025 - décembre 2025,27/03/26,397.0,339.0,50.0,527.0
+EPCI,200071181,80,CC Somme Sud-Ouest,Somme,exact,janvier 2025 - décembre 2025,27/03/26,393.0,240.0,53.0,380.0
+EPCI,200070928,80,CC Terre de Picardie,Somme,exact,janvier 2025 - décembre 2025,27/03/26,288.0,216.0,85.0,291.0
+EPCI,,80,Autres,Somme,,janvier 2025 - décembre 2025,27/03/26,5.0,8.0,,11.0
+DEP,16,16,Charente,Charente,,janvier 2025 - décembre 2025,27/03/26,7089.0,5288.0,1797.0,7110.0
+EPCI,200071827,16,CA du Grand Angoulême,Charente,exact,janvier 2025 - décembre 2025,27/03/26,4649.0,3391.0,1194.0,4671.0
+EPCI,200070514,16,CA du Grand Cognac,Charente,exact,janvier 2025 - décembre 2025,27/03/26,1244.0,1055.0,385.0,1305.0
+EPCI,200072023,16,CC Coeur de Charente,Charente,exact,janvier 2025 - décembre 2025,27/03/26,123.0,79.0,11.0,120.0
+EPCI,200072049,16,CC de Charente Limousine,Charente,exact,janvier 2025 - décembre 2025,27/03/26,293.0,256.0,88.0,295.0
+EPCI,200029734,16,CC des 4B Sud Charente,Charente,exact,janvier 2025 - décembre 2025,27/03/26,207.0,123.0,37.0,181.0
+EPCI,241600303,16,CC du Rouillacais,Charente,exact,janvier 2025 - décembre 2025,27/03/26,57.0,33.0,7.0,46.0
+EPCI,200068914,16,CC La Rochefoucauld Porte du Périgord,Charente,exact,janvier 2025 - décembre 2025,27/03/26,206.0,194.0,58.0,227.0
+EPCI,200070282,16,CC Lavalette Tude Dronne,Charente,exact,janvier 2025 - décembre 2025,27/03/26,100.0,64.0,7.0,106.0
+EPCI,200043016,16,CC Val de Charente,Charente,exact,janvier 2025 - décembre 2025,27/03/26,210.0,93.0,10.0,159.0
+EPCI,,16,Autres,Charente,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,17,17,Charente-Maritime,Charente-Maritime,,janvier 2025 - décembre 2025,27/03/26,22090.0,10379.0,2633.0,21715.0
+EPCI,241700434,17,CA de La Rochelle,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,11397.0,4859.0,1306.0,11171.0
+EPCI,200041762,17,CA Rochefort Océan,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,2293.0,1141.0,290.0,2286.0
+EPCI,241700640,17,CA Royan Atlantique,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,2739.0,1458.0,421.0,2726.0
+EPCI,200036473,17,"CA """"Saintes - Grandes Rives - L'Agglo""""",Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,1880.0,1028.0,322.0,1857.0
+EPCI,200041499,17,CC Aunis Atlantique,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,317.0,151.0,22.0,285.0
+EPCI,200041614,17,CC Aunis Sud,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,436.0,202.0,19.0,413.0
+EPCI,241700517,17,CC Coeur de Saintonge,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,53.0,30.0,4.0,53.0
+EPCI,241700632,17,CC de Gémozac et de la Saintonge Viticole,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,72.0,35.0,6.0,58.0
+EPCI,200041523,17,CC de la Haute Saintonge,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,744.0,459.0,55.0,748.0
+EPCI,241700459,17,CC de l'Ile de Ré,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,708.0,267.0,58.0,704.0
+EPCI,241700624,17,CC de l'Ile d'Oléron,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,600.0,280.0,54.0,584.0
+EPCI,241700699,17,CC du Bassin de Marennes,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,284.0,149.0,40.0,271.0
+EPCI,200041689,17,Vals de Saintonge Communauté,Charente-Maritime,exact,janvier 2025 - décembre 2025,27/03/26,567.0,320.0,36.0,559.0
+EPCI,,17,Autres,Charente-Maritime,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,79,79,Deux-Sèvres,Deux-Sèvres,,janvier 2025 - décembre 2025,27/03/26,7453.0,4747.0,1267.0,7644.0
+EPCI,200040244,79,CA du Bocage Bressuirais,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,1279.0,919.0,310.0,1324.0
+EPCI,200041317,79,CA du Niortais,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,4125.0,2382.0,570.0,4209.0
+EPCI,200041416,79,CC Airvaudais-Val du Thouet,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,88.0,64.0,17.0,97.0
+EPCI,200041333,79,CC de Parthenay-Gâtine,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,502.0,346.0,91.0,531.0
+EPCI,247900798,79,CC du Thouarsais,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,543.0,423.0,131.0,561.0
+EPCI,200041994,79,CC Haut Val de Sèvre,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,390.0,290.0,85.0,401.0
+EPCI,200069755,79,CC Mellois en Poitou,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,443.0,249.0,54.0,422.0
+EPCI,200069748,79,CC Val de Gâtine,Deux-Sèvres,exact,janvier 2025 - décembre 2025,27/03/26,83.0,74.0,9.0,99.0
+EPCI,,79,Autres,Deux-Sèvres,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,86,86,Vienne,Vienne,,janvier 2025 - décembre 2025,27/03/26,10194.0,7551.0,2617.0,10549.0
+EPCI,248600413,86,CA Grand Châtellerault,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,1679.0,1295.0,446.0,1781.0
+EPCI,200043628,86,CC des Vallées du Clain,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,283.0,197.0,55.0,282.0
+EPCI,200070035,86,CC du Civraisien en Poitou,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,220.0,172.0,66.0,226.0
+EPCI,200069763,86,CC du Haut Poitou,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,446.0,290.0,64.0,481.0
+EPCI,248600447,86,CC du Pays Loudunais,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,365.0,346.0,140.0,374.0
+EPCI,200070043,86,CC Vienne et Gartempe,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,339.0,273.0,109.0,323.0
+EPCI,200069854,86,CU du Grand Poitiers,Vienne,exact,janvier 2025 - décembre 2025,27/03/26,6862.0,4978.0,1737.0,7082.0
+EPCI,,86,Autres,Vienne,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,04,04,Alpes-de-Haute-Provence,Alpes-de-Haute-Provence,,janvier 2025 - décembre 2025,27/03/26,4380.0,3099.0,684.0,4840.0
+EPCI,200034700,04,CA Durance-Lubéron-Verdon Agglomération,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,2123.0,1314.0,249.0,2306.0
+EPCI,200067437,04,CA Provence-Alpes-Agglomération,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,1329.0,1034.0,289.0,1441.0
+EPCI,200068625,04,"CC Alpes-Provence-Verdon """"Sources de lumière""""",Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,106.0,97.0,24.0,120.0
+EPCI,200068765,04,CC du Sisteronais-Buëch,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,352.0,294.0,70.0,413.0
+EPCI,200071025,04,CC Haute-Provence - Pays de Banon,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,62.0,36.0,2.0,64.0
+EPCI,200071033,04,CC Jabron-Lure-Vançon-Durance,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,70.0,51.0,9.0,76.0
+EPCI,200040624,04,CC Pays d'Apt-Luberon,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,30.0,29.0,1.0,50.0
+EPCI,240400440,04,CC Pays Forcalquier et Montagne de Lure,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,225.0,168.0,18.0,284.0
+EPCI,200072304,04,CC Vallée de l'Ubaye - Serre-Ponçon,Alpes-de-Haute-Provence,exact,janvier 2025 - décembre 2025,27/03/26,81.0,74.0,22.0,83.0
+EPCI,,04,Autres,Alpes-de-Haute-Provence,,janvier 2025 - décembre 2025,27/03/26,2.0,2.0,,3.0
+DEP,06,06,Alpes-Maritimes,Alpes-Maritimes,,janvier 2025 - décembre 2025,27/03/26,56491.0,22709.0,3680.0,60699.0
+EPCI,200039915,06,CA Cannes Pays de Lérins,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,8734.0,3605.0,597.0,9355.0
+EPCI,240600551,06,CA de la Riviera Française,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,2979.0,1224.0,215.0,3210.0
+EPCI,240600585,06,CA de Sophia Antipolis,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,8377.0,3339.0,667.0,8965.0
+EPCI,200039857,06,CA du Pays de Grasse,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,3125.0,1530.0,253.0,3346.0
+EPCI,200039931,06,CC Alpes d'Azur,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,86.0,69.0,18.0,93.0
+EPCI,240600593,06,CC du Pays des Paillons,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,346.0,124.0,37.0,324.0
+EPCI,200030195,06,Métropole Nice Côte d'Azur,Alpes-Maritimes,exact,janvier 2025 - décembre 2025,27/03/26,32844.0,12818.0,1893.0,35406.0
+EPCI,,06,Autres,Alpes-Maritimes,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,13,13,Bouches-du-Rhône,Bouches-du-Rhône,,janvier 2025 - décembre 2025,27/03/26,111123.0,44600.0,8405.0,117089.0
+EPCI,241300417,13,CA d'Arles-Crau-Camargue-Montagnette,Bouches-du-Rhône,exact,janvier 2025 - décembre 2025,27/03/26,4136.0,2083.0,567.0,4348.0
+EPCI,200035087,13,CA Terre de Provence,Bouches-du-Rhône,exact,janvier 2025 - décembre 2025,27/03/26,2079.0,1080.0,158.0,2160.0
+EPCI,241300375,13,CC Vallée des Baux-Alpilles (CC VBA),Bouches-du-Rhône,exact,janvier 2025 - décembre 2025,27/03/26,585.0,281.0,37.0,622.0
+EPCI,200054807,13,Métropole d'Aix-Marseille-Provence,Bouches-du-Rhône,exact,janvier 2025 - décembre 2025,27/03/26,104323.0,41156.0,7643.0,109959.0
+EPCI,,13,Autres,Bouches-du-Rhône,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,05,05,Hautes-Alpes,Hautes-Alpes,,janvier 2025 - décembre 2025,27/03/26,3572.0,2342.0,531.0,3711.0
+EPCI,200067825,05,CA Gap-Tallard-Durance,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,1896.0,1125.0,256.0,1979.0
+EPCI,200067445,05,CC Buëch-Dévoluy,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,105.0,93.0,26.0,118.0
+EPCI,200068096,05,CC Champsaur-Valgaudemar,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,92.0,56.0,19.0,81.0
+EPCI,240500439,05,CC du Briançonnais,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,610.0,439.0,84.0,640.0
+EPCI,200067452,05,CC du Guillestrois et du Queyras,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,104.0,73.0,14.0,99.0
+EPCI,240500462,05,CC du Pays des Ecrins,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,70.0,72.0,24.0,80.0
+EPCI,200068765,05,CC du Sisteronais-Buëch,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,180.0,109.0,26.0,167.0
+EPCI,200067742,05,CC Serre-Ponçon,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,433.0,330.0,69.0,472.0
+EPCI,200067320,05,CC Serre-Ponçon Val d'Avance,Hautes-Alpes,exact,janvier 2025 - décembre 2025,27/03/26,82.0,45.0,13.0,75.0
+EPCI,,05,Autres,Hautes-Alpes,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,83,83,Var,Var,,janvier 2025 - décembre 2025,27/03/26,45625.0,21048.0,4511.0,48495.0
+EPCI,200068104,83,CA de la Provence Verte,Var,exact,janvier 2025 - décembre 2025,27/03/26,2191.0,1070.0,198.0,2312.0
+EPCI,200034700,83,CA Durance-Lubéron-Verdon Agglomération,Var,exact,janvier 2025 - décembre 2025,27/03/26,124.0,101.0,9.0,160.0
+EPCI,248300394,83,CA Sud Sainte Baume,Var,exact,janvier 2025 - décembre 2025,27/03/26,3211.0,1235.0,247.0,3259.0
+EPCI,248300550,83,CC Coeur du Var,Var,exact,janvier 2025 - décembre 2025,27/03/26,923.0,541.0,107.0,1001.0
+EPCI,248300410,83,CC de la Vallée du Gapeau,Var,exact,janvier 2025 - décembre 2025,27/03/26,1312.0,611.0,111.0,1375.0
+EPCI,200036077,83,CC du Golfe de Saint-Tropez,Var,exact,janvier 2025 - décembre 2025,27/03/26,2422.0,1004.0,91.0,2610.0
+EPCI,200004802,83,CC du Pays de Fayence,Var,exact,janvier 2025 - décembre 2025,27/03/26,311.0,144.0,10.0,338.0
+EPCI,200040210,83,CC Lacs et Gorges du Verdon,Var,exact,janvier 2025 - décembre 2025,27/03/26,78.0,46.0,4.0,85.0
+EPCI,200027100,83,CC Méditerranée Porte des Maures,Var,exact,janvier 2025 - décembre 2025,27/03/26,1633.0,672.0,160.0,1656.0
+EPCI,200040202,83,CC Provence Verdon,Var,exact,janvier 2025 - décembre 2025,27/03/26,147.0,85.0,16.0,154.0
+EPCI,248300493,83,Dracénie Provence Verdon Agglomération,Var,exact,janvier 2025 - décembre 2025,27/03/26,3708.0,2143.0,577.0,3951.0
+EPCI,200035319,83,Estérel Côte d'Azur Agglomération,Var,exact,janvier 2025 - décembre 2025,27/03/26,6789.0,3188.0,689.0,7335.0
+EPCI,200054807,83,Métropole d'Aix-Marseille-Provence,Var,exact,janvier 2025 - décembre 2025,27/03/26,204.0,85.0,6.0,207.0
+EPCI,248300543,83,Métropole Toulon-Provence-Méditerranée,Var,exact,janvier 2025 - décembre 2025,27/03/26,22572.0,10123.0,2286.0,24052.0
+EPCI,,83,Autres,Var,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,84,84,Vaucluse,Vaucluse,,janvier 2025 - décembre 2025,27/03/26,21161.0,12317.0,2939.0,22189.0
+EPCI,248400293,84,CA des Sorgues du Comtat,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1741.0,1005.0,276.0,1814.0
+EPCI,248400251,84,CA du Grand Avignon (COGA),Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,9932.0,5424.0,1255.0,10355.0
+EPCI,200040442,84,CA Luberon Monts de Vaucluse,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1855.0,953.0,227.0,1870.0
+EPCI,248400053,84,CA Ventoux-Comtat-Venaissin (COVE),Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1772.0,1104.0,274.0,1905.0
+EPCI,248400160,84,CC Aygues-Ouvèze en Provence (CCAOP),Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,281.0,172.0,30.0,292.0
+EPCI,248400319,84,CC du Pays des Sorgues et des Monts de Vaucluse,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1133.0,717.0,212.0,1217.0
+EPCI,200040681,84,CC Enclave des Papes - Pays de Grignan,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,190.0,245.0,74.0,253.0
+EPCI,200040624,84,CC Pays d'Apt-Luberon,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,463.0,293.0,79.0,444.0
+EPCI,200000628,84,CC Rhône Lez Provence,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,550.0,446.0,89.0,639.0
+EPCI,248400285,84,CC Territoriale Sud-Luberon,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,327.0,143.0,14.0,319.0
+EPCI,248400335,84,CC Vaison Ventoux,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,216.0,119.0,22.0,215.0
+EPCI,200035723,84,CC Ventoux Sud,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,47.0,23.0,7.0,40.0
+EPCI,200054807,84,Métropole d'Aix-Marseille-Provence,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1122.0,599.0,110.0,1213.0
+EPCI,248400236,84,Pays d'Orange en Provence,Vaucluse,exact,janvier 2025 - décembre 2025,27/03/26,1532.0,1074.0,270.0,1613.0
+EPCI,,84,Autres,Vaucluse,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,974,974,La Réunion,La Réunion,,janvier 2025 - décembre 2025,27/03/26,49114.0,23806.0,6104.0,51330.0
+EPCI,249740077,974,CA CIVIS (Communauté Intercommunale des Villes Solidaires),La Réunion,exact,janvier 2025 - décembre 2025,27/03/26,9136.0,4279.0,994.0,9536.0
+EPCI,249740085,974,CA du Sud,La Réunion,exact,janvier 2025 - décembre 2025,27/03/26,6032.0,3410.0,1053.0,6317.0
+EPCI,249740093,974,CA Intercommunale de la Réunion Est (CIREST),La Réunion,exact,janvier 2025 - décembre 2025,27/03/26,5978.0,3369.0,874.0,6516.0
+EPCI,249740119,974,CA Intercommunale du Nord de la Réunion (CINOR),La Réunion,exact,janvier 2025 - décembre 2025,27/03/26,14673.0,6942.0,1658.0,14997.0
+EPCI,249740101,974,CA Territoire de la Côte Ouest (TCO),La Réunion,exact,janvier 2025 - décembre 2025,27/03/26,13295.0,5806.0,1525.0,13964.0
+EPCI,,974,Autres,La Réunion,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,01,01,Ain,Ain,,janvier 2025 - décembre 2025,27/03/26,21496.0,15714.0,4914.0,22801.0
+EPCI,200071751,01,CA du Bassin de Bourg-en-Bresse,Ain,exact,janvier 2025 - décembre 2025,27/03/26,4576.0,3478.0,1158.0,4829.0
+EPCI,240100750,01,CA du Pays de Gex,Ain,exact,janvier 2025 - décembre 2025,27/03/26,5675.0,3436.0,950.0,6017.0
+EPCI,200042935,01,CA Haut-Bugey Agglomération,Ain,exact,janvier 2025 - décembre 2025,27/03/26,1715.0,1695.0,730.0,1746.0
+EPCI,200070308,01,CA Mâconnais Beaujolais Agglomération,Ain,exact,janvier 2025 - décembre 2025,27/03/26,168.0,158.0,34.0,187.0
+EPCI,200040590,01,CA Villefranche Beaujolais Saône,Ain,exact,janvier 2025 - décembre 2025,27/03/26,310.0,235.0,54.0,342.0
+EPCI,200071371,01,CC Bresse et Saône,Ain,exact,janvier 2025 - décembre 2025,27/03/26,396.0,339.0,114.0,405.0
+EPCI,200040350,01,CC Bugey Sud,Ain,exact,janvier 2025 - décembre 2025,27/03/26,672.0,531.0,147.0,729.0
+EPCI,240100610,01,CC de la Côtière à Montluel,Ain,exact,janvier 2025 - décembre 2025,27/03/26,755.0,521.0,165.0,800.0
+EPCI,200069193,01,CC de la Dombes,Ain,exact,janvier 2025 - décembre 2025,27/03/26,764.0,578.0,216.0,781.0
+EPCI,240100883,01,CC de la Plaine de l'Ain,Ain,exact,janvier 2025 - décembre 2025,27/03/26,2206.0,1681.0,513.0,2309.0
+EPCI,200070555,01,CC de la Veyle,Ain,exact,janvier 2025 - décembre 2025,27/03/26,317.0,298.0,111.0,321.0
+EPCI,240100800,01,CC de Miribel et du Plateau,Ain,exact,janvier 2025 - décembre 2025,27/03/26,1698.0,966.0,193.0,1917.0
+EPCI,200042497,01,CC Dombes Saône Vallée,Ain,exact,janvier 2025 - décembre 2025,27/03/26,900.0,727.0,165.0,994.0
+EPCI,200029999,01,CC Rives de l'Ain - Pays du Cerdon,Ain,exact,janvier 2025 - décembre 2025,27/03/26,173.0,186.0,60.0,204.0
+EPCI,240100891,01,CC Terre Valserhône (CCTV),Ain,exact,janvier 2025 - décembre 2025,27/03/26,805.0,549.0,190.0,804.0
+EPCI,200070852,01,CC Usses et Rhône,Ain,exact,janvier 2025 - décembre 2025,27/03/26,72.0,62.0,14.0,81.0
+EPCI,200070118,01,CC Val de Saône Centre,Ain,exact,janvier 2025 - décembre 2025,27/03/26,294.0,274.0,100.0,335.0
+EPCI,,01,Autres,Ain,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,07,07,Ardèche,Ardèche,,janvier 2025 - décembre 2025,27/03/26,7003.0,5803.0,1716.0,7399.0
+EPCI,200072015,07,CA Annonay Rhône Agglo,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,1235.0,1159.0,383.0,1363.0
+EPCI,200073096,07,CA Arche Agglo,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,517.0,376.0,92.0,531.0
+EPCI,200071413,07,CA Privas Centre Ardèche,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,1070.0,836.0,261.0,1027.0
+EPCI,200039824,07,CC Ardèche des Sources et Volcans,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,102.0,82.0,30.0,95.0
+EPCI,200071405,07,CC Ardèche Rhône Coiron,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,592.0,594.0,182.0,682.0
+EPCI,240700815,07,CC Berg et Coiron,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,85.0,75.0,21.0,94.0
+EPCI,200039808,07,CC des Gorges de l'Ardèche,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,273.0,200.0,65.0,264.0
+EPCI,200073245,07,CC du Bassin d'Aubenas,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,973.0,819.0,237.0,1063.0
+EPCI,240700302,07,CC du Pays Beaume-Drobie,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,155.0,106.0,16.0,153.0
+EPCI,200016905,07,CC du Pays de Lamastre,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,50.0,40.0,21.0,45.0
+EPCI,240700864,07,CC du Rhône aux Gorges de l'Ardèche,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,337.0,293.0,78.0,380.0
+EPCI,240700716,07,CC du Val d'Ay,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,37.0,24.0,10.0,30.0
+EPCI,200072007,07,CC Montagne d'Ardèche,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,37.0,33.0,8.0,40.0
+EPCI,200039832,07,CC Pays des Vans en Cévennes,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,173.0,99.0,13.0,159.0
+EPCI,200040491,07,CC Porte de Dromardèche,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,137.0,149.0,38.0,180.0
+EPCI,200041366,07,CC Rhône Crussol,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,1056.0,709.0,185.0,1109.0
+EPCI,240700617,07,CC Val de Ligne,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,77.0,54.0,18.0,66.0
+EPCI,200041465,07,CC Val Eyrieux,Ardèche,exact,janvier 2025 - décembre 2025,27/03/26,96.0,155.0,58.0,117.0
+EPCI,,07,Autres,Ardèche,,janvier 2025 - décembre 2025,27/03/26,1.0,,,1.0
+DEP,26,26,Drôme,Drôme,,janvier 2025 - décembre 2025,27/03/26,16580.0,10807.0,2657.0,17868.0
+EPCI,200073096,26,CA Arche Agglo,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,619.0,491.0,124.0,709.0
+EPCI,200040459,26,CA Montélimar Agglomération,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,2410.0,1601.0,307.0,2708.0
+EPCI,200068781,26,CA Valence Romans Agglo,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,9383.0,5876.0,1650.0,9960.0
+EPCI,200068229,26,CC des Baronnies en Drôme Provençale,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,364.0,270.0,27.0,443.0
+EPCI,242600492,26,CC Dieulefit-Bourdeaux,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,143.0,97.0,13.0,169.0
+EPCI,200042901,26,CC Drôme Sud Provence,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,1181.0,818.0,179.0,1325.0
+EPCI,200040509,26,CC du Crestois et de Pays de Saillans Coeur de Drôme,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,552.0,321.0,59.0,584.0
+EPCI,242600534,26,CC du Diois,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,220.0,110.0,15.0,219.0
+EPCI,200067767,26,CC du Royans-Vercors,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,142.0,117.0,34.0,148.0
+EPCI,242600252,26,CC du Val de Drôme en Biovallée,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,593.0,371.0,82.0,596.0
+EPCI,200040681,26,CC Enclave des Papes - Pays de Grignan,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,89.0,77.0,16.0,109.0
+EPCI,200040491,26,CC Porte de Dromardèche,Drôme,exact,janvier 2025 - décembre 2025,27/03/26,876.0,658.0,151.0,895.0
+EPCI,,26,Autres,Drôme,,janvier 2025 - décembre 2025,27/03/26,8.0,,,3.0
+DEP,74,74,Haute-Savoie,Haute-Savoie,,janvier 2025 - décembre 2025,27/03/26,36803.0,19380.0,4668.0,38981.0
+EPCI,200011773,74,CA Annemasse-Les Voirons-Agglomération,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,8465.0,3872.0,717.0,8953.0
+EPCI,200066793,74,CA du Grand Annecy,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,11471.0,5450.0,1201.0,12239.0
+EPCI,200067551,74,CA Thonon Agglomération,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,3873.0,2320.0,657.0,4153.0
+EPCI,247400583,74,CC Arve et Salève,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,486.0,277.0,74.0,506.0
+EPCI,200033116,74,CC Cluses-Arve et Montagnes,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,1789.0,974.0,313.0,1787.0
+EPCI,200023372,74,CC de la Vallée de Chamonix-Mont-Blanc,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,561.0,341.0,85.0,644.0
+EPCI,247400047,74,CC de la Vallée Verte,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,80.0,50.0,15.0,84.0
+EPCI,200034098,74,CC des Montagnes du Giffre,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,128.0,118.0,34.0,149.0
+EPCI,247400666,74,CC des Quatre Rivières,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,307.0,234.0,61.0,351.0
+EPCI,247400773,74,CC des Sources du Lac d'Annecy,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,360.0,257.0,86.0,378.0
+EPCI,247400617,74,CC des Vallées de Thônes,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,395.0,202.0,51.0,407.0
+EPCI,247400690,74,CC du Genevois,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,2186.0,1185.0,296.0,2312.0
+EPCI,247400682,74,CC du Haut Chablais,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,196.0,137.0,34.0,198.0
+EPCI,247400112,74,CC du Pays de Cruseilles,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,378.0,243.0,72.0,367.0
+EPCI,247400724,74,CC du Pays Rochois,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,908.0,569.0,124.0,988.0
+EPCI,200000172,74,CC Faucigny - Glières,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,1164.0,683.0,186.0,1200.0
+EPCI,247400567,74,CC Fier et Usses,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,358.0,202.0,57.0,360.0
+EPCI,200071967,74,CC Pays d'Evian Vallée d'Abondance,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,1335.0,837.0,235.0,1437.0
+EPCI,200034882,74,CC Pays du Mont-Blanc,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,1365.0,774.0,197.0,1415.0
+EPCI,247400740,74,CC Rumilly Terre de Savoie,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,743.0,459.0,138.0,767.0
+EPCI,200070852,74,CC Usses et Rhône,Haute-Savoie,exact,janvier 2025 - décembre 2025,27/03/26,255.0,196.0,35.0,286.0
+EPCI,,74,Autres,Haute-Savoie,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,38,38,Isère,Isère,,janvier 2025 - décembre 2025,27/03/26,39170.0,24266.0,8013.0,40895.0
+EPCI,243800984,38,CA du Pays Voironnais,Isère,exact,janvier 2025 - décembre 2025,27/03/26,2373.0,1792.0,713.0,2488.0
+EPCI,243800604,38,CA Porte de l'Isère (CAPI),Isère,exact,janvier 2025 - décembre 2025,27/03/26,4844.0,3546.0,1112.0,5332.0
+EPCI,200077014,38,CA Vienne Condrieu,Isère,exact,janvier 2025 - décembre 2025,27/03/26,2862.0,1897.0,560.0,2986.0
+EPCI,200059392,38,CC Bièvre Isère,Isère,exact,janvier 2025 - décembre 2025,27/03/26,668.0,536.0,175.0,693.0
+EPCI,200040111,38,CC Coeur de Chartreuse,Isère,exact,janvier 2025 - décembre 2025,27/03/26,140.0,126.0,42.0,138.0
+EPCI,243801255,38,CC Collines Isère Nord Communauté,Isère,exact,janvier 2025 - décembre 2025,27/03/26,455.0,264.0,62.0,450.0
+EPCI,243801073,38,CC de Bièvre Est,Isère,exact,janvier 2025 - décembre 2025,27/03/26,219.0,207.0,81.0,244.0
+EPCI,200040657,38,CC de la Matheysine,Isère,exact,janvier 2025 - décembre 2025,27/03/26,272.0,250.0,100.0,280.0
+EPCI,243800745,38,CC de l'Oisans,Isère,exact,janvier 2025 - décembre 2025,27/03/26,188.0,207.0,61.0,236.0
+EPCI,243801024,38,CC du Massif du Vercors,Isère,exact,janvier 2025 - décembre 2025,27/03/26,149.0,132.0,34.0,167.0
+EPCI,200030658,38,CC du Trièves,Isère,exact,janvier 2025 - décembre 2025,27/03/26,127.0,80.0,20.0,119.0
+EPCI,200085751,38,CC Entre Bièvre et Rhône,Isère,exact,janvier 2025 - décembre 2025,27/03/26,1406.0,1037.0,286.0,1455.0
+EPCI,200018166,38,CC Le Grésivaudan,Isère,exact,janvier 2025 - décembre 2025,27/03/26,2198.0,1320.0,426.0,2224.0
+EPCI,200068542,38,CC Les Balcons du Dauphiné,Isère,exact,janvier 2025 - décembre 2025,27/03/26,1054.0,779.0,181.0,1156.0
+EPCI,200068567,38,CC Les Vals du Dauphiné,Isère,exact,janvier 2025 - décembre 2025,27/03/26,949.0,826.0,271.0,1080.0
+EPCI,243800935,38,CC Lyon-Saint-Exupéry en Dauphiné,Isère,exact,janvier 2025 - décembre 2025,27/03/26,664.0,401.0,112.0,693.0
+EPCI,200070431,38,CC Saint-Marcellin Vercors Isère Communauté,Isère,exact,janvier 2025 - décembre 2025,27/03/26,697.0,512.0,153.0,713.0
+EPCI,200040715,38,Grenoble-Alpes-Métropole,Isère,exact,janvier 2025 - décembre 2025,27/03/26,19905.0,10354.0,3624.0,20441.0
+EPCI,,38,Autres,Isère,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,42,42,Loire,Loire,,janvier 2025 - décembre 2025,27/03/26,19133.0,15805.0,5679.0,19932.0
+EPCI,200035731,42,CA Roannais Agglomération,Loire,exact,janvier 2025 - décembre 2025,27/03/26,2584.0,2148.0,758.0,2641.0
+EPCI,200035202,42,CC Charlieu-Belmont,Loire,exact,janvier 2025 - décembre 2025,27/03/26,146.0,160.0,56.0,164.0
+EPCI,200065894,42,CC de Forez-Est,Loire,exact,janvier 2025 - décembre 2025,27/03/26,964.0,882.0,329.0,1031.0
+EPCI,200066587,42,CC des Monts du Lyonnais,Loire,exact,janvier 2025 - décembre 2025,27/03/26,16.0,15.0,5.0,21.0
+EPCI,244200622,42,CC des Monts du Pilat,Loire,exact,janvier 2025 - décembre 2025,27/03/26,137.0,141.0,54.0,147.0
+EPCI,244200614,42,CC des Vals d'Aix et Isable,Loire,exact,janvier 2025 - décembre 2025,27/03/26,26.0,32.0,19.0,27.0
+EPCI,244200820,42,CC du Pays d'Urfé,Loire,exact,janvier 2025 - décembre 2025,27/03/26,20.0,14.0,4.0,20.0
+EPCI,244200630,42,CC du Pays Entre Loire et Rhône,Loire,exact,janvier 2025 - décembre 2025,27/03/26,86.0,82.0,39.0,80.0
+EPCI,244200895,42,CC du Pilat Rhodanien,Loire,exact,janvier 2025 - décembre 2025,27/03/26,209.0,166.0,30.0,209.0
+EPCI,200065886,42,Loire Forez Agglomération (LFA),Loire,exact,janvier 2025 - décembre 2025,27/03/26,1571.0,1449.0,588.0,1614.0
+EPCI,244200770,42,Saint-Étienne Métropole,Loire,exact,janvier 2025 - décembre 2025,27/03/26,13374.0,10716.0,3797.0,13978.0
+EPCI,,42,Autres,Loire,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,69,69,Rhône,Rhône,,janvier 2025 - décembre 2025,27/03/26,100706.0,44323.0,10836.0,104498.0
+EPCI,200040566,69,CA de l'Ouest Rhodanien,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,859.0,606.0,208.0,825.0
+EPCI,200077014,69,CA Vienne Condrieu,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,493.0,284.0,62.0,473.0
+EPCI,200040590,69,CA Villefranche Beaujolais Saône,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,2864.0,1671.0,401.0,2994.0
+EPCI,200040574,69,CC Beaujolais Pierres Dorées,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,885.0,543.0,146.0,880.0
+EPCI,246900757,69,CC de la Vallée du Garon (CCVG),Rhône,exact,janvier 2025 - décembre 2025,27/03/26,1300.0,658.0,205.0,1316.0
+EPCI,246900575,69,CC de l'Est Lyonnais (CCEL),Rhône,exact,janvier 2025 - décembre 2025,27/03/26,1595.0,732.0,133.0,1688.0
+EPCI,200066587,69,CC des Monts du Lyonnais,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,308.0,294.0,85.0,343.0
+EPCI,246900724,69,CC des Vallons du Lyonnais (CCVL),Rhône,exact,janvier 2025 - décembre 2025,27/03/26,585.0,328.0,69.0,603.0
+EPCI,246900625,69,CC du Pays de l'Arbresle (CCPA),Rhône,exact,janvier 2025 - décembre 2025,27/03/26,687.0,431.0,152.0,682.0
+EPCI,246900765,69,CC du Pays de l'Ozon,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,897.0,472.0,135.0,934.0
+EPCI,246900740,69,CC du Pays Mornantais (COPAMO),Rhône,exact,janvier 2025 - décembre 2025,27/03/26,500.0,245.0,62.0,482.0
+EPCI,200067817,69,CC Saône-Beaujolais,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,764.0,578.0,132.0,854.0
+EPCI,,69,Commune sans epci,Rhône,,janvier 2025 - décembre 2025,27/03/26,42.0,20.0,2.0,37.0
+EPCI,200046977,69,Métropole de Lyon,Rhône,exact,janvier 2025 - décembre 2025,27/03/26,88927.0,37461.0,9044.0,92387.0
+EPCI,,69,Autres,Rhône,,janvier 2025 - décembre 2025,27/03/26,,,,
+DEP,73,73,Savoie,Savoie,,janvier 2025 - décembre 2025,27/03/26,15283.0,9795.0,2799.0,15950.0
+EPCI,200068997,73,CA Arlysère,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,1707.0,1404.0,453.0,1796.0
+EPCI,200069110,73,CA du Grand Chambéry,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,7060.0,4006.0,1172.0,7358.0
+EPCI,200068674,73,CA Grand Lac,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,3030.0,1569.0,401.0,3066.0
+EPCI,200040111,73,CC Coeur de Chartreuse,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,92.0,58.0,14.0,81.0
+EPCI,200070464,73,CC Coeur de Maurienne Arvan,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,253.0,286.0,88.0,300.0
+EPCI,200041010,73,CC Coeur de Savoie,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,751.0,568.0,176.0,775.0
+EPCI,200023299,73,CC Coeur de Tarentaise,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,315.0,201.0,64.0,299.0
+EPCI,247300254,73,CC de Haute-Tarentaise,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,657.0,446.0,91.0,742.0
+EPCI,247300015,73,CC des Vallées d'Aigueblanche,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,128.0,108.0,28.0,136.0
+EPCI,247300262,73,CC de Yenne,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,113.0,87.0,20.0,116.0
+EPCI,247300361,73,CC du Canton de La Chambre,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,96.0,94.0,32.0,98.0
+EPCI,247300668,73,CC du Lac d'Aiguebelette (CCLA),Savoie,exact,janvier 2025 - décembre 2025,27/03/26,61.0,45.0,8.0,71.0
+EPCI,200070340,73,CC Haute Maurienne Vanoise,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,144.0,132.0,42.0,133.0
+EPCI,247300817,73,CC Les Versants d'Aime,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,186.0,159.0,42.0,208.0
+EPCI,247300452,73,CC Maurienne Galibier,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,47.0,53.0,12.0,58.0
+EPCI,247300676,73,CC Porte de Maurienne,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,63.0,119.0,42.0,102.0
+EPCI,247300528,73,CC Val Guiers,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,264.0,217.0,54.0,277.0
+EPCI,200040798,73,CC Val Vanoise,Savoie,exact,janvier 2025 - décembre 2025,27/03/26,316.0,243.0,60.0,334.0
+EPCI,,73,Autres,Savoie,,janvier 2025 - décembre 2025,27/03/26,,,,

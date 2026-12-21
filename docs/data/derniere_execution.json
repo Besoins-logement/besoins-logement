@@ -1,18 +1,18 @@
 {
- "date": "2026-12-04T06:37:27+00:00",
+ "date": "2026-12-02T13:51:56+00:00",
  "publiable": true,
  "modules": [
   {
    "module": "aav",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 35
+   "secondes": 26
   },
   {
    "module": "accueil_enfant",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 6
+   "secondes": 4
   },
   {
    "module": "apl",
@@ -24,31 +24,43 @@
    "module": "besoins_sdes",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 381
+   "secondes": 371
   },
   {
    "module": "caf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 23
+   "secondes": 13
   },
   {
    "module": "catnat",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 12
+   "secondes": 10
+  },
+  {
+   "module": "conso_espaces",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 9
   },
   {
    "module": "copro",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 8
+   "secondes": 7
+  },
+  {
+   "module": "demande_hlm",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 0
   },
   {
    "module": "densite",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 7
+   "secondes": 5
   },
   {
    "module": "dispositifs_anct",
@@ -60,49 +72,61 @@
    "module": "dpe",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 127
+   "secondes": 113
   },
   {
    "module": "dvf_stats",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 14
+   "secondes": 10
+  },
+  {
+   "module": "ecln",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 2
   },
   {
    "module": "economie_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 683
+   "secondes": 497
   },
   {
    "module": "energie_conso",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 16
+   "secondes": 17
+  },
+  {
+   "module": "eptb",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 1
   },
   {
    "module": "equipements_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 53
+   "secondes": 37
   },
   {
    "module": "filosofi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 103
+   "secondes": 76
   },
   {
    "module": "france_travail",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 15
+   "secondes": 14
   },
   {
    "module": "gares",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 2
   },
   {
    "module": "ircom",
@@ -114,19 +138,19 @@
    "module": "lovac",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 2
   },
   {
    "module": "loyers",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 10
+   "secondes": 7
   },
   {
    "module": "ptz",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 27
+   "secondes": 19
   },
   {
    "module": "qpv",
@@ -135,40 +159,52 @@
    "secondes": 1
   },
   {
+   "module": "retrait_argiles",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 0
+  },
+  {
    "module": "rp_emploi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 851
+   "secondes": 623
   },
   {
    "module": "rp_logement",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 493
+   "secondes": 370
   },
   {
    "module": "rp_menages",
    "etat": "ok",
    "blocs": 2,
-   "secondes": 570
+   "secondes": 428
+  },
+  {
+   "module": "rp_menages_2012",
+   "etat": "ok",
+   "blocs": 1,
+   "secondes": 39
   },
   {
    "module": "rp_population",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 247
+   "secondes": 184
   },
   {
    "module": "rpls",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1218
+   "secondes": 1250
   },
   {
    "module": "sitadel",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 55
+   "secondes": 49
   },
   {
    "module": "sru",
@@ -180,7 +216,7 @@
    "module": "thrs",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 2
+   "secondes": 3
   },
   {
    "module": "trait_de_cote",
@@ -192,7 +228,7 @@
    "module": "urssaf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 40
+   "secondes": 31
   },
   {
    "module": "zonage_abc",
@@ -210,14 +246,15 @@
    "module": "zones_tendues",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 9
   }
  ],
  "echecs": [],
- "indicateurs": 2452,
+ "indicateurs": 2534,
  "indicateurs_ajoutes": [],
  "indicateurs_supprimes": [],
  "suppressions_acceptees": [],
  "powerbi": "ok",
- "contours_manquants": []
+ "contours_manquants": [],
+ "colonnes_manquantes": []
 }
