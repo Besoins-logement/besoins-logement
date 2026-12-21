@@ -1047,7 +1047,7 @@ _lb = [
     (ECLN, 46, 'Logements neufs réservés Gironde (ECLN, quatre trimestres)', 2158, _s('DEP-33', 'SUM(Indicateurs[ecln_reservations])')),
     ('demandes_logement_social' in COLS_IND, 47, 'Demandes de logement social en cours, France', 2889536,
      _s('FR', 'SUM(Indicateurs[demandes_logement_social])')),
-    ('eptb_prix_maison' in COLS_IND, 48, 'Prix moyen d’une maison construite, France (EPTB, €)', 225502,
+    ('eptb_prix_maison' in COLS_IND, 48, 'Prix moyen d’une maison construite, France (EPTB, €)', 222099,
      'ROUND(' + _s('FR', 'SUM(Indicateurs[eptb_prix_maison])') + ', 0)'),
     (ARGILES, 49, 'Surface en exposition moyenne ou forte aux argiles, Gironde (‰)', 674,
      'ROUND(' + _s('DEP-33', 'SUM(Indicateurs[argiles_part_moyenne_forte])') + ' * 10, 0)'),

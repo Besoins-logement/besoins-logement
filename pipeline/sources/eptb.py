@@ -10,13 +10,17 @@ France = moyenne des régions pondérée par le nombre de terrains (prix et surf
 maison), ce qui redonne les chiffres nationaux publiés (95 000 euros pour le terrain et 225 500 euros pour la maison en 2024).
 Le coût total du projet (terrain et maison) n'est pas repris : il n'est publié ni par région dans DiDo ni dans un fichier
 national par région, et il ne se déduit pas des deux moyennes (les maisons sans achat de terrain y comptent).
-Le millésime DiDo est fixé (MILLESIME) : à une nouvelle édition, le changer ici. Garde-fou : colonne absente -> erreur."""
-import time, urllib.request
+Le SDES retire l'ancien millésime DiDo à chaque nouvelle édition (2024-01 retiré le 16 décembre 2026) : le script lit le dernier
+millésime publié dans les métadonnées de chaque fichier (MILLESIME_DEFAUT si l'API ne répond pas). Les indicateurs portent l'année
+des permis (eptb_prix_maison_<année>) : à chaque nouvelle édition, mettre à jour pipeline/powerbi.py et suppressions_acceptees.csv.
+Garde-fou : colonne absente -> erreur."""
+import json, time, urllib.request
 from pathlib import Path
 import numpy as np, pandas as pd
 import geo
 
-MILLESIME = '2024-01'
+META = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{}'
+MILLESIME_DEFAUT = '2025-01'
 API = 'https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/{rid}/csv?millesime={m}&withColumnName=true&withColumnDescription=false&withColumnUnit=false'
 FICHIERS = {'terrains': ('7b0b1184-f92e-4f8a-8a6a-19b4b23d5118', ['ANNEE', 'ZONE_CODE', 'NB_TERRAINS', 'SURFT_MOY', 'PT_MOY']),
             'maisons': ('d23a979d-8a05-4cc5-a434-c8e19ca9259c', ['ANNEE', 'ZONE_CODE', 'NB_MAISONS', 'PM_MOY'])}
@@ -24,8 +28,8 @@ SOURCE = {'ref': 'P2-009',
           'nom': 'Enquête sur le prix des terrains à bâtir (EPTB) : terrains achetés et maisons construites par région',
           'producteur': 'SDES',
           'url': 'https://www.statistiques.developpement-durable.gouv.fr/enquete-sur-le-prix-des-terrains-batir-eptb',
-          'telechargement': API.format(rid=FICHIERS['terrains'][0], m=MILLESIME) + ' ; ' + API.format(rid=FICHIERS['maisons'][0], m=MILLESIME),
-          'millesime': f'Millésime DiDo {MILLESIME} (permis délivrés en 2024)',
+          'telechargement': API.format(rid=FICHIERS['terrains'][0], m='<dernier millésime>') + ' ; ' + API.format(rid=FICHIERS['maisons'][0], m='<dernier millésime>'),
+          'millesime': 'Dernier millésime DiDo (2025-01 au 21 décembre 2026 : permis délivrés en 2025)',
           'licence': 'Licence ouverte 2.0'}
 
 
@@ -44,9 +48,21 @@ def _get(url, dst):
             time.sleep(10 * (k + 1))
 
 
+def millesime(rid):
+    """Dernier millésime publié du fichier DiDo ; à défaut (API indisponible), MILLESIME_DEFAUT."""
+    for k in range(3):
+        try:
+            with urllib.request.urlopen(META.format(rid), timeout=60) as r:
+                return json.load(r)['millesime']
+        except Exception:
+            time.sleep(5 * (k + 1))
+    return MILLESIME_DEFAUT
+
+
 def lire(cache, nom):
     rid, cols = FICHIERS[nom]
-    f = _get(API.format(rid=rid, m=MILLESIME), Path(cache) / 'eptb' / f'eptb_{nom}_{MILLESIME}.csv')
+    m = millesime(rid)
+    f = _get(API.format(rid=rid, m=m), Path(cache) / 'eptb' / f'eptb_{nom}_{m}.csv')
     d = pd.read_csv(f, sep=';', dtype={'ANNEE': str, 'ZONE_CODE': str})
     manque = [c for c in cols if c not in d.columns]
     if manque:

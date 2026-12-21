@@ -8182,8 +8182,8 @@ table Mesures
 		displayFolder: 9 Contrôle
 		lineageTag: 9a0bceb3-5533-5ce4-b37e-ea7934c4cf07
 
-	/// Prix moyen d’une maison construite, France (EPTB, €) : valeur obtenue moins valeur attendue (225502). Écart attendu : 0.
-	measure 'Contrôle 48 écart' = (ROUND(CALCULATE(SUM(Indicateurs[eptb_prix_maison]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id]), Periode[Periode] = "2020-2030"), 0)) - 225502
+	/// Prix moyen d’une maison construite, France (EPTB, €) : valeur obtenue moins valeur attendue (222099). Écart attendu : 0.
+	measure 'Contrôle 48 écart' = (ROUND(CALCULATE(SUM(Indicateurs[eptb_prix_maison]), REMOVEFILTERS(Territoires), TREATAS({"FR"}, Territoires[id]), Periode[Periode] = "2020-2030"), 0)) - 222099
 		formatString: 0
 		displayFolder: 9 Contrôle
 		lineageTag: 0e8d80f1-bc33-5d8f-8658-b18ab4f7cc8a
