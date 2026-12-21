@@ -1,0 +1,41 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Adresse_base", "Territoires", "Indicateurs", "Besoins_periode", "Series", "Repartitions", "Meta", "Correspondance", "Communes"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Territoires
+ref table Indicateurs
+ref table Besoins_periode
+ref table Series
+ref table Repartitions
+ref table Meta
+ref table Correspondance
+ref table Communes
+ref table Periode
+ref table Type_besoin
+ref table Niveau
+ref table Comparaison
+ref table Fiche_indicateurs
+ref table Controles
+ref table Carte_territoires
+ref table Produits
+ref table Tailles
+ref table Composantes
+ref table Parametres
+ref table Parts_departements
+ref table 'Scénario'
+ref table 'Vue carte'
+ref table 'Tri carte'
+ref table 'Indicateur carte'
+ref table 'Tri classement'
+ref table Mesures

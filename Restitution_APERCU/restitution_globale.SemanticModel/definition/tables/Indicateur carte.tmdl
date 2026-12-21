@@ -1,0 +1,53 @@
+/// Paramètre de champ : indicateur qui colore les cartes (« Colorer selon »).
+table 'Indicateur carte'
+	lineageTag: 3ecf736b-3802-54c9-97fd-11977efa53ed
+
+	column 'Indicateur carte'
+		dataType: string
+		lineageTag: ad2bbde9-0f99-5527-8f05-8b9fad9c7880
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Indicateur carte Ordre'
+
+		relatedColumnDetails
+			groupByColumn: 'Indicateur carte Champs'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Indicateur carte Champs'
+		dataType: string
+		isHidden
+		lineageTag: 59df8438-238b-582d-9ef8-cdcfb39ca760
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Indicateur carte Ordre'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Indicateur carte Ordre'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a060fbbd-575c-5768-9730-1eb4348e54ec
+		summarizeBy: none
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Indicateur carte' = calculated
+		mode: import
+		source =
+				{
+				    ("Conclusion", NAMEOF('Mesures'[Classe]), 0),
+				    ("Couverture", NAMEOF('Mesures'[Couverture]), 1),
+				    ("Besoin pour 1 000 ménages", NAMEOF('Mesures'[Besoin pour 1 000 ménages]), 2),
+				    ("Manque par an", NAMEOF('Mesures'[Manque]), 3)
+				}
+
+	annotation PBI_Id = 04174be436ea594899d095e5d2b10e60

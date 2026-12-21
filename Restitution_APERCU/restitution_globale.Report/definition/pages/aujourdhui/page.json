@@ -1,0 +1,520 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "aujourdhui",
+  "displayName": "Aujourd’hui",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "segment_territoire",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "conclusion_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "conclusion_pictogramme",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "conclusion_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "conclusion_phrase",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_t1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_rythme",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_jauges",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_t2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "compare_b1000",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "chantier_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "chantier_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "chantier_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "chantier_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "chantier_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "equation_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "equation_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "equation_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_0_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_0_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_0_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_0_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_1_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_1_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_1_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_1_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_2_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_2_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_2_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_2_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_3_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_3_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_3_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_3_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_4_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_4_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_4_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_4_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_5_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_5_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_5_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_5_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_op_5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_6_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_6_valeur",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_6_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_6_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "eq_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "sources",
+      "type": "NoFilter"
+    }
+  ]
+}

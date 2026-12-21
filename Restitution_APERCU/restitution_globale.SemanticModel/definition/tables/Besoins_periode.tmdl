@@ -1,0 +1,120 @@
+/// Besoin en construction et ses composantes, par territoire, par décennie et par scénario du SDES (toujours filtrer le scénario : mesure « Scénario choisi », haut par défaut).
+table Besoins_periode
+	lineageTag: a71683b8-1f90-5231-afa4-cea63fa7c657
+
+	column id
+		dataType: string
+		isHidden
+		lineageTag: f713e61c-275f-5e8d-9983-ec7fae4804f9
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column periode
+		dataType: string
+		lineageTag: 0dc01723-1bd9-5348-ab22-3283345a444a
+		summarizeBy: none
+		sourceColumn: periode
+
+		annotation SummarizationSetBy = Automatic
+
+	column scenario
+		dataType: string
+		lineageTag: 47be2ea0-43c6-5f5b-a1f4-6bd89dc35d2a
+		summarizeBy: none
+		sourceColumn: scenario
+
+		annotation SummarizationSetBy = Automatic
+
+	column besoin_construction
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 0aabcb0e-d32c-50f0-abd7-227b47804b55
+		summarizeBy: none
+		sourceColumn: besoin_construction
+
+		annotation SummarizationSetBy = Automatic
+
+	column besoin_avant_vacants
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 72891ed8-ee26-52db-badd-0d144d39caba
+		summarizeBy: none
+		sourceColumn: besoin_avant_vacants
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e0cdc7eb-bf54-533e-a77b-f20cf012dca6
+		summarizeBy: none
+		sourceColumn: menages
+
+		annotation SummarizationSetBy = Automatic
+
+	column fluidite
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 345b20f4-a1d7-504e-8d2d-1d0b12b205c5
+		summarizeBy: none
+		sourceColumn: fluidite
+
+		annotation SummarizationSetBy = Automatic
+
+	column residences_secondaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 7dc5d8a2-bd8b-547e-8f95-5510a82c961d
+		summarizeBy: none
+		sourceColumn: residences_secondaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column renouvellement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 907b5614-0e01-58fd-803d-a234756deac9
+		summarizeBy: none
+		sourceColumn: renouvellement
+
+		annotation SummarizationSetBy = Automatic
+
+	column mal_logement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: acc377c2-fa85-5b46-8153-0e61805d6c33
+		summarizeBy: none
+		sourceColumn: mal_logement
+
+		annotation SummarizationSetBy = Automatic
+
+	column vacants_mobilises
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: daaab2c9-ae7c-5405-9320-fb38759ae15b
+		summarizeBy: none
+		sourceColumn: vacants_mobilises
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Besoins_periode = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/besoins_periode_scenarios.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id", type text}, {"periode", type text}, {"scenario", type text}, {"besoin_construction", type number}, {"besoin_avant_vacants", type number}, {"menages", type number}, {"fluidite", type number}, {"residences_secondaires", type number}, {"renouvellement", type number}, {"mal_logement", type number}, {"vacants_mobilises", type number}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

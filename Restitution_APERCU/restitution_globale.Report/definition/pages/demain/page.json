@@ -1,0 +1,930 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "demain",
+  "displayName": "Demain",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "segment_territoire",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "info_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "info_icone",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "info_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "decennies_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "decennies_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "decennies_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "decennies_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_titre_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_carte_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_decompte_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_titre_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_carte_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_decompte_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "cartes_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "composantes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "composantes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "composantes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "composantes_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "segment_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "info_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "info_icone",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "info_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "decennies_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "decennies_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "decennies_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "decennies_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_titre_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_decompte_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_titre_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_carte_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_decompte_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "cartes_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "composantes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "composantes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "composantes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "composantes_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_0",
+      "target": "sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "segment_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "info_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "info_icone",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "info_texte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "decennies_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "decennies_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "decennies_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "decennies_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_titre_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_carte_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_decompte_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_titre_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_decompte_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "cartes_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "composantes_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "composantes_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "composantes_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "composantes_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cartes_carte_1",
+      "target": "sources",
+      "type": "NoFilter"
+    }
+  ]
+}

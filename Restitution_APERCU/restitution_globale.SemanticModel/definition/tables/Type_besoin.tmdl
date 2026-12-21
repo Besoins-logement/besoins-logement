@@ -1,0 +1,43 @@
+/// Besoin par an ou cumulé sur 10 ans (segment « Besoin »). Table sans relation.
+table Type_besoin
+	lineageTag: 8d05931f-573e-5737-b720-336dac3f6c72
+
+	column 'Type de besoin'
+		dataType: string
+		lineageTag: 07992f02-c355-58c0-865c-58f64eb32b0f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Type de besoin]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Facteur
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 34846d2a-7946-5daf-af79-32926c9df723
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Facteur]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: b285937e-8807-5df5-86c8-eb6792828c6e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Type_besoin = calculated
+		mode: import
+		source =
+				DATATABLE("Type de besoin", STRING, "Facteur", INTEGER, "Ordre", INTEGER,
+				    {{"Par an", 1, 1}, {"Cumulé sur 10 ans", 10, 2}})
+
+	annotation PBI_Id = a4776a35f1055833804a1fb4e858bb87

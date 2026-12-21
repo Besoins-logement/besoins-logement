@@ -1,0 +1,41 @@
+/// Scénario de population du SDES (segment « Scénario » du panneau) ; haut par défaut, comme la CERC. Table sans relation : les mesures filtrent Besoins_periode par la mesure « Scénario choisi ».
+table 'Scénario'
+	lineageTag: f14eee07-0c8d-50ee-93f6-66ed02dbddfb
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 43d8cbff-8f08-58da-b23c-e0a8c5a8c607
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Scenario
+		dataType: string
+		lineageTag: 6a711076-39a2-5c50-a4aa-85b8263f376d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Scenario]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cle
+		dataType: string
+		isHidden
+		lineageTag: 95a79799-5dbb-587d-ac85-3f6d1981fff0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cle]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Scénario' = calculated
+		mode: import
+		source =
+				DATATABLE("Ordre", INTEGER, "Scenario", STRING, "Cle", STRING, {{1, "Haut", "haut"}, {2, "Central", "central"}, {3, "Bas", "bas"}})
+
+	annotation PBI_Id = e7c770ec71fa5689bb15203605493bea

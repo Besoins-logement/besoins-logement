@@ -1,0 +1,42 @@
+/// Décennie choisie (segment « Période ») ; 2030-2040 par défaut. Table sans relation.
+table Periode
+	lineageTag: b0b53027-7aea-5fbe-a22b-843810807244
+
+	column Periode
+		dataType: string
+		lineageTag: b402bdce-bf05-50a1-a47a-fb1dd8db4d7c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Periode]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 0a06dce3-d54c-537f-9b14-43291d4a7cd9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Libelle court'
+		dataType: string
+		lineageTag: fba046d8-3f2f-5927-b119-e3ac0fd42512
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Libelle court]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Periode = calculated
+		mode: import
+		source =
+				DATATABLE("Periode", STRING, "Ordre", INTEGER, "Libelle court", STRING,
+				    {{"2020-2030", 1, "2020-30"}, {"2030-2040", 2, "2030-40"}, {"2040-2050", 3, "2040-50"}})
+
+	annotation PBI_Id = 4ee4f9433f0e5bb59889c151845a9b52

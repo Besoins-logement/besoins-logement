@@ -1,0 +1,690 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "revenus",
+  "displayName": "Revenus",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "segment_territoire",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_carte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "niveau_vie_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "plafonds_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "plafonds_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "plafonds_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "plafonds_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "plafonds_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "acheter_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "acheter_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "acheter_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "acheter_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "acheter_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "rfr_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "rfr_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "rfr_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "rfr_graphique",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "rfr_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "ecarts_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "ecarts_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "ecarts_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "ecarts_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "ecarts_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "segment_niveau",
+      "target": "sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_logo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_sous_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_badge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "entete_bas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_en_synthese",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_aujourdhui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_production",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_demain",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_ou",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_pour_qui",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_emmenages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_profils",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_logements",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_revenus",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_marches",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_emploi",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_climat",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglets_annexes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_methode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "onglet_parametres",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_titre_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "segment_niveau",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_titre_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "segment_territoire",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "effacer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_trait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_titre_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "segment_scenario",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_trait2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_titre_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "panneau_couleurs",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "question",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "niveau_vie_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "niveau_vie_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "niveau_vie_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "niveau_vie_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "niveau_vie_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "plafonds_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "plafonds_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "plafonds_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "plafonds_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "plafonds_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "acheter_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "acheter_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "acheter_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "acheter_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "acheter_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "rfr_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "rfr_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "rfr_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "rfr_graphique",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "rfr_legende",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "ecarts_fond",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "ecarts_pastille",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "ecarts_titre",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "ecarts_image",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "ecarts_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "niveau_vie_carte",
+      "target": "sources",
+      "type": "NoFilter"
+    }
+  ]
+}

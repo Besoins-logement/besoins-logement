@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "restitution_globale"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3b9d8f1e-5c2a-4e7b-9f10-6a4d2c8e1b73"
+  }
+}

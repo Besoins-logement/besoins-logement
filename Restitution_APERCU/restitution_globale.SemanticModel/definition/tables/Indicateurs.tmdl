@@ -1,0 +1,2113 @@
+/// Indicateurs du rapport sous des noms stables (sans année) ; millésimes et définitions dans Correspondance.
+table Indicateurs
+	lineageTag: a175c09e-2ce4-557e-94c9-44ba01456823
+
+	column id
+		dataType: string
+		isHidden
+		lineageTag: 0df350da-2a85-52fc-9bed-c492ad378b6c
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column construction_actuelle
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 44ea4ecf-300a-500a-b095-6fff76bf3af9
+		summarizeBy: none
+		sourceColumn: construction_actuelle
+
+		annotation SummarizationSetBy = Automatic
+
+	column stock_mal_logement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 700f1826-d73a-5c2f-b645-72016b63906a
+		summarizeBy: none
+		sourceColumn: stock_mal_logement
+
+		annotation SummarizationSetBy = Automatic
+
+	column manque_2030_2040
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 4c7756dc-023b-541d-9fc7-e4903b1179cf
+		summarizeBy: none
+		sourceColumn: manque_2030_2040
+
+		annotation SummarizationSetBy = Automatic
+
+	column couverture_2030_2040
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bf59efd9-f89e-5e0c-ab1a-e6f30f46f176
+		summarizeBy: none
+		sourceColumn: couverture_2030_2040
+
+		annotation SummarizationSetBy = Automatic
+
+	column classe_2030_2040
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a225f67a-369f-5118-a57e-3068ee4c25e7
+		summarizeBy: none
+		sourceColumn: classe_2030_2040
+
+		annotation SummarizationSetBy = Automatic
+
+	column conclusion_2030_2040
+		dataType: string
+		isHidden
+		lineageTag: 578a13ec-bb20-524d-b70c-4b28ad1f48cb
+		summarizeBy: none
+		sourceColumn: conclusion_2030_2040
+
+		annotation SummarizationSetBy = Automatic
+
+	column population
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 5b9d3f53-d013-5934-abb9-fe527cbbde2a
+		summarizeBy: none
+		sourceColumn: population
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_debut
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 08d6bbfa-e486-59c2-a210-43e6b5c51da7
+		summarizeBy: none
+		sourceColumn: population_debut
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_1an_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 598bad62-ff54-59d4-ad2a-9afbf1d1510a
+		summarizeBy: none
+		sourceColumn: population_1an_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrivants
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: eec8f80e-f078-5af0-a158-7d098dcdd4b8
+		summarizeBy: none
+		sourceColumn: arrivants
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_15_24
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: eeba7af0-bf1b-594e-b2db-a377ed5d8964
+		summarizeBy: none
+		sourceColumn: mob_15_24
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_25_39
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b0cd37e3-919c-5ccf-8002-7440283856fe
+		summarizeBy: none
+		sourceColumn: mob_25_39
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_40_54
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e0a3c503-2211-58b2-a20b-4cdb889fcf01
+		summarizeBy: none
+		sourceColumn: mob_40_54
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_55_64
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 425cbf08-69b4-5ac9-94e2-7c3242da615e
+		summarizeBy: none
+		sourceColumn: mob_55_64
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_65_79
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 0107b62b-7515-5128-96f7-6b171aafa99d
+		summarizeBy: none
+		sourceColumn: mob_65_79
+
+		annotation SummarizationSetBy = Automatic
+
+	column mob_80p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 22623a0f-f68f-57b4-b575-b28abd60be8c
+		summarizeBy: none
+		sourceColumn: mob_80p
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 8334892f-6f79-586d-ab77-e56a6b0ea466
+		summarizeBy: none
+		sourceColumn: menages
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_milieu
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9763e87a-0ba3-5b0b-82e5-df7eb216a329
+		summarizeBy: none
+		sourceColumn: menages_milieu
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 7e8da57e-fda0-5d16-876f-94bd0e0744f7
+		summarizeBy: none
+		sourceColumn: menages_debut
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_menages
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 027f02f1-6938-5002-8974-eed8c18400b1
+		summarizeBy: none
+		sourceColumn: population_menages
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_menages_debut
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: fddbf1a1-3a35-551c-a607-b8154f62c08c
+		summarizeBy: none
+		sourceColumn: population_menages_debut
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_1_personne
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 45f4022c-1c23-5589-8ca0-879b71370e06
+		summarizeBy: none
+		sourceColumn: menages_1_personne
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_2_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 6f602bd7-e1d1-5e05-8234-5d024221bcc8
+		summarizeBy: none
+		sourceColumn: menages_2_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_3_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 07248436-0d9a-5a78-a5e4-54d56dc26071
+		summarizeBy: none
+		sourceColumn: menages_3_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_4_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bdd4dbdf-b463-5246-89aa-226e4246558d
+		summarizeBy: none
+		sourceColumn: menages_4_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_5_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 7248a082-273e-5a91-ad19-d679241d6018
+		summarizeBy: none
+		sourceColumn: menages_5_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_6_personnes_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 02c45146-4e20-501c-acda-03a4da1ed6ce
+		summarizeBy: none
+		sourceColumn: menages_6_personnes_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_famille
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 40aa1b96-7087-5836-a834-23584781374b
+		summarizeBy: none
+		sourceColumn: menages_famille
+
+		annotation SummarizationSetBy = Automatic
+
+	column couples_sans_enfant
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 500d872b-21c6-5e78-abd5-764cf1fcfc92
+		summarizeBy: none
+		sourceColumn: couples_sans_enfant
+
+		annotation SummarizationSetBy = Automatic
+
+	column familles_monoparentales
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: fa206b27-5223-585e-b7ce-57514da85d84
+		summarizeBy: none
+		sourceColumn: familles_monoparentales
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_sans_famille
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: def94fb8-0097-5ff9-805d-0c4a4d9134d2
+		summarizeBy: none
+		sourceColumn: menages_sans_famille
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_15_24
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e7e8d42b-ad3d-50e7-9fc0-ec9cd5a85bd1
+		summarizeBy: none
+		sourceColumn: menages_age_15_24
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_25_39
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e172596d-faad-5e2e-b756-f0e3f7d46810
+		summarizeBy: none
+		sourceColumn: menages_age_25_39
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_40_54
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 72e635f1-9128-5654-ae91-558f6d271d30
+		summarizeBy: none
+		sourceColumn: menages_age_40_54
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_55_64
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 8095a33b-bd1d-5444-9d95-805bdc0237af
+		summarizeBy: none
+		sourceColumn: menages_age_55_64
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_65_79
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 5a665002-899c-5077-8a1f-c316bf78447b
+		summarizeBy: none
+		sourceColumn: menages_age_65_79
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_age_80_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c58a8a74-9319-54e0-a63f-1b50657789d4
+		summarizeBy: none
+		sourceColumn: menages_age_80_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_taille_5_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 919902ea-0eea-58a4-b45a-8f8d7b535ed2
+		summarizeBy: none
+		sourceColumn: menages_taille_5_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_1_personne
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 79641037-18b1-520f-8eef-b3c626b2256e
+		summarizeBy: none
+		sourceColumn: menages_debut_1_personne
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_2_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ed43cf0c-f571-5973-8619-3d7063a4ecb8
+		summarizeBy: none
+		sourceColumn: menages_debut_2_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_3_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 79241f5a-e1d5-5f1c-91bb-1f92d630cc86
+		summarizeBy: none
+		sourceColumn: menages_debut_3_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_4_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2064b369-6a47-52e2-bc12-b033ceb76b9c
+		summarizeBy: none
+		sourceColumn: menages_debut_4_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_5_personnes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 37baaf70-aa96-595d-8006-574038f75c89
+		summarizeBy: none
+		sourceColumn: menages_debut_5_personnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_6_personnes_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b72e272f-d32a-5531-b8a4-be0eb7281b82
+		summarizeBy: none
+		sourceColumn: menages_debut_6_personnes_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_taille_5_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 18fa7a98-3a81-5a9f-a49f-c981c22f85f4
+		summarizeBy: none
+		sourceColumn: menages_debut_taille_5_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_15_24
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 3c6ed85f-3808-5655-bbe9-0500362175cc
+		summarizeBy: none
+		sourceColumn: menages_debut_age_15_24
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_25_39
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: dd6cfdba-4ee5-5263-8c34-ce9b6ee9f090
+		summarizeBy: none
+		sourceColumn: menages_debut_age_25_39
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_40_54
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 3d9e5281-26cd-5332-bb0d-0a0e7e331e8d
+		summarizeBy: none
+		sourceColumn: menages_debut_age_40_54
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_55_64
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: be86e9d5-5a59-5691-afbe-633f36676fe9
+		summarizeBy: none
+		sourceColumn: menages_debut_age_55_64
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_65_79
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ca891fe1-96d3-5822-bcee-0addc0e8ea65
+		summarizeBy: none
+		sourceColumn: menages_debut_age_65_79
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_debut_age_80_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 984ff0a4-285e-5007-9c82-1fbc797fc5d7
+		summarizeBy: none
+		sourceColumn: menages_debut_age_80_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_agriculteurs
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 179e6e80-4068-564b-9c08-f110b233c91d
+		summarizeBy: none
+		sourceColumn: menages_pcs_agriculteurs
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_artisans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9c4b6791-b171-5d6b-92ca-df47fdb87296
+		summarizeBy: none
+		sourceColumn: menages_pcs_artisans
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_cadres
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ffde8be8-53c3-5eb6-94fd-aa5cd2f73a12
+		summarizeBy: none
+		sourceColumn: menages_pcs_cadres
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_prof_intermediaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 699d8d1d-8361-598e-8df2-cf9be37a331f
+		summarizeBy: none
+		sourceColumn: menages_pcs_prof_intermediaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_employes
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 389545fe-e122-5400-9229-90a77b6a08e3
+		summarizeBy: none
+		sourceColumn: menages_pcs_employes
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_ouvriers
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d74e26b4-0897-570b-a43d-c31d59873c53
+		summarizeBy: none
+		sourceColumn: menages_pcs_ouvriers
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_retraites
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1da40de3-c814-514f-906e-90f12e54f147
+		summarizeBy: none
+		sourceColumn: menages_pcs_retraites
+
+		annotation SummarizationSetBy = Automatic
+
+	column menages_pcs_sans_activite
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 02e1724d-f9c3-5d74-9add-e19139765428
+		summarizeBy: none
+		sourceColumn: menages_pcs_sans_activite
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_jeune_seul
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 214f0f81-f054-59cb-a06f-7ebc3baaaf9e
+		summarizeBy: none
+		sourceColumn: profil_jeune_seul
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_couple_sans_enfant
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 91a26719-3ebc-5964-afcb-b87b2c0c3612
+		summarizeBy: none
+		sourceColumn: profil_couple_sans_enfant
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_famille_enfants
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 15087d19-79bf-57e9-a964-c65db032a8ca
+		summarizeBy: none
+		sourceColumn: profil_famille_enfants
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_monoparental
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 02fe1b07-66d3-5ccf-a641-11c1a8329b5f
+		summarizeBy: none
+		sourceColumn: profil_monoparental
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_secundo_accedant
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 613d67b2-111b-5ece-9a65-ab10ff02a853
+		summarizeBy: none
+		sourceColumn: profil_secundo_accedant
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_senior_60_74
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2efd9b6b-5028-5d21-9c5e-8ba328aad531
+		summarizeBy: none
+		sourceColumn: profil_senior_60_74
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_senior_grande_maison
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9a753376-01a7-5c1d-b59b-f1dccc822bee
+		summarizeBy: none
+		sourceColumn: profil_senior_grande_maison
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_grand_age
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bed12db0-1fb0-5099-afc0-3086b22ce09f
+		summarizeBy: none
+		sourceColumn: profil_grand_age
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_grand_age_seul
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 4854db58-6ba8-5217-b201-ac0c8c4e5a82
+		summarizeBy: none
+		sourceColumn: profil_grand_age_seul
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_etudiant
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 8a59c34b-3af5-5e8e-947b-7a5ab6f0980e
+		summarizeBy: none
+		sourceColumn: profil_etudiant
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_mobilite
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1a0842ab-12ec-55a8-8421-f966a39cdc86
+		summarizeBy: none
+		sourceColumn: profil_mobilite
+
+		annotation SummarizationSetBy = Automatic
+
+	column profil_locataire_social
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 06201f82-2c0f-5d0d-bbcc-1fb03ec4f563
+		summarizeBy: none
+		sourceColumn: profil_locataire_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bca65195-3c76-533c-b2a5-6c85ca09ded7
+		summarizeBy: none
+		sourceColumn: logements
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_maisons
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1e4f8d61-6499-59b0-9995-085663408cd4
+		summarizeBy: none
+		sourceColumn: logements_maisons
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_vacants
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 311622cc-62e3-5ed4-aef2-4d0420565f5c
+		summarizeBy: none
+		sourceColumn: logements_vacants
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_secondaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e7872725-7ac3-5f9f-9fac-109f4b4c9d38
+		summarizeBy: none
+		sourceColumn: logements_secondaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column residences_principales
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bf9957ed-32d6-5272-8398-637b32ed0e27
+		summarizeBy: none
+		sourceColumn: residences_principales
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_maisons
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 06abf68d-7684-5e7e-87a4-529147f52ce7
+		summarizeBy: none
+		sourceColumn: rp_maisons
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_1_piece
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 73274202-413e-5c59-a7a6-bb0aef017952
+		summarizeBy: none
+		sourceColumn: rp_1_piece
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_2_pieces
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b420683f-1657-5f19-887b-598210dc8851
+		summarizeBy: none
+		sourceColumn: rp_2_pieces
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_3_pieces
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: a820796e-4880-5ab4-81dd-ff3b5d6780dc
+		summarizeBy: none
+		sourceColumn: rp_3_pieces
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_4_pieces
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bbe6e6ef-2fd6-5669-82c5-e7c0ad5b0c56
+		summarizeBy: none
+		sourceColumn: rp_4_pieces
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_5_pieces_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ee97fe20-a27c-53f3-94fa-2169a6c5846d
+		summarizeBy: none
+		sourceColumn: rp_5_pieces_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_proprietaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f23e80d4-0a92-5e36-879f-6cad448782be
+		summarizeBy: none
+		sourceColumn: rp_proprietaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_locataires_prive_vide
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: aae6682f-5b75-5a31-9286-5d3cb2bd6f7c
+		summarizeBy: none
+		sourceColumn: rp_locataires_prive_vide
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_locataires_meuble
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 46950e6a-75cf-5495-9903-d2ae4ca33087
+		summarizeBy: none
+		sourceColumn: rp_locataires_meuble
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_locataires_hlm
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9d7049b9-d371-5575-838f-fea9f33ab36b
+		summarizeBy: none
+		sourceColumn: rp_locataires_hlm
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_loges_gratuitement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c6bb02a9-c059-59ea-859d-7b5e94980229
+		summarizeBy: none
+		sourceColumn: rp_loges_gratuitement
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_surocc_moderee
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 23cd7b30-4cd7-5b47-b57b-da5e775f4233
+		summarizeBy: none
+		sourceColumn: rp_surocc_moderee
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_surocc_accentuee
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 22864c05-5779-55d2-975b-41d75630cfbc
+		summarizeBy: none
+		sourceColumn: rp_surocc_accentuee
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_occ_normale
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2d694a41-a4a7-576a-ba96-41e611a10eb2
+		summarizeBy: none
+		sourceColumn: rp_occ_normale
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_sousocc_moderee
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 77484191-a51a-57a2-a845-29042165877d
+		summarizeBy: none
+		sourceColumn: rp_sousocc_moderee
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_sousocc_accentuee
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 696f3710-1dc8-597f-b8f4-56a594cf183e
+		summarizeBy: none
+		sourceColumn: rp_sousocc_accentuee
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_sousocc_tres_accentuee
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: eb937a9b-e482-504d-98c5-a7d83d4ef70f
+		summarizeBy: none
+		sourceColumn: rp_sousocc_tres_accentuee
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_maison_p1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 133009d5-83da-5051-a099-0d67e6d2494c
+		summarizeBy: none
+		sourceColumn: emm2_maison_p1
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_maison_p2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: a70a001b-69cd-52bc-ae3e-a22d8c63e736
+		summarizeBy: none
+		sourceColumn: emm2_maison_p2
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_maison_p3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b9855cb6-b1b8-5da9-bb8c-cc6dca8835cb
+		summarizeBy: none
+		sourceColumn: emm2_maison_p3
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_maison_p4
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ab73563b-ceff-53bf-8bd4-c72665f135fb
+		summarizeBy: none
+		sourceColumn: emm2_maison_p4
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_maison_p5p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 342d6947-3860-5e8f-9df0-f452eaad6994
+		summarizeBy: none
+		sourceColumn: emm2_maison_p5p
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_appart_p1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 71a5acec-fa75-5b12-b081-21554926faf1
+		summarizeBy: none
+		sourceColumn: emm2_appart_p1
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_appart_p2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 42a1aa66-fdb3-5f3f-b341-d97cb1ec676f
+		summarizeBy: none
+		sourceColumn: emm2_appart_p2
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_appart_p3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: a10ae2d2-03a6-551d-8c4f-cf2f07486172
+		summarizeBy: none
+		sourceColumn: emm2_appart_p3
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_appart_p4
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d209d8ab-2800-5382-8f51-c4290cd0b72e
+		summarizeBy: none
+		sourceColumn: emm2_appart_p4
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_appart_p5p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2a6f71c7-9e81-53c5-b2ce-507e9f007469
+		summarizeBy: none
+		sourceColumn: emm2_appart_p5p
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_p1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2e4bdffa-113d-5b11-90e2-711f0caaf995
+		summarizeBy: none
+		sourceColumn: emm2_p1
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_p2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e876f61a-532d-58ae-bd68-088e31af9d59
+		summarizeBy: none
+		sourceColumn: emm2_p2
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_p3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f151e45a-2b4e-5d31-bef9-fc18296f465f
+		summarizeBy: none
+		sourceColumn: emm2_p3
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_p4
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9fd51fe3-1e44-53cf-a51d-989ace40a917
+		summarizeBy: none
+		sourceColumn: emm2_p4
+
+		annotation SummarizationSetBy = Automatic
+
+	column emm2_p5p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e6564492-c9cf-57d8-8df4-457cb020ccec
+		summarizeBy: none
+		sourceColumn: emm2_p5p
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_p1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9ff01180-e41d-524f-89cc-ee05bfb3586c
+		summarizeBy: none
+		sourceColumn: rp_p1
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_p2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d253701d-c8c1-598f-982c-bd7acb1d3571
+		summarizeBy: none
+		sourceColumn: rp_p2
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_p3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 6b19256b-0565-5e37-afeb-c670385c788b
+		summarizeBy: none
+		sourceColumn: rp_p3
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_p4
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ffa6ffb2-46ab-54a4-80a3-e02e36c3217d
+		summarizeBy: none
+		sourceColumn: rp_p4
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_p5p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 15901a0e-b247-57da-a940-a73c0b3d4847
+		summarizeBy: none
+		sourceColumn: rp_p5p
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_pers_p1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ad99d122-cd5d-5877-9951-c60c818f2cbf
+		summarizeBy: none
+		sourceColumn: rp_pers_p1
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_pers_p2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 26747b5e-0f79-57eb-80ab-533913aba143
+		summarizeBy: none
+		sourceColumn: rp_pers_p2
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_pers_p3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2e45c03a-c56e-588b-b0b4-5adbc5ffbc26
+		summarizeBy: none
+		sourceColumn: rp_pers_p3
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_pers_p4
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 772eb1ff-1b46-5af0-963a-5432b3c71d82
+		summarizeBy: none
+		sourceColumn: rp_pers_p4
+
+		annotation SummarizationSetBy = Automatic
+
+	column rp_pers_p5p
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f2be3b79-5e94-5bf4-8ee4-5ef3b3666c0c
+		summarizeBy: none
+		sourceColumn: rp_pers_p5p
+
+		annotation SummarizationSetBy = Automatic
+
+	column vacants_longue_duree
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 7c93ab18-f04a-50fa-ac17-377f9b969a15
+		summarizeBy: none
+		sourceColumn: vacants_longue_duree
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 139c16a9-bce5-5f5d-ae00-ef315d498c5c
+		summarizeBy: none
+		sourceColumn: logements_sociaux
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux_mis_en_service
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 406dca07-3340-52d0-8209-1372c794401b
+		summarizeBy: none
+		sourceColumn: logements_sociaux_mis_en_service
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux_mis_en_service_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c583955c-72a5-5b63-bc5a-7162583e9906
+		summarizeBy: none
+		sourceColumn: logements_sociaux_mis_en_service_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux_etudiants
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: edfbee11-b144-5726-872a-3a95c6337fca
+		summarizeBy: none
+		sourceColumn: logements_sociaux_etudiants
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux_1_piece
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 52534d94-ea9d-5126-9526-6054804646c4
+		summarizeBy: none
+		sourceColumn: logements_sociaux_1_piece
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_sociaux_2_pieces
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 7eab0065-e9c5-5401-a0bd-1b2b5a264f57
+		summarizeBy: none
+		sourceColumn: logements_sociaux_2_pieces
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_sru_soumises
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b858875a-de2a-58e4-a549-8954f06c10a5
+		summarizeBy: none
+		sourceColumn: communes_sru_soumises
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_sru_deficitaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 754a6f25-1965-51dc-9e39-75b378e26857
+		summarizeBy: none
+		sourceColumn: communes_sru_deficitaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_sru_carencees
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 189d7814-0907-5740-ae93-1f1d160fe4bb
+		summarizeBy: none
+		sourceColumn: communes_sru_carencees
+
+		annotation SummarizationSetBy = Automatic
+
+	column demandes_logement_social
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e6eb1740-a326-5db2-b99b-f52f53019e57
+		summarizeBy: none
+		sourceColumn: demandes_logement_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column attributions_logement_social
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ad015a0f-f93a-5363-b323-fc133e0081bb
+		summarizeBy: none
+		sourceColumn: attributions_logement_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column autorises_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: a302f3d7-9c6a-5c24-b833-c1394e49f542
+		summarizeBy: none
+		sourceColumn: autorises_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column autorises_maisons_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 6e8e509b-478a-581c-be94-b8e06e8e42f0
+		summarizeBy: none
+		sourceColumn: autorises_maisons_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column commences_maisons_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c7852e6e-baa3-58de-a621-e5a7d3e4becd
+		summarizeBy: none
+		sourceColumn: commences_maisons_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column commences_collectif_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 05a8f8d2-24e2-524f-9055-61eeb264e5f6
+		summarizeBy: none
+		sourceColumn: commences_collectif_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column commences_indiv_pur_3ans
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c801e374-b28c-54cb-993a-99fa4b586905
+		summarizeBy: none
+		sourceColumn: commences_indiv_pur_3ans
+
+		annotation SummarizationSetBy = Automatic
+
+	column conso_espaces_habitat_ha
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 98d66ff2-6773-54e8-9a88-aeae23efb507
+		summarizeBy: none
+		sourceColumn: conso_espaces_habitat_ha
+
+		annotation SummarizationSetBy = Automatic
+
+	column conso_espaces_m2_par_logement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 0f06c05d-de8f-5a05-828b-dc12d0511500
+		summarizeBy: none
+		sourceColumn: conso_espaces_m2_par_logement
+
+		annotation SummarizationSetBy = Automatic
+
+	column prix_m2_maison
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 01ba5419-a8d1-55c2-ba12-7630b9d16322
+		summarizeBy: none
+		sourceColumn: prix_m2_maison
+
+		annotation SummarizationSetBy = Automatic
+
+	column prix_m2_appartement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2a8342db-93a1-5991-baa3-e8352a099dc5
+		summarizeBy: none
+		sourceColumn: prix_m2_appartement
+
+		annotation SummarizationSetBy = Automatic
+
+	column loyer_m2_appartement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 950b858a-1fe3-5e7e-a74d-b2d9cdd8bd88
+		summarizeBy: none
+		sourceColumn: loyer_m2_appartement
+
+		annotation SummarizationSetBy = Automatic
+
+	column loyer_m2_maison
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 957ade3a-69c9-5b8e-9f89-b4caa173bc8a
+		summarizeBy: none
+		sourceColumn: loyer_m2_maison
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_mises_en_vente
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 331c5cab-206c-583f-8f44-ec6e46304411
+		summarizeBy: none
+		sourceColumn: ecln_mises_en_vente
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_reservations
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ab1861dd-1a3f-5a34-a5e1-6363a5520df4
+		summarizeBy: none
+		sourceColumn: ecln_reservations
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_encours
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2d6b9e30-ba8f-5280-8ff1-8ae9936d4c4d
+		summarizeBy: none
+		sourceColumn: ecln_encours
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_delai_ecoulement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 713eaee0-e2b1-5810-9396-0eef5f3a395d
+		summarizeBy: none
+		sourceColumn: ecln_delai_ecoulement
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_prix_m2_collectif
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2c603bbb-9cf2-52fa-9c86-1ccfba2f96b3
+		summarizeBy: none
+		sourceColumn: ecln_prix_m2_collectif
+
+		annotation SummarizationSetBy = Automatic
+
+	column ecln_prix_maison
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c2333e0a-07fd-573c-874b-96be67ecec94
+		summarizeBy: none
+		sourceColumn: ecln_prix_maison
+
+		annotation SummarizationSetBy = Automatic
+
+	column eptb_prix_terrain
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 88f67341-d789-52d1-9304-f9d5b0f71f77
+		summarizeBy: none
+		sourceColumn: eptb_prix_terrain
+
+		annotation SummarizationSetBy = Automatic
+
+	column eptb_surface_terrain
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1212c7b7-96f5-5e09-af8c-e5c4b210887c
+		summarizeBy: none
+		sourceColumn: eptb_surface_terrain
+
+		annotation SummarizationSetBy = Automatic
+
+	column eptb_prix_maison
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 5fde8dd9-2691-5ba3-8515-8bf4b9b1b111
+		summarizeBy: none
+		sourceColumn: eptb_prix_maison
+
+		annotation SummarizationSetBy = Automatic
+
+	column ptz_nb
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2a1c1efb-b37e-5642-b80b-3b8becdbe468
+		summarizeBy: none
+		sourceColumn: ptz_nb
+
+		annotation SummarizationSetBy = Automatic
+
+	column ptz_neuf
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ec5c15a3-5fd3-57fc-bf3f-be9d5c24f595
+		summarizeBy: none
+		sourceColumn: ptz_neuf
+
+		annotation SummarizationSetBy = Automatic
+
+	column ptz_ancien
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 81b4b302-b170-524f-9276-8085cadb8e04
+		summarizeBy: none
+		sourceColumn: ptz_ancien
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_zone_tendue
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: dc6c2ee2-6ded-541a-8d3a-44f2a413257c
+		summarizeBy: none
+		sourceColumn: communes_zone_tendue
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_abis
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c3b37236-03a6-568a-be17-eb339d7c9a2f
+		summarizeBy: none
+		sourceColumn: communes_abis
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_a
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 3199cdd8-4cda-53ec-8285-fb65e8c8a124
+		summarizeBy: none
+		sourceColumn: communes_a
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_b1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bcaab004-7dee-5bf2-99d0-51c91a3cbaa2
+		summarizeBy: none
+		sourceColumn: communes_b1
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_b2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: df1b47d8-d4a6-5867-8b59-3a4f3e2a9dbc
+		summarizeBy: none
+		sourceColumn: communes_b2
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_c
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 45830fc0-fe80-5953-a209-2891cf5e6b87
+		summarizeBy: none
+		sourceColumn: communes_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_zone_abis
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 9c34772b-d8ce-5b3a-92fd-944acdf47a81
+		summarizeBy: none
+		sourceColumn: logements_zone_abis
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_zone_a
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ac39ac4f-ed6d-5d2b-af74-8626b6b094f1
+		summarizeBy: none
+		sourceColumn: logements_zone_a
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_zone_b1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 6df199d3-9ecb-5da7-ac43-4e9743ae21c2
+		summarizeBy: none
+		sourceColumn: logements_zone_b1
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_zone_b2
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: cf075618-cc9c-5af3-b0c5-f2ab57d15354
+		summarizeBy: none
+		sourceColumn: logements_zone_b2
+
+		annotation SummarizationSetBy = Automatic
+
+	column logements_zone_c
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ddd747f0-1a40-5114-8fcb-6ba2859368d4
+		summarizeBy: none
+		sourceColumn: logements_zone_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_vie_median
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b4c38718-335b-515c-8936-1a0c8974cb2a
+		summarizeBy: none
+		sourceColumn: niveau_vie_median
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_vie_locataires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f1f8ba74-e20b-5fb1-b929-750662b7a201
+		summarizeBy: none
+		sourceColumn: niveau_vie_locataires
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_vie_proprietaires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: fcd5e978-26bd-5e49-901e-a95cabfb1b8f
+		summarizeBy: none
+		sourceColumn: niveau_vie_proprietaires
+
+		annotation SummarizationSetBy = Automatic
+
+	column taux_pauvrete
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e0d10e98-ac72-52a2-a120-4a34468dfc2d
+		summarizeBy: none
+		sourceColumn: taux_pauvrete
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_vie_d1
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: af4015ea-12b1-55f6-accb-dc2176e55ea4
+		summarizeBy: none
+		sourceColumn: niveau_vie_d1
+
+		annotation SummarizationSetBy = Automatic
+
+	column niveau_vie_d9
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 82fb5038-431d-5f00-8b06-3e48fbd6f50c
+		summarizeBy: none
+		sourceColumn: niveau_vie_d9
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_aide_logement
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: d49ca4b3-9cd9-514d-98fd-29c252944a00
+		summarizeBy: none
+		sourceColumn: foyers_aide_logement
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_allocataires
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ada17cc2-df43-58b2-ad79-822add75635b
+		summarizeBy: none
+		sourceColumn: foyers_allocataires
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_0_10k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bc19391b-c6a7-5b89-86a0-4bf8092e21a7
+		summarizeBy: none
+		sourceColumn: foyers_rfr_0_10k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_10k_12k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 826c8e89-cadf-5c44-9c5b-64d5b22cc1b0
+		summarizeBy: none
+		sourceColumn: foyers_rfr_10k_12k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_12k_15k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 444a6be1-41e7-5276-ab5a-2e578bb0ee09
+		summarizeBy: none
+		sourceColumn: foyers_rfr_12k_15k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_15k_20k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 80e28087-575d-52a2-9788-b2121708a867
+		summarizeBy: none
+		sourceColumn: foyers_rfr_15k_20k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_20k_30k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 6629dd16-a054-53f8-816e-041b0021cef8
+		summarizeBy: none
+		sourceColumn: foyers_rfr_20k_30k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_30k_50k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 86f5176a-3082-5675-a99e-872a53958a78
+		summarizeBy: none
+		sourceColumn: foyers_rfr_30k_50k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_50k_100k
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 0a11c5a2-740f-516c-b3a2-3ffb3ff7580d
+		summarizeBy: none
+		sourceColumn: foyers_rfr_50k_100k
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_100k_plus
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: c74d2497-1994-5ccb-a274-5a3917e923f3
+		summarizeBy: none
+		sourceColumn: foyers_rfr_100k_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column foyers_rfr_detailles
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2596315d-f8c4-59f3-80c6-295eb27a2aac
+		summarizeBy: none
+		sourceColumn: foyers_rfr_detailles
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaries_prives
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 61ca87a5-ecd2-54e7-b633-6991dda65d04
+		summarizeBy: none
+		sourceColumn: salaries_prives
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaries_prives_debut
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 016335f4-a2d9-5418-9155-8d67007d12ef
+		summarizeBy: none
+		sourceColumn: salaries_prives_debut
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaries_industrie
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: e9340010-4c10-5c9a-add0-2f30067c23b4
+		summarizeBy: none
+		sourceColumn: salaries_industrie
+
+		annotation SummarizationSetBy = Automatic
+
+	column salaries_industrie_debut
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f96e0af5-8b48-5bec-b2f0-66194f07839c
+		summarizeBy: none
+		sourceColumn: salaries_industrie_debut
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_territoires_industrie
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 8ff4d9f9-0a24-5af5-9cda-ee68075c4095
+		summarizeBy: none
+		sourceColumn: communes_territoires_industrie
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_a
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: ae7bd389-1337-5c14-a131-486dd59d602c
+		summarizeBy: none
+		sourceColumn: dpe_a
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_b
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: f468dc96-3b5a-52a9-928b-464fd170beb5
+		summarizeBy: none
+		sourceColumn: dpe_b
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_c
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: bb905bf2-2eaf-5755-a180-155c1ea6e7d0
+		summarizeBy: none
+		sourceColumn: dpe_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_d
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 5c2e9e72-a32b-5c18-a79d-19212095ea57
+		summarizeBy: none
+		sourceColumn: dpe_d
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_e
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 3c2380a4-7ad2-58c6-9a1d-8abc401b560e
+		summarizeBy: none
+		sourceColumn: dpe_e
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_f
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 08668150-3034-5bda-af27-ecdc6d4e5ceb
+		summarizeBy: none
+		sourceColumn: dpe_f
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_g
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 5c6a25ee-924e-5543-923e-2bc0c29e6730
+		summarizeBy: none
+		sourceColumn: dpe_g
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_total
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 504a9c91-141f-503d-b793-c1fcf63e8c95
+		summarizeBy: none
+		sourceColumn: dpe_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column dpe_fg
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 08aefd69-03bf-5853-a8ec-0d751cf6ebcc
+		summarizeBy: none
+		sourceColumn: dpe_fg
+
+		annotation SummarizationSetBy = Automatic
+
+	column catnat_total
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 39b184a9-cea7-563b-ac27-ff04355b255a
+		summarizeBy: none
+		sourceColumn: catnat_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column catnat_secheresse
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 48849942-82aa-521c-80f5-9b602dbfac64
+		summarizeBy: none
+		sourceColumn: catnat_secheresse
+
+		annotation SummarizationSetBy = Automatic
+
+	column catnat_inondation
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: db772c40-4db4-536c-9e20-1c48ade76286
+		summarizeBy: none
+		sourceColumn: catnat_inondation
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_trait_de_cote
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1375c75d-bf5f-560e-a338-e06fc0f17e98
+		summarizeBy: none
+		sourceColumn: communes_trait_de_cote
+
+		annotation SummarizationSetBy = Automatic
+
+	column argiles_part_moyenne_forte
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 1bc1b45b-1833-5735-a57a-8edfcfbc01e6
+		summarizeBy: none
+		sourceColumn: argiles_part_moyenne_forte
+
+		annotation SummarizationSetBy = Automatic
+
+	column argiles_part_forte
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: a01fd3e4-222b-5841-8126-8ae8307265de
+		summarizeBy: none
+		sourceColumn: argiles_part_forte
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h1a
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 17e77017-d692-5d41-b7ba-25bdd54bf2d6
+		summarizeBy: none
+		sourceColumn: communes_h1a
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h1b
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2e35c5d3-4c03-5e9a-93ea-c6b961d6a5d7
+		summarizeBy: none
+		sourceColumn: communes_h1b
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h1c
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 81205ff7-41af-59b9-955f-65937f888515
+		summarizeBy: none
+		sourceColumn: communes_h1c
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h2a
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 04c3ba58-6c03-5d65-9efd-c0376939cecc
+		summarizeBy: none
+		sourceColumn: communes_h2a
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h2b
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: b0739ff1-86d2-5413-8b92-7e35840c42f0
+		summarizeBy: none
+		sourceColumn: communes_h2b
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h2c
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: dec1fe92-cc4c-59a5-80d5-857353252e5e
+		summarizeBy: none
+		sourceColumn: communes_h2c
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h2d
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 2f3785f9-88ac-5c7a-87d7-b4fea9e47921
+		summarizeBy: none
+		sourceColumn: communes_h2d
+
+		annotation SummarizationSetBy = Automatic
+
+	column communes_h3
+		dataType: double
+		formatString: #,0.##
+		isHidden
+		lineageTag: 12ccb280-aeee-5136-a094-c4fe72f579b1
+		summarizeBy: none
+		sourceColumn: communes_h3
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Indicateurs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://besoins-logement.github.io/besoins-logement/data/powerbi/indicateurs.csv.gz"), Compression.GZip),[Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id", type text}, {"construction_actuelle", type number}, {"stock_mal_logement", type number}, {"manque_2030_2040", type number}, {"couverture_2030_2040", type number}, {"classe_2030_2040", Int64.Type}, {"conclusion_2030_2040", type text}, {"population", type number}, {"population_debut", type number}, {"population_1an_plus", type number}, {"arrivants", type number}, {"mob_15_24", type number}, {"mob_25_39", type number}, {"mob_40_54", type number}, {"mob_55_64", type number}, {"mob_65_79", type number}, {"mob_80p", type number}, {"menages", type number}, {"menages_milieu", type number}, {"menages_debut", type number}, {"population_menages", type number}, {"population_menages_debut", type number}, {"menages_1_personne", type number}, {"menages_2_personnes", type number}, {"menages_3_personnes", type number}, {"menages_4_personnes", type number}, {"menages_5_personnes", type number}, {"menages_6_personnes_plus", type number}, {"menages_famille", type number}, {"couples_sans_enfant", type number}, {"familles_monoparentales", type number}, {"menages_sans_famille", type number}, {"menages_age_15_24", type number}, {"menages_age_25_39", type number}, {"menages_age_40_54", type number}, {"menages_age_55_64", type number}, {"menages_age_65_79", type number}, {"menages_age_80_plus", type number}, {"menages_taille_5_plus", type number}, {"menages_debut_1_personne", type number}, {"menages_debut_2_personnes", type number}, {"menages_debut_3_personnes", type number}, {"menages_debut_4_personnes", type number}, {"menages_debut_5_personnes", type number}, {"menages_debut_6_personnes_plus", type number}, {"menages_debut_taille_5_plus", type number}, {"menages_debut_age_15_24", type number}, {"menages_debut_age_25_39", type number}, {"menages_debut_age_40_54", type number}, {"menages_debut_age_55_64", type number}, {"menages_debut_age_65_79", type number}, {"menages_debut_age_80_plus", type number}, {"menages_pcs_agriculteurs", type number}, {"menages_pcs_artisans", type number}, {"menages_pcs_cadres", type number}, {"menages_pcs_prof_intermediaires", type number}, {"menages_pcs_employes", type number}, {"menages_pcs_ouvriers", type number}, {"menages_pcs_retraites", type number}, {"menages_pcs_sans_activite", type number}, {"profil_jeune_seul", type number}, {"profil_couple_sans_enfant", type number}, {"profil_famille_enfants", type number}, {"profil_monoparental", type number}, {"profil_secundo_accedant", type number}, {"profil_senior_60_74", type number}, {"profil_senior_grande_maison", type number}, {"profil_grand_age", type number}, {"profil_grand_age_seul", type number}, {"profil_etudiant", type number}, {"profil_mobilite", type number}, {"profil_locataire_social", type number}, {"logements", type number}, {"logements_maisons", type number}, {"logements_vacants", type number}, {"logements_secondaires", type number}, {"residences_principales", type number}, {"rp_maisons", type number}, {"rp_1_piece", type number}, {"rp_2_pieces", type number}, {"rp_3_pieces", type number}, {"rp_4_pieces", type number}, {"rp_5_pieces_plus", type number}, {"rp_proprietaires", type number}, {"rp_locataires_prive_vide", type number}, {"rp_locataires_meuble", type number}, {"rp_locataires_hlm", type number}, {"rp_loges_gratuitement", type number}, {"rp_surocc_moderee", type number}, {"rp_surocc_accentuee", type number}, {"rp_occ_normale", type number}, {"rp_sousocc_moderee", type number}, {"rp_sousocc_accentuee", type number}, {"rp_sousocc_tres_accentuee", type number}, {"emm2_maison_p1", type number}, {"emm2_maison_p2", type number}, {"emm2_maison_p3", type number}, {"emm2_maison_p4", type number}, {"emm2_maison_p5p", type number}, {"emm2_appart_p1", type number}, {"emm2_appart_p2", type number}, {"emm2_appart_p3", type number}, {"emm2_appart_p4", type number}, {"emm2_appart_p5p", type number}, {"emm2_p1", type number}, {"emm2_p2", type number}, {"emm2_p3", type number}, {"emm2_p4", type number}, {"emm2_p5p", type number}, {"rp_p1", type number}, {"rp_p2", type number}, {"rp_p3", type number}, {"rp_p4", type number}, {"rp_p5p", type number}, {"rp_pers_p1", type number}, {"rp_pers_p2", type number}, {"rp_pers_p3", type number}, {"rp_pers_p4", type number}, {"rp_pers_p5p", type number}, {"vacants_longue_duree", type number}, {"logements_sociaux", type number}, {"logements_sociaux_mis_en_service", type number}, {"logements_sociaux_mis_en_service_3ans", type number}, {"logements_sociaux_etudiants", type number}, {"logements_sociaux_1_piece", type number}, {"logements_sociaux_2_pieces", type number}, {"communes_sru_soumises", type number}, {"communes_sru_deficitaires", type number}, {"communes_sru_carencees", type number}, {"demandes_logement_social", type number}, {"attributions_logement_social", type number}, {"autorises_3ans", type number}, {"autorises_maisons_3ans", type number}, {"commences_maisons_3ans", type number}, {"commences_collectif_3ans", type number}, {"commences_indiv_pur_3ans", type number}, {"conso_espaces_habitat_ha", type number}, {"conso_espaces_m2_par_logement", type number}, {"prix_m2_maison", type number}, {"prix_m2_appartement", type number}, {"loyer_m2_appartement", type number}, {"loyer_m2_maison", type number}, {"ecln_mises_en_vente", type number}, {"ecln_reservations", type number}, {"ecln_encours", type number}, {"ecln_delai_ecoulement", type number}, {"ecln_prix_m2_collectif", type number}, {"ecln_prix_maison", type number}, {"eptb_prix_terrain", type number}, {"eptb_surface_terrain", type number}, {"eptb_prix_maison", type number}, {"ptz_nb", type number}, {"ptz_neuf", type number}, {"ptz_ancien", type number}, {"communes_zone_tendue", type number}, {"communes_abis", type number}, {"communes_a", type number}, {"communes_b1", type number}, {"communes_b2", type number}, {"communes_c", type number}, {"logements_zone_abis", type number}, {"logements_zone_a", type number}, {"logements_zone_b1", type number}, {"logements_zone_b2", type number}, {"logements_zone_c", type number}, {"niveau_vie_median", type number}, {"niveau_vie_locataires", type number}, {"niveau_vie_proprietaires", type number}, {"taux_pauvrete", type number}, {"niveau_vie_d1", type number}, {"niveau_vie_d9", type number}, {"foyers_aide_logement", type number}, {"foyers_allocataires", type number}, {"foyers_rfr_0_10k", type number}, {"foyers_rfr_10k_12k", type number}, {"foyers_rfr_12k_15k", type number}, {"foyers_rfr_15k_20k", type number}, {"foyers_rfr_20k_30k", type number}, {"foyers_rfr_30k_50k", type number}, {"foyers_rfr_50k_100k", type number}, {"foyers_rfr_100k_plus", type number}, {"foyers_rfr_detailles", type number}, {"salaries_prives", type number}, {"salaries_prives_debut", type number}, {"salaries_industrie", type number}, {"salaries_industrie_debut", type number}, {"communes_territoires_industrie", type number}, {"dpe_a", type number}, {"dpe_b", type number}, {"dpe_c", type number}, {"dpe_d", type number}, {"dpe_e", type number}, {"dpe_f", type number}, {"dpe_g", type number}, {"dpe_total", type number}, {"dpe_fg", type number}, {"catnat_total", type number}, {"catnat_secheresse", type number}, {"catnat_inondation", type number}, {"communes_trait_de_cote", type number}, {"argiles_part_moyenne_forte", type number}, {"argiles_part_forte", type number}, {"communes_h1a", type number}, {"communes_h1b", type number}, {"communes_h1c", type number}, {"communes_h2a", type number}, {"communes_h2b", type number}, {"communes_h2c", type number}, {"communes_h2d", type number}, {"communes_h3", type number}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table

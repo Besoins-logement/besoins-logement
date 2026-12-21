@@ -1,0 +1,67 @@
+/// Niveaux géographiques ; sert au niveau affiché de la page « Où » (signets). Table sans relation.
+table Niveau
+	lineageTag: aa241f06-b639-588d-9817-97dbdfabf9ed
+
+	column Niveau
+		dataType: string
+		lineageTag: 9de13797-85ef-5fef-a404-b672a5f69410
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Niveau]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordre
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9b0203e6-c065-50f0-89e1-da40f8275aaf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ordre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pluriel
+		dataType: string
+		isHidden
+		lineageTag: 79d3b13c-e0c7-5324-8719-579888dff8c2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Pluriel]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Afficher
+		dataType: string
+		lineageTag: 1a8557d8-0ad3-5c27-999f-df807676a6ba
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Afficher]
+		sortByColumn: Ordre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Feminin
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9db37db1-17fd-500e-b1d7-bf1484a68c9c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Feminin]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Niveau = calculated
+		mode: import
+		source =
+				DATATABLE("Niveau", STRING, "Ordre", INTEGER, "Pluriel", STRING, "Afficher", STRING, "Feminin", INTEGER, {
+				    {"France", 1, "France", "France", 1},
+				    {"Région", 2, "régions", "Régions", 1},
+				    {"Département", 3, "départements", "Départements", 0},
+				    {"Zone d'emploi", 4, "zones d'emploi", "Zones d'emploi", 1},
+				    {"EPCI", 5, "EPCI", "EPCI", 0}})
+
+	annotation PBI_Id = a8995d7319b15f34917dd887be253253
