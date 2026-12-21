@@ -351,17 +351,18 @@ def test_demande_logement_social():
 
 
 def test_eptb():
-    """Terrains à bâtir et maisons (EPTB 2024, lot B) : région et France ; France = moyenne pondérée qui redonne le chiffre publié."""
-    noms = {'eptb_prix_terrain': 'eptb_prix_terrain_2024', 'eptb_surface_terrain': 'eptb_surface_terrain_2024',
-            'eptb_prix_maison': 'eptb_prix_maison_2024'}
+    """Terrains à bâtir et maisons (EPTB 2025, lot B) : région et France ; France = moyenne pondérée qui redonne le chiffre publié."""
+    noms = {'eptb_prix_terrain': 'eptb_prix_terrain_2025', 'eptb_surface_terrain': 'eptb_surface_terrain_2025',
+            'eptb_prix_maison': 'eptb_prix_maison_2025'}
     corr = lire('correspondance'); corr = corr[corr.fichier == 'indicateurs'].set_index('nom_stable')
     for nom, col in noms.items():
-        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2024', nom
+        assert corr.loc[nom, 'colonne_source'] == col and corr.loc[nom, 'millesime'] == '2025', nom
     i = lire('indicateurs').set_index('id')
     for t in ['FR', 'REG-75', 'DEP-33']:
-        print(f'       EPTB 2024 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.0f}' for n in noms))
-    assert round(i.loc['FR', 'eptb_prix_terrain'], -2) == 95000 and round(i.loc['FR', 'eptb_prix_maison'], -2) == 225500
-    assert round(i.loc['REG-75', 'eptb_prix_terrain']) == 81336 and round(i.loc['REG-75', 'eptb_surface_terrain']) == 1208
+        print(f'       EPTB 2025 ({t}) : ' + ', '.join(f'{n} {i.loc[t, n]:.0f}' for n in noms))
+    assert round(i.loc['FR', 'eptb_prix_terrain'], -2) == 93400 and round(i.loc['FR', 'eptb_prix_maison'], -2) == 222100
+    assert round(i.loc['FR', 'eptb_surface_terrain']) == 882
+    assert round(i.loc['REG-75', 'eptb_prix_terrain']) == 82880 and round(i.loc['REG-75', 'eptb_surface_terrain']) == 1117
     # vide sous la région, et pour les régions d'outre-mer (diffusées ensemble seulement)
     sous = ~(i.index.str.startswith('REG-') | (i.index == 'FR'))
     assert i.loc[sous, list(noms)].isna().all().all()
