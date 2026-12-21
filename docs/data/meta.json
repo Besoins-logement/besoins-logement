@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-03",
+ "mise_a_jour": "2026-12-21",
  "geographie": "COG 2026 (34 875 communes)",
  "themes": {
   "territoire": {
@@ -10,7 +10,7 @@
   "population": {
    "libelle": "Population",
    "fichier": "population.parquet",
-   "indicateurs": 194
+   "indicateurs": 196
   },
   "menages": {
    "libelle": "Ménages et familles",
@@ -77,6 +77,6 @@
   "Territoire d'industrie",
   "Commune"
  ],
- "indicateurs": 2594,
+ "indicateurs": 2596,
  "territoires": 36738
 }

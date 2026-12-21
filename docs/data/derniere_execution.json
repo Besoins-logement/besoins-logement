@@ -1,162 +1,162 @@
 {
- "date": "2026-12-03T15:49:22+00:00",
+ "date": "2026-12-21T15:42:28+00:00",
  "publiable": true,
  "modules": [
   {
    "module": "aav",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 6
+   "secondes": 22
   },
   {
    "module": "accueil_enfant",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 7
   },
   {
    "module": "apl",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 2
   },
   {
    "module": "besoins_sdes",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 10
+   "secondes": 35
   },
   {
    "module": "caf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 8
   },
   {
    "module": "catnat",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 8
   },
   {
    "module": "conso_espaces",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 5
+   "secondes": 8
   },
   {
    "module": "copro",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 4
   },
   {
    "module": "demande_hlm",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 0
   },
   {
    "module": "densite",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 2
+   "secondes": 4
   },
   {
    "module": "dispositifs_anct",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 8
   },
   {
    "module": "dpe",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 94
   },
   {
    "module": "dvf_stats",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 12
+   "secondes": 15
   },
   {
    "module": "ecln",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 2
   },
   {
    "module": "economie_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 57
+   "secondes": 420
   },
   {
    "module": "energie_conso",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 14
   },
   {
    "module": "eptb",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 2
   },
   {
    "module": "equipements_insee",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 6
+   "secondes": 33
   },
   {
    "module": "filosofi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 5
+   "secondes": 62
   },
   {
    "module": "france_travail",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 13
   },
   {
    "module": "gares",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 2
   },
   {
    "module": "ircom",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 3
+   "secondes": 4
   },
   {
    "module": "lovac",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 2
   },
   {
    "module": "loyers",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 6
   },
   {
    "module": "ptz",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 5
+   "secondes": 17
   },
   {
    "module": "qpv",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "module": "retrait_argiles",
@@ -168,85 +168,85 @@
    "module": "rp_emploi",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 50
+   "secondes": 519
   },
   {
    "module": "rp_logement",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 75
+   "secondes": 312
   },
   {
    "module": "rp_logement_caract",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 85
+   "secondes": 281
   },
   {
    "module": "rp_menages",
    "etat": "ok",
    "blocs": 2,
-   "secondes": 126
+   "secondes": 355
   },
   {
    "module": "rp_menages_2012",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 21
+   "secondes": 36
   },
   {
    "module": "rp_migrations_age",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 57
+   "secondes": 253
   },
   {
    "module": "rp_population",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 50
+   "secondes": 157
   },
   {
    "module": "rpls",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 19
+   "secondes": 1304
   },
   {
    "module": "sitadel",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 9
+   "secondes": 102
   },
   {
    "module": "sru",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "module": "thrs",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 3
   },
   {
    "module": "trait_de_cote",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 1
   },
   {
    "module": "urssaf",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 1
+   "secondes": 28
   },
   {
    "module": "zonage_abc",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 19
+   "secondes": 10
   },
   {
    "module": "zone_climatique",
@@ -258,75 +258,28 @@
    "module": "zones_tendues",
    "etat": "ok",
    "blocs": 1,
-   "secondes": 0
+   "secondes": 1
   }
  ],
  "echecs": [],
- "indicateurs": 2594,
+ "indicateurs": 2596,
  "indicateurs_ajoutes": [
-  "abc_logements_a_2026",
-  "abc_logements_abis_2026",
-  "abc_logements_b1_2026",
-  "abc_logements_b2_2026",
-  "abc_logements_c_2026",
-  "lcar_emm2_appart_p1_2023",
-  "lcar_emm2_appart_p2_2023",
-  "lcar_emm2_appart_p3_2023",
-  "lcar_emm2_appart_p4_2023",
-  "lcar_emm2_appart_p5p_2023",
-  "lcar_emm2_maison_p1_2023",
-  "lcar_emm2_maison_p2_2023",
-  "lcar_emm2_maison_p3_2023",
-  "lcar_emm2_maison_p4_2023",
-  "lcar_emm2_maison_p5p_2023",
-  "lcar_emm2_p1_2023",
-  "lcar_emm2_p2_2023",
-  "lcar_emm2_p3_2023",
-  "lcar_emm2_p4_2023",
-  "lcar_emm2_p5p_2023",
-  "lcar_pers_p1_2023",
-  "lcar_pers_p2_2023",
-  "lcar_pers_p3_2023",
-  "lcar_pers_p4_2023",
-  "lcar_pers_p5p_2023",
-  "migd_autre_log_15_24_2023",
-  "migd_autre_log_25_39_2023",
-  "migd_autre_log_40_54_2023",
-  "migd_autre_log_55_64_2023",
-  "migd_autre_log_65_79_2023",
-  "migd_autre_log_80p_2023",
-  "migd_part_autre_log_15_24_2023",
-  "migd_part_autre_log_25_39_2023",
-  "migd_part_autre_log_40_54_2023",
-  "migd_part_autre_log_55_64_2023",
-  "migd_part_autre_log_65_79_2023",
-  "migd_part_autre_log_80p_2023",
-  "migd_pop_15_24_2023",
-  "migd_pop_25_39_2023",
-  "migd_pop_40_54_2023",
-  "migd_pop_55_64_2023",
-  "migd_pop_65_79_2023",
-  "migd_pop_80p_2023",
-  "rpls_mises_service_en_2022",
-  "rpls_mises_service_en_2023",
-  "rpls_mises_service_moy_2022_2024",
-  "sit_commences_estimes_2012",
-  "sit_commences_estimes_2013",
-  "sit_commences_estimes_2014",
-  "sit_commences_estimes_2015",
-  "sit_commences_estimes_2016",
-  "sit_commences_estimes_2017",
-  "sit_commences_estimes_2018",
-  "sit_commences_estimes_2019",
-  "sit_commences_estimes_2020",
-  "sit_commences_estimes_2021",
-  "sit_commences_estimes_2022",
-  "sit_commences_estimes_2023",
-  "sit_commences_estimes_2024",
-  "sit_commences_estimes_2025"
+  "eptb_prix_maison_2025",
+  "eptb_prix_terrain_2025",
+  "eptb_surface_terrain_2025",
+  "pophist_pmun_2024",
+  "pophist_pmun_2025"
  ],
- "indicateurs_supprimes": [],
- "suppressions_acceptees": [],
+ "indicateurs_supprimes": [
+  "eptb_prix_maison_2024",
+  "eptb_prix_terrain_2024",
+  "eptb_surface_terrain_2024"
+ ],
+ "suppressions_acceptees": [
+  "eptb_prix_maison_2024",
+  "eptb_prix_terrain_2024",
+  "eptb_surface_terrain_2024"
+ ],
  "powerbi": "ok",
  "contours_manquants": [],
  "colonnes_manquantes": []
